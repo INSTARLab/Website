@@ -2482,21 +2482,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-04T20:04:30.892Z",
+        "capturedAt": "2026-12-05T05:16:37.152Z",
         "selfCapture": true,
-        "depictsGeneration": "55fb1fd8515a7c5a3582f88b136c645de0ac127a7d613967d2bca4f885ffdc8a",
+        "depictsGeneration": "b97c866a0f01f23ea7350ac9978b3cc24ac11b907d903f8fdd23033f0ad0f6e3",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 12397,
-          "bytes": 1092121,
-          "thumbBytes": 124846
+          "height": 11806,
+          "bytes": 1048430,
+          "thumbBytes": 121858
         },
         "mobile": {
           "width": 390,
-          "height": 19260,
-          "bytes": 644812,
-          "thumbBytes": 418825
+          "height": 18099,
+          "bytes": 593923,
+          "thumbBytes": 438023
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -2510,9 +2510,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 3507,
+          "content": 3489,
           "chrome": 14,
-          "total": 3521
+          "total": 3503
         },
         "links": {
           "content": 142,
@@ -2534,9 +2534,9 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-04T20:03:43.710Z",
+        "capturedAt": "2026-12-05T05:17:27.505Z",
         "selfCapture": true,
-        "depictsGeneration": "55fb1fd8515a7c5a3582f88b136c645de0ac127a7d613967d2bca4f885ffdc8a",
+        "depictsGeneration": "b97c866a0f01f23ea7350ac9978b3cc24ac11b907d903f8fdd23033f0ad0f6e3",
         "failure": null,
         "desktop": {
           "width": 1440,
@@ -2638,21 +2638,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-04T20:03:41.016Z",
+        "capturedAt": "2026-12-05T05:19:05.335Z",
         "selfCapture": true,
-        "depictsGeneration": "55fb1fd8515a7c5a3582f88b136c645de0ac127a7d613967d2bca4f885ffdc8a",
+        "depictsGeneration": "b97c866a0f01f23ea7350ac9978b3cc24ac11b907d903f8fdd23033f0ad0f6e3",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 42770,
-          "bytes": 3034348,
-          "thumbBytes": 417130
+          "bytes": 3034217,
+          "thumbBytes": 416850
         },
         "mobile": {
           "width": 390,
           "height": 102315,
-          "bytes": 2654096,
-          "thumbBytes": 74510
+          "bytes": 2653997,
+          "thumbBytes": 74345
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -2666,9 +2666,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10374,
+          "content": 10378,
           "chrome": 13,
-          "total": 10387
+          "total": 10391
         },
         "links": {
           "content": 168,
@@ -5247,8 +5247,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "b97c866a0f01f23ea7350ac9978b3cc24ac11b907d903f8fdd23033f0ad0f6e3",
-    "generatedAt": "2026-12-04T20:12:50.172Z",
+    "generationId": "286cc414d2b49ef78af632249b89009620b2963ad310414751120d200c6f3b12",
+    "generatedAt": "2026-12-05T05:23:48.141Z",
     "complete": true,
     "required": 126,
     "success": 126,
@@ -5291,18 +5291,18 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation b97c866a0f01 (RRP-201)",
+    "capture": "Record capture generation 286cc414d2b4 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-04T20:13:16.555Z",
+    "generatedAt": "2026-12-05T05:23:58.184Z",
     "rows": 99,
     "measured": 99,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 185939,
+      "content": 185925,
       "chrome": 62226
     },
     "links": {
