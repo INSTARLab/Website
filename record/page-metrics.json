@@ -2482,21 +2482,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:48.320Z",
+        "capturedAt": "2026-12-13T14:01:36.912Z",
         "selfCapture": true,
-        "depictsGeneration": "61e8a057e489c97238108d62dee1ecf8fcc2fe93fbc13f9dd4974896aaaf28ff",
+        "depictsGeneration": "db74e88a209593dcbe8cb8b17cb5cff4ff4441fd2dd9a5b14cf136dadfdce269",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 11806,
-          "bytes": 1053785,
-          "thumbBytes": 122105
+          "bytes": 1050892,
+          "thumbBytes": 122104
         },
         "mobile": {
           "width": 390,
           "height": 18099,
-          "bytes": 593595,
-          "thumbBytes": 438174
+          "bytes": 594138,
+          "thumbBytes": 438428
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -2534,9 +2534,9 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:41.326Z",
+        "capturedAt": "2026-12-13T14:01:35.545Z",
         "selfCapture": true,
-        "depictsGeneration": "61e8a057e489c97238108d62dee1ecf8fcc2fe93fbc13f9dd4974896aaaf28ff",
+        "depictsGeneration": "db74e88a209593dcbe8cb8b17cb5cff4ff4441fd2dd9a5b14cf136dadfdce269",
         "failure": null,
         "desktop": {
           "width": 1440,
@@ -2547,7 +2547,7 @@
         "mobile": {
           "width": 390,
           "height": 41065,
-          "bytes": 797542,
+          "bytes": 797898,
           "thumbBytes": 135104
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
@@ -2638,21 +2638,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:35.023Z",
+        "capturedAt": "2026-12-13T14:01:45.585Z",
         "selfCapture": true,
-        "depictsGeneration": "61e8a057e489c97238108d62dee1ecf8fcc2fe93fbc13f9dd4974896aaaf28ff",
+        "depictsGeneration": "db74e88a209593dcbe8cb8b17cb5cff4ff4441fd2dd9a5b14cf136dadfdce269",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 42770,
-          "bytes": 3041054,
-          "thumbBytes": 417154
+          "height": 42697,
+          "bytes": 3029605,
+          "thumbBytes": 416370
         },
         "mobile": {
           "width": 390,
-          "height": 102315,
-          "bytes": 2658659,
-          "thumbBytes": 74484
+          "height": 102207,
+          "bytes": 2640442,
+          "thumbBytes": 75038
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -2666,9 +2666,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10348,
+          "content": 10344,
           "chrome": 13,
-          "total": 10361
+          "total": 10357
         },
         "links": {
           "content": 168,
@@ -5247,8 +5247,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "db74e88a209593dcbe8cb8b17cb5cff4ff4441fd2dd9a5b14cf136dadfdce269",
-    "generatedAt": "2026-12-12T07:37:24.983Z",
+    "generationId": "4590c61d08f07fc4b1ad0829df8c86170ee73699629d56b6c36e8f33e7824b1e",
+    "generatedAt": "2026-12-13T14:08:27.964Z",
     "complete": true,
     "required": 126,
     "success": 126,
@@ -5291,18 +5291,18 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation db74e88a2095 (RRP-201)",
+    "capture": "Record capture generation 4590c61d08f0 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-12T07:37:32.837Z",
+    "generatedAt": "2026-12-13T14:08:38.943Z",
     "rows": 99,
     "measured": 99,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 186359,
+      "content": 186355,
       "chrome": 62226
     },
     "links": {
