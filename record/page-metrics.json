@@ -76,7 +76,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:03.253Z",
+        "capturedAt": "2026-12-16T12:04:07.494Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -128,7 +128,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:29.056Z",
+        "capturedAt": "2026-12-16T12:26:02.550Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -180,7 +180,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:12.440Z",
+        "capturedAt": "2026-12-16T12:05:47.070Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -232,7 +232,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:09.761Z",
+        "capturedAt": "2026-12-16T12:26:02.551Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -286,7 +286,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:03.274Z",
+        "capturedAt": "2026-12-16T12:04:07.574Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -340,7 +340,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:29.056Z",
+        "capturedAt": "2026-12-16T12:26:02.551Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -392,7 +392,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:12.441Z",
+        "capturedAt": "2026-12-16T12:05:47.070Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -444,7 +444,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:09.762Z",
+        "capturedAt": "2026-12-16T12:26:12.703Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -496,7 +496,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:06.746Z",
+        "capturedAt": "2026-12-16T12:10:42.123Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -550,7 +550,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:15.769Z",
+        "capturedAt": "2026-12-16T12:13:06.453Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -604,7 +604,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:03.279Z",
+        "capturedAt": "2026-12-16T12:04:07.575Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -656,7 +656,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:29.057Z",
+        "capturedAt": "2026-12-16T12:26:12.846Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -708,7 +708,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:12.441Z",
+        "capturedAt": "2026-12-16T12:05:47.070Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -760,7 +760,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:06.746Z",
+        "capturedAt": "2026-12-16T12:10:42.179Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -812,7 +812,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:20.619Z",
+        "capturedAt": "2026-12-16T12:26:40.555Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -864,7 +864,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:16.990Z",
+        "capturedAt": "2026-12-16T12:10:56.480Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -918,7 +918,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:24.414Z",
+        "capturedAt": "2026-12-16T12:13:20.339Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -970,7 +970,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:20.385Z",
+        "capturedAt": "2026-12-16T12:04:34.593Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1024,21 +1024,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:37.473Z",
+        "capturedAt": "2026-12-16T12:26:41.445Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 8997,
-          "bytes": 704878,
-          "thumbBytes": 90187
+          "bytes": 583329,
+          "thumbBytes": 81796
         },
         "mobile": {
           "width": 390,
           "height": 13248,
-          "bytes": 501789,
-          "thumbBytes": 432229
+          "bytes": 473598,
+          "thumbBytes": 406633
         },
         "thumb": "/record/shots/thumbs/news-desktop.avif"
       },
@@ -1076,7 +1076,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:30.029Z",
+        "capturedAt": "2026-12-16T12:06:02.301Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1128,7 +1128,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:22.052Z",
+        "capturedAt": "2026-12-16T12:26:51.442Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1180,7 +1180,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:19.770Z",
+        "capturedAt": "2026-12-16T12:11:01.313Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1232,7 +1232,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:28.182Z",
+        "capturedAt": "2026-12-16T12:13:26.248Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1284,7 +1284,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:24.646Z",
+        "capturedAt": "2026-12-16T12:04:43.074Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1336,7 +1336,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:45.353Z",
+        "capturedAt": "2026-12-16T12:27:18.573Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1388,7 +1388,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:31.756Z",
+        "capturedAt": "2026-12-16T12:06:05.387Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1440,7 +1440,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:24.954Z",
+        "capturedAt": "2026-12-16T12:27:23.371Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1492,7 +1492,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:21.406Z",
+        "capturedAt": "2026-12-16T12:11:05.297Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1544,7 +1544,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:28.207Z",
+        "capturedAt": "2026-12-16T12:13:27.102Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1596,7 +1596,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:25.595Z",
+        "capturedAt": "2026-12-16T12:04:43.185Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1648,7 +1648,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:24:47.456Z",
+        "capturedAt": "2026-12-16T12:27:36.535Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1700,7 +1700,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:32.635Z",
+        "capturedAt": "2026-12-16T12:06:05.929Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1752,7 +1752,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:38.948Z",
+        "capturedAt": "2026-12-16T12:27:41.866Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1804,7 +1804,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:34.257Z",
+        "capturedAt": "2026-12-16T12:11:22.179Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1856,7 +1856,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:39.132Z",
+        "capturedAt": "2026-12-16T12:13:45.739Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1908,7 +1908,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:00.653Z",
+        "capturedAt": "2026-12-16T12:27:46.137Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2482,21 +2482,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-13T14:31:33.743Z",
+        "capturedAt": "2026-12-16T12:06:23.267Z",
         "selfCapture": true,
-        "depictsGeneration": "4590c61d08f07fc4b1ad0829df8c86170ee73699629d56b6c36e8f33e7824b1e",
+        "depictsGeneration": "63913650ed0108752e0de1ac64e55d7324308a57c97a50b84867ec03b1fa0e7e",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 11806,
-          "bytes": 1050429,
-          "thumbBytes": 122317
+          "bytes": 1050599,
+          "thumbBytes": 122308
         },
         "mobile": {
           "width": 390,
           "height": 18099,
-          "bytes": 593932,
-          "thumbBytes": 438183
+          "bytes": 593558,
+          "thumbBytes": 437905
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -2534,21 +2534,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-13T14:31:29.897Z",
+        "capturedAt": "2026-12-16T12:28:00.670Z",
         "selfCapture": true,
-        "depictsGeneration": "4590c61d08f07fc4b1ad0829df8c86170ee73699629d56b6c36e8f33e7824b1e",
+        "depictsGeneration": "63913650ed0108752e0de1ac64e55d7324308a57c97a50b84867ec03b1fa0e7e",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 18346,
-          "bytes": 1471792,
-          "thumbBytes": 145208
+          "bytes": 1473079,
+          "thumbBytes": 145313
         },
         "mobile": {
           "width": 390,
           "height": 41065,
-          "bytes": 797542,
-          "thumbBytes": 135104
+          "bytes": 797588,
+          "thumbBytes": 135105
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
       },
@@ -2638,21 +2638,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-13T14:31:56.614Z",
+        "capturedAt": "2026-12-16T12:11:24.913Z",
         "selfCapture": true,
-        "depictsGeneration": "4590c61d08f07fc4b1ad0829df8c86170ee73699629d56b6c36e8f33e7824b1e",
+        "depictsGeneration": "63913650ed0108752e0de1ac64e55d7324308a57c97a50b84867ec03b1fa0e7e",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 42697,
-          "bytes": 3029313,
-          "thumbBytes": 417139
+          "bytes": 3029132,
+          "thumbBytes": 416987
         },
         "mobile": {
           "width": 390,
           "height": 102207,
-          "bytes": 2640232,
-          "thumbBytes": 74980
+          "bytes": 2640399,
+          "thumbBytes": 74830
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -2794,7 +2794,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:41.870Z",
+        "capturedAt": "2026-12-16T12:13:49.613Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2846,7 +2846,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:50.943Z",
+        "capturedAt": "2026-12-16T12:06:24.265Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2900,7 +2900,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:53.477Z",
+        "capturedAt": "2026-12-16T12:28:22.874Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2954,7 +2954,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:52.622Z",
+        "capturedAt": "2026-12-16T12:11:52.822Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3006,7 +3006,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:48.606Z",
+        "capturedAt": "2026-12-16T12:13:59.620Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3058,7 +3058,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:28:53.581Z",
+        "capturedAt": "2026-12-16T12:28:39.367Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3112,21 +3112,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:31:58.697Z",
+        "capturedAt": "2026-12-16T12:12:01.007Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 23202,
-          "bytes": 1906661,
-          "thumbBytes": 188103
+          "bytes": 1906440,
+          "thumbBytes": 188099
         },
         "mobile": {
           "width": 390,
           "height": 45800,
-          "bytes": 1817276,
-          "thumbBytes": 163306
+          "bytes": 1817110,
+          "thumbBytes": 163197
         },
         "thumb": "/record/shots/thumbs/research-open-data-desktop.avif"
       },
@@ -3164,7 +3164,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:46.614Z",
+        "capturedAt": "2026-12-16T12:05:15.721Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3218,7 +3218,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:11.285Z",
+        "capturedAt": "2026-12-16T12:28:45.474Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3270,7 +3270,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:01.919Z",
+        "capturedAt": "2026-12-16T12:06:37.972Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3322,7 +3322,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:02.656Z",
+        "capturedAt": "2026-12-16T12:28:53.881Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3374,7 +3374,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:54.834Z",
+        "capturedAt": "2026-12-16T12:05:25.683Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3426,7 +3426,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:14.254Z",
+        "capturedAt": "2026-12-16T12:29:02.162Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3478,7 +3478,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:20.054Z",
+        "capturedAt": "2026-12-16T12:07:00.660Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3530,21 +3530,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:04.420Z",
+        "capturedAt": "2026-12-16T12:29:08.641Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 12606,
-          "bytes": 801086,
+          "bytes": 801095,
           "thumbBytes": 85169
         },
         "mobile": {
           "width": 390,
           "height": 16745,
-          "bytes": 770786,
-          "thumbBytes": 583338
+          "bytes": 770775,
+          "thumbBytes": 583538
         },
         "thumb": "/record/shots/thumbs/sciences-biology-desktop.avif"
       },
@@ -3582,7 +3582,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:32:48.646Z",
+        "capturedAt": "2026-12-16T12:13:30.034Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3634,7 +3634,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:01.393Z",
+        "capturedAt": "2026-12-16T12:14:18.551Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3686,7 +3686,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:00.748Z",
+        "capturedAt": "2026-12-16T12:05:31.679Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3738,7 +3738,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:21.869Z",
+        "capturedAt": "2026-12-16T12:29:24.205Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3790,7 +3790,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:36.821Z",
+        "capturedAt": "2026-12-16T12:07:17.198Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3842,7 +3842,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:24.721Z",
+        "capturedAt": "2026-12-16T12:29:45.637Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3894,7 +3894,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:33:10.807Z",
+        "capturedAt": "2026-12-16T12:14:12.078Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3946,7 +3946,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:10.504Z",
+        "capturedAt": "2026-12-16T12:14:30.133Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3998,7 +3998,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:09.395Z",
+        "capturedAt": "2026-12-16T12:05:47.272Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4050,7 +4050,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:29.608Z",
+        "capturedAt": "2026-12-16T12:29:54.441Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4102,7 +4102,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:38.657Z",
+        "capturedAt": "2026-12-16T12:07:24.465Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4154,7 +4154,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:27.048Z",
+        "capturedAt": "2026-12-16T12:30:04.876Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4206,21 +4206,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:33:34.351Z",
+        "capturedAt": "2026-12-16T12:15:02.576Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 12039,
-          "bytes": 774826,
+          "bytes": 774629,
           "thumbBytes": 82944
         },
         "mobile": {
           "width": 390,
           "height": 15617,
-          "bytes": 719096,
-          "thumbBytes": 610604
+          "bytes": 719007,
+          "thumbBytes": 610740
         },
         "thumb": "/record/shots/thumbs/sciences-ocean-science-desktop.avif"
       },
@@ -4258,7 +4258,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:20.630Z",
+        "capturedAt": "2026-12-16T12:14:47.446Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4310,7 +4310,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:15.606Z",
+        "capturedAt": "2026-12-16T12:05:54.671Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4362,7 +4362,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:45.775Z",
+        "capturedAt": "2026-12-16T12:30:34.866Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4414,7 +4414,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:54.789Z",
+        "capturedAt": "2026-12-16T12:07:38.862Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4466,7 +4466,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:36.463Z",
+        "capturedAt": "2026-12-16T12:30:35.068Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4520,7 +4520,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:19.307Z",
+        "capturedAt": "2026-12-16T12:05:58.905Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4574,7 +4574,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:25:51.147Z",
+        "capturedAt": "2026-12-16T12:30:56.067Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4628,7 +4628,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:29:57.524Z",
+        "capturedAt": "2026-12-16T12:31:09.877Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4680,7 +4680,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:34:15.450Z",
+        "capturedAt": "2026-12-16T12:16:32.614Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4732,7 +4732,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:25.648Z",
+        "capturedAt": "2026-12-16T12:06:08.774Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4784,7 +4784,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:00.159Z",
+        "capturedAt": "2026-12-16T12:31:14.343Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4838,21 +4838,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:27:19.019Z",
+        "capturedAt": "2026-12-16T12:07:59.566Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 11485,
-          "bytes": 678621,
-          "thumbBytes": 81930
+          "bytes": 678670,
+          "thumbBytes": 81879
         },
         "mobile": {
           "width": 390,
           "height": 15867,
-          "bytes": 728415,
-          "thumbBytes": 618924
+          "bytes": 728425,
+          "thumbBytes": 618699
         },
         "thumb": "/record/shots/thumbs/technology-computer-science-desktop.avif"
       },
@@ -4890,7 +4890,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:02.838Z",
+        "capturedAt": "2026-12-16T12:31:21.933Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4942,7 +4942,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:34:22.169Z",
+        "capturedAt": "2026-12-16T12:16:40.512Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4994,21 +4994,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:34.005Z",
+        "capturedAt": "2026-12-16T12:15:04.919Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 11092,
-          "bytes": 625656,
+          "bytes": 625680,
           "thumbBytes": 78848
         },
         "mobile": {
           "width": 390,
           "height": 14646,
-          "bytes": 669459,
-          "thumbBytes": 570761
+          "bytes": 669553,
+          "thumbBytes": 570814
         },
         "thumb": "/record/shots/thumbs/technology-machine-intelligence-desktop.avif"
       },
@@ -5046,7 +5046,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:25.785Z",
+        "capturedAt": "2026-12-16T12:06:12.475Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5098,7 +5098,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:26:02.890Z",
+        "capturedAt": "2026-12-16T12:31:26.955Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5150,7 +5150,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:27:24.255Z",
+        "capturedAt": "2026-12-16T12:08:00.484Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5202,7 +5202,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-12T07:30:03.521Z",
+        "capturedAt": "2026-12-16T12:31:58.848Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5247,8 +5247,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "63913650ed0108752e0de1ac64e55d7324308a57c97a50b84867ec03b1fa0e7e",
-    "generatedAt": "2026-12-13T14:37:10.626Z",
+    "generationId": "589947a324d1145e5104b5300bc1978b0de6f6139b21888e0850d53fb51e7cbc",
+    "generatedAt": "2026-12-16T12:32:11.840Z",
     "complete": true,
     "required": 126,
     "success": 126,
@@ -5291,12 +5291,12 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation 63913650ed01 (RRP-201)",
+    "capture": "Record capture generation 589947a324d1 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-13T14:37:16.609Z",
+    "generatedAt": "2026-12-16T12:32:28.183Z",
     "rows": 99,
     "measured": 99,
     "unzoned": 0,
