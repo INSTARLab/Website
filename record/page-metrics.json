@@ -1,10 +1,10 @@
 {
-  "sitePages": 99,
-  "indexablePages": 98,
+  "sitePages": 127,
+  "indexablePages": 125,
   "editorialPages": 73,
   "researchBriefs": 16,
   "publicMediaPolicies": 81,
-  "routeFamilies": 11,
+  "routeFamilies": 13,
   "recordPages": 16,
   "sourceFiles": 8,
   "buildSurface": "Static Astro output for GitHub Pages-compatible delivery",
@@ -16,13 +16,13 @@
     },
     {
       "family": "Core",
-      "routes": 8,
-      "indexable": 7
+      "routes": 12,
+      "indexable": 11
     },
     {
       "family": "Community",
-      "routes": 7,
-      "indexable": 7
+      "routes": 8,
+      "indexable": 8
     },
     {
       "family": "Fellowship",
@@ -30,9 +30,14 @@
       "indexable": 1
     },
     {
+      "family": "Funders",
+      "routes": 9,
+      "indexable": 9
+    },
+    {
       "family": "Labs",
-      "routes": 3,
-      "indexable": 3
+      "routes": 4,
+      "indexable": 4
     },
     {
       "family": "Research brief",
@@ -46,23 +51,28 @@
     },
     {
       "family": "Research",
-      "routes": 11,
-      "indexable": 11
+      "routes": 18,
+      "indexable": 18
     },
     {
       "family": "Sciences",
-      "routes": 22,
-      "indexable": 22
+      "routes": 23,
+      "indexable": 23
+    },
+    {
+      "family": "Utility",
+      "routes": 1,
+      "indexable": 0
     },
     {
       "family": "Tech transfer",
-      "routes": 4,
-      "indexable": 4
+      "routes": 7,
+      "indexable": 7
     },
     {
       "family": "Technology",
-      "routes": 9,
-      "indexable": 9
+      "routes": 10,
+      "indexable": 10
     }
   ],
   "routes": [
@@ -76,7 +86,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:24.410Z",
+        "capturedAt": "2026-12-20T15:40:38.105Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -128,7 +138,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:18:59.523Z",
+        "capturedAt": "2026-12-20T15:40:38.169Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -180,7 +190,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:27.932Z",
+        "capturedAt": "2026-12-20T13:15:38.396Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -232,7 +242,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:52:40.711Z",
+        "capturedAt": "2026-12-20T15:40:38.173Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -275,6 +285,110 @@
       }
     },
     {
+      "path": "/capability-statement/",
+      "title": "Capability Statement",
+      "family": "Core",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:58:44.720Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2111,
+          "bytes": 147263,
+          "thumbBytes": 14010
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4034,
+          "bytes": 139784,
+          "thumbBytes": 120361
+        },
+        "thumb": "/record/shots/thumbs/capability-statement-desktop.avif"
+      },
+      "measured": {
+        "route": "/capability-statement/",
+        "status": "measured",
+        "title": "Capability Statement — INSTAR Lab",
+        "description": "One-page capability statement for INSTAR Lab Inc., a 501(c)(3) nonprofit research institute: research areas, ways to partner, verifiable nonprofit standing, and contact paths. Download it as a PDF.",
+        "canonical": "https://www.instarlab.org/capability-statement/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 297,
+          "chrome": 745,
+          "total": 1042
+        },
+        "links": {
+          "content": 24,
+          "chrome": 181
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/community/",
+      "title": "Community",
+      "family": "Community",
+      "kind": "section",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:53:49.639Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2439,
+          "bytes": 140285,
+          "thumbBytes": 17220
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4092,
+          "bytes": 124677,
+          "thumbBytes": 106727
+        },
+        "thumb": "/record/shots/thumbs/community-desktop.avif"
+      },
+      "measured": {
+        "route": "/community/",
+        "status": "measured",
+        "title": "Community — INSTAR Lab",
+        "description": "The INSTAR Lab community pages: about the institute and its leadership, ways to work with it, partner, give or join, and how to get in touch.",
+        "canonical": "https://www.instarlab.org/community/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 180,
+          "chrome": 744,
+          "total": 924
+        },
+        "links": {
+          "content": 10,
+          "chrome": 180
+        },
+        "images": {
+          "total": 8,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/community/about-us/",
       "title": "About Us — INSTAR Lab Community",
       "family": "Community",
@@ -286,7 +400,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:58:55.982Z",
+        "capturedAt": "2026-12-20T13:23:32.325Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -340,7 +454,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:10.982Z",
+        "capturedAt": "2026-12-20T13:22:06.665Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -392,7 +506,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:24.412Z",
+        "capturedAt": "2026-12-20T15:40:47.417Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -444,7 +558,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:18:59.531Z",
+        "capturedAt": "2026-12-20T15:40:48.151Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -496,7 +610,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:27.933Z",
+        "capturedAt": "2026-12-20T13:15:38.493Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -550,7 +664,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:52:40.774Z",
+        "capturedAt": "2026-12-20T15:40:58.190Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -604,7 +718,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:58:55.994Z",
+        "capturedAt": "2026-12-20T13:23:32.331Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -656,7 +770,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:10.989Z",
+        "capturedAt": "2026-12-20T13:22:06.665Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -751,6 +865,58 @@
       }
     },
     {
+      "path": "/faq/",
+      "title": "Frequently Asked Questions",
+      "family": "Core",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:43:34.698Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 5615,
+          "bytes": 279147,
+          "thumbBytes": 36996
+        },
+        "mobile": {
+          "width": 390,
+          "height": 7037,
+          "bytes": 246306,
+          "thumbBytes": 210875
+        },
+        "thumb": "/record/shots/thumbs/faq-desktop.avif"
+      },
+      "measured": {
+        "route": "/faq/",
+        "status": "measured",
+        "title": "Frequently Asked Questions — INSTAR Lab",
+        "description": "Verified answers about INSTAR Lab’s nonprofit standing, contact paths, fellowship pathways, and research inquiries, with pending questions marked honestly.",
+        "canonical": "https://www.instarlab.org/faq/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 1450,
+          "chrome": 746,
+          "total": 2196
+        },
+        "links": {
+          "content": 30,
+          "chrome": 181
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/fellowship/",
       "title": "INSTAR Lab R&D Fellowships — International and Resident Scholars",
       "family": "Fellowship",
@@ -760,7 +926,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:24.413Z",
+        "capturedAt": "2026-12-20T15:41:00.403Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -803,6 +969,526 @@
       }
     },
     {
+      "path": "/funders/",
+      "title": "Fund and Partner with INSTAR Lab",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:53:49.796Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 6562,
+          "bytes": 443150,
+          "thumbBytes": 45578
+        },
+        "mobile": {
+          "width": 390,
+          "height": 10165,
+          "bytes": 425858,
+          "thumbBytes": 366312
+        },
+        "thumb": "/record/shots/thumbs/funders-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/",
+        "status": "measured",
+        "title": "Fund and Partner with INSTAR Lab — Funders and Research Partners",
+        "description": "A guided path for funders, donors and research partners: verify INSTAR Lab’s nonprofit standing, see our research interests, learn the ways to support with honest status, and how STTR collaborations work.",
+        "canonical": "https://www.instarlab.org/funders/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 1825,
+          "chrome": 751,
+          "total": 2576
+        },
+        "links": {
+          "content": 26,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-by-the-numbers/",
+      "title": "STTR by the Numbers",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:19:24.676Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 15113,
+          "bytes": 932562,
+          "thumbBytes": 104424
+        },
+        "mobile": {
+          "width": 390,
+          "height": 20004,
+          "bytes": 924306,
+          "thumbBytes": 516353
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-by-the-numbers-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-by-the-numbers/",
+        "status": "measured",
+        "title": "STTR by the Numbers — Public Federal Award Counts",
+        "description": "How many STTR awards NIH and NSF make each year, counted from their public award databases. Charts with table alternatives, the exact queries used, and what the counts do and do not show.",
+        "canonical": "https://www.instarlab.org/funders/sttr-by-the-numbers/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 5877,
+          "chrome": 749,
+          "total": 6626
+        },
+        "links": {
+          "content": 6,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/",
+      "title": "STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T15:41:13.174Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3419,
+          "bytes": 290979,
+          "thumbBytes": 28447
+        },
+        "mobile": {
+          "width": 390,
+          "height": 5977,
+          "bytes": 277079,
+          "thumbBytes": 237780
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/",
+        "status": "measured",
+        "title": "STTR in Practice — Public Award Examples",
+        "description": "Examples of how STTR collaborations between small businesses and research institutions look in official federal award records. All are other organisations’ awards; INSTAR Lab has not yet held an STTR award.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 785,
+          "chrome": 747,
+          "total": 1532
+        },
+        "links": {
+          "content": 8,
+          "chrome": 182
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
+      "title": "A small, low-cost camera that sees colour in detail — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:34:28.834Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3221,
+          "bytes": 173865,
+          "thumbBytes": 20746
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4255,
+          "bytes": 185030,
+          "thumbBytes": 159058
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-curved-grating-spectrometer-nsf-phase-i-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
+        "status": "measured",
+        "title": "A small, low-cost camera that sees colour in detail — STTR in Practice",
+        "description": "A public NSF STTR Phase I award to Syzygy Optics LLC, as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 430,
+          "chrome": 753,
+          "total": 1183
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
+      "title": "An early-warning blood profile for dementia risk — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:43:44.162Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3113,
+          "bytes": 165985,
+          "thumbBytes": 19905
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4164,
+          "bytes": 173600,
+          "thumbBytes": 149303
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-dementia-risk-blood-test-nia-phase-i-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
+        "status": "measured",
+        "title": "An early-warning blood profile for dementia risk — STTR in Practice",
+        "description": "A public NIH STTR Phase I award to OmegaQuant Analytics, LLC, as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 397,
+          "chrome": 751,
+          "total": 1148
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
+      "title": "Measuring a baby’s oxygen level through the mother’s abdomen — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:58:52.252Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2996,
+          "bytes": 153327,
+          "thumbBytes": 19602
+        },
+        "mobile": {
+          "width": 390,
+          "height": 3944,
+          "bytes": 162056,
+          "thumbBytes": 139565
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-fetal-oxygen-monitor-nsf-phase-ii-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
+        "status": "measured",
+        "title": "Measuring a baby’s oxygen level through the mother’s abdomen — STTR in Practice",
+        "description": "A public NSF STTR Phase II award to StorX Technologies, Inc., as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 358,
+          "chrome": 753,
+          "total": 1111
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
+      "title": "Antibody drug candidates for hearing loss — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:54:05.907Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3093,
+          "bytes": 169884,
+          "thumbBytes": 19751
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4163,
+          "bytes": 174644,
+          "thumbBytes": 149834
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-hearing-loss-antibodies-nidcd-phase-i-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
+        "status": "measured",
+        "title": "Antibody drug candidates for hearing loss — STTR in Practice",
+        "description": "A public NIH STTR Phase I award to Zebra Biologics, Inc., as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 406,
+          "chrome": 750,
+          "total": 1156
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
+      "title": "Trackable particles for heart-repair therapy — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:19:34.850Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3045,
+          "bytes": 158330,
+          "thumbBytes": 19529
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4101,
+          "bytes": 165927,
+          "thumbBytes": 142980
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-heart-repair-imaging-nhlbi-phase-i-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
+        "status": "measured",
+        "title": "Trackable particles for heart-repair therapy — STTR in Practice",
+        "description": "A public NIH STTR Phase I award to 5M Biomed, LLC, as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 385,
+          "chrome": 749,
+          "total": 1134
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
+      "title": "Matching college students to mental health care — STTR in Practice",
+      "family": "Funders",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:26:39.248Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3055,
+          "bytes": 180862,
+          "thumbBytes": 19305
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4083,
+          "bytes": 167495,
+          "thumbBytes": 144072
+        },
+        "thumb": "/record/shots/thumbs/funders-sttr-in-practice-mental-health-referral-nimh-phase-ii-desktop.avif"
+      },
+      "measured": {
+        "route": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
+        "status": "measured",
+        "title": "Matching college students to mental health care — STTR in Practice",
+        "description": "A public NIH STTR Phase II award to MiResource, Inc., as its official record states it. INSTAR Lab was not involved.",
+        "canonical": "https://www.instarlab.org/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 383,
+          "chrome": 751,
+          "total": 1134
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/labs/",
+      "title": "Laboratories",
+      "family": "Labs",
+      "kind": "section",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T13:15:38.513Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2842,
+          "bytes": 201106,
+          "thumbBytes": 23295
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4253,
+          "bytes": 172107,
+          "thumbBytes": 147541
+        },
+        "thumb": "/record/shots/thumbs/labs-desktop.avif"
+      },
+      "measured": {
+        "route": "/labs/",
+        "status": "measured",
+        "title": "Laboratories — INSTAR Lab",
+        "description": "The three INSTAR Lab laboratory pages, each with a source-backed overview of its field: open questions, methods, limits, an interactive explainer and numbered sources.",
+        "canonical": "https://www.instarlab.org/labs/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 324,
+          "chrome": 744,
+          "total": 1068
+        },
+        "links": {
+          "content": 11,
+          "chrome": 180
+        },
+        "images": {
+          "total": 4,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/labs/biometric-security/",
       "title": "Biometrics & Drone Sensing — INSTAR Lab",
       "family": "Labs",
@@ -812,7 +1498,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:52:40.801Z",
+        "capturedAt": "2026-12-20T15:41:13.938Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -864,7 +1550,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:58:55.999Z",
+        "capturedAt": "2026-12-20T13:23:32.393Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -918,7 +1604,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:10.990Z",
+        "capturedAt": "2026-12-20T13:22:06.666Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -970,7 +1656,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:38.522Z",
+        "capturedAt": "2026-12-20T15:41:19.172Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1076,7 +1762,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:07.794Z",
+        "capturedAt": "2026-12-20T15:41:27.170Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1128,7 +1814,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:36.493Z",
+        "capturedAt": "2026-12-20T13:15:48.472Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1180,7 +1866,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:52:51.298Z",
+        "capturedAt": "2026-12-20T15:41:27.747Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1232,7 +1918,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:59:09.887Z",
+        "capturedAt": "2026-12-20T13:23:45.404Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1284,7 +1970,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:20.377Z",
+        "capturedAt": "2026-12-20T13:22:14.120Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1336,7 +2022,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:45.803Z",
+        "capturedAt": "2026-12-20T15:41:45.870Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1388,7 +2074,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:12.155Z",
+        "capturedAt": "2026-12-20T15:41:50.369Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1440,7 +2126,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:38.077Z",
+        "capturedAt": "2026-12-20T13:15:51.670Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1492,7 +2178,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:52:58.293Z",
+        "capturedAt": "2026-12-20T15:41:53.965Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1544,7 +2230,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:59:19.360Z",
+        "capturedAt": "2026-12-20T13:23:53.017Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1596,7 +2282,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:23.399Z",
+        "capturedAt": "2026-12-20T13:22:16.227Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1648,7 +2334,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:20:48.290Z",
+        "capturedAt": "2026-12-20T15:42:01.969Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1700,7 +2386,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:14.050Z",
+        "capturedAt": "2026-12-20T15:42:05.189Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1752,7 +2438,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:40.228Z",
+        "capturedAt": "2026-12-20T13:15:54.796Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1804,7 +2490,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:53:11.353Z",
+        "capturedAt": "2026-12-20T15:42:08.690Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1856,7 +2542,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:59:42.159Z",
+        "capturedAt": "2026-12-20T13:24:16.218Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1899,6 +2585,58 @@
       }
     },
     {
+      "path": "/press/",
+      "title": "Press kit",
+      "family": "Core",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:20:43.593Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 5376,
+          "bytes": 301206,
+          "thumbBytes": 36265
+        },
+        "mobile": {
+          "width": 390,
+          "height": 8296,
+          "bytes": 276951,
+          "thumbBytes": 236252
+        },
+        "thumb": "/record/shots/thumbs/press-desktop.avif"
+      },
+      "measured": {
+        "route": "/press/",
+        "status": "measured",
+        "title": "Press kit — INSTAR Lab",
+        "description": "Press resources for INSTAR Lab: mission boilerplate, brand marks, and media contact paths. Leadership headshots and a logo archive are not yet released.",
+        "canonical": "https://www.instarlab.org/press/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 738,
+          "chrome": 745,
+          "total": 1483
+        },
+        "links": {
+          "content": 11,
+          "chrome": 181
+        },
+        "images": {
+          "total": 3,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/privacy/",
       "title": "Privacy Policy — INSTAR Lab",
       "family": "Core",
@@ -1908,7 +2646,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:50.089Z",
+        "capturedAt": "2026-12-20T13:22:38.420Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -1960,21 +2698,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-18T09:58:48.900Z",
+        "capturedAt": "2026-12-20T15:42:18.681Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 3516,
-          "bytes": 214087,
-          "thumbBytes": 25774
+          "height": 3627,
+          "bytes": 215172,
+          "thumbBytes": 25465
         },
         "mobile": {
           "width": 390,
-          "height": 6649,
-          "bytes": 207141,
-          "thumbBytes": 176634
+          "height": 6759,
+          "bytes": 208469,
+          "thumbBytes": 177415
         },
         "thumb": "/record/shots/thumbs/record-desktop.avif"
       },
@@ -1988,9 +2726,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 1055,
+          "content": 1063,
           "chrome": 11,
-          "total": 1066
+          "total": 1074
         },
         "links": {
           "content": 57,
@@ -2482,21 +3220,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:09.222Z",
+        "capturedAt": "2026-12-20T15:42:26.749Z",
         "selfCapture": true,
         "depictsGeneration": "ea9f5837a1a1afff5a6c7fc1b962f73aff74a369359562d934680115787faf94",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 11806,
-          "bytes": 1052052,
-          "thumbBytes": 122085
+          "height": 14103,
+          "bytes": 1245615,
+          "thumbBytes": 147323
         },
         "mobile": {
           "width": 390,
-          "height": 17997,
-          "bytes": 585585,
-          "thumbBytes": 439272
+          "height": 20974,
+          "bytes": 678915,
+          "thumbBytes": 398967
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -2510,12 +3248,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 3490,
+          "content": 4068,
           "chrome": 14,
-          "total": 3504
+          "total": 4082
         },
         "links": {
-          "content": 142,
+          "content": 170,
           "chrome": 0
         },
         "images": {
@@ -2534,21 +3272,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:29.716Z",
+        "capturedAt": "2026-12-20T13:16:13.171Z",
         "selfCapture": true,
         "depictsGeneration": "ea9f5837a1a1afff5a6c7fc1b962f73aff74a369359562d934680115787faf94",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 18346,
-          "bytes": 1465582,
-          "thumbBytes": 144891
+          "height": 22103,
+          "bytes": 1696433,
+          "thumbBytes": 170082
         },
         "mobile": {
           "width": 390,
-          "height": 40963,
-          "bytes": 797737,
-          "thumbBytes": 135328
+          "height": 46475,
+          "bytes": 917869,
+          "thumbBytes": 124733
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
       },
@@ -2562,12 +3300,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 9277,
+          "content": 10802,
           "chrome": 13,
-          "total": 9290
+          "total": 10815
         },
         "links": {
-          "content": 455,
+          "content": 567,
           "chrome": 0
         },
         "images": {
@@ -2638,7 +3376,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:52.735Z",
+        "capturedAt": "2026-12-20T15:42:32.925Z",
         "selfCapture": true,
         "depictsGeneration": "ea9f5837a1a1afff5a6c7fc1b962f73aff74a369359562d934680115787faf94",
         "failure": null,
@@ -2837,6 +3575,110 @@
       }
     },
     {
+      "path": "/research/at-a-glance/",
+      "title": "Research at a glance",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T13:24:16.403Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 10141,
+          "bytes": 520481,
+          "thumbBytes": 64161
+        },
+        "mobile": {
+          "width": 390,
+          "height": 16602,
+          "bytes": 494941,
+          "thumbBytes": 385997
+        },
+        "thumb": "/record/shots/thumbs/research-at-a-glance-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/at-a-glance/",
+        "status": "measured",
+        "title": "Research at a glance — INSTAR Lab",
+        "description": "Charts and tables of what this site publishes and where it comes from: program pages, open datasets, research briefs and outputs, counted from the site itself.",
+        "canonical": "https://www.instarlab.org/research/at-a-glance/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 2463,
+          "chrome": 747,
+          "total": 3210
+        },
+        "links": {
+          "content": 131,
+          "chrome": 182
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/research/connections/",
+      "title": "Research Connections",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:27:34.375Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 4424,
+          "bytes": 278277,
+          "thumbBytes": 34794
+        },
+        "mobile": {
+          "width": 390,
+          "height": 6094,
+          "bytes": 126662,
+          "thumbBytes": 120435
+        },
+        "thumb": "/record/shots/thumbs/research-connections-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/connections/",
+        "status": "measured",
+        "title": "Research Connections — INSTAR Lab",
+        "description": "A diagram of the 31 INSTAR Lab program pages and the 14 pairs that cite at least one source in common, with every pair listed in a table.",
+        "canonical": "https://www.instarlab.org/research/connections/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 802,
+          "chrome": 745,
+          "total": 1547
+        },
+        "links": {
+          "content": 135,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/research/consortium/",
       "title": "INSTAR Consortium — Collaborative Research Network",
       "family": "Research",
@@ -2846,7 +3688,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:59:44.248Z",
+        "capturedAt": "2026-12-20T13:22:42.077Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2900,7 +3742,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:54.093Z",
+        "capturedAt": "2026-12-20T15:42:46.469Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2954,7 +3796,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:12.142Z",
+        "capturedAt": "2026-12-20T15:43:02.469Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3006,7 +3848,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:30.447Z",
+        "capturedAt": "2026-12-20T13:16:14.501Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3049,6 +3891,162 @@
       }
     },
     {
+      "path": "/research/glossary/",
+      "title": "Research Glossary",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:21:06.281Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 15090,
+          "bytes": 976041,
+          "thumbBytes": 110022
+        },
+        "mobile": {
+          "width": 390,
+          "height": 26130,
+          "bytes": 871544,
+          "thumbBytes": 304964
+        },
+        "thumb": "/record/shots/thumbs/research-glossary-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/glossary/",
+        "status": "measured",
+        "title": "Research Glossary — INSTAR Lab",
+        "description": "An A–Z list of the 120 terms defined on the 31 INSTAR Lab program pages, each definition shown as written and linked to its page.",
+        "canonical": "https://www.instarlab.org/research/glossary/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 2380,
+          "chrome": 745,
+          "total": 3125
+        },
+        "links": {
+          "content": 130,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/research/how-we-check/",
+      "title": "How this site checks a fact",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:27:34.858Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2279,
+          "bytes": 137396,
+          "thumbBytes": 15571
+        },
+        "mobile": {
+          "width": 390,
+          "height": 3936,
+          "bytes": 128706,
+          "thumbBytes": 109314
+        },
+        "thumb": "/record/shots/thumbs/research-how-we-check-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/how-we-check/",
+        "status": "measured",
+        "title": "How this site checks a fact — INSTAR Lab",
+        "description": "A step-by-step look at the checks that stand between a statement and the INSTAR Lab website: the source ledger, tests, organisation facts, the Record and the two-step release.",
+        "canonical": "https://www.instarlab.org/research/how-we-check/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 1316,
+          "chrome": 749,
+          "total": 2065
+        },
+        "links": {
+          "content": 12,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/research/index/",
+      "title": "Research A–Z Index",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T15:43:10.779Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 16831,
+          "bytes": 1519812,
+          "thumbBytes": 160627
+        },
+        "mobile": {
+          "width": 390,
+          "height": 34666,
+          "bytes": 1423539,
+          "thumbBytes": 250896
+        },
+        "thumb": "/record/shots/thumbs/research-index-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/index/",
+        "status": "measured",
+        "title": "Research A–Z Index — INSTAR Lab",
+        "description": "An A–Z, searchable index of INSTAR Lab research areas, lab field overviews, briefs, public datasets and partner affiliations, each partner shown with its verification status.",
+        "canonical": "https://www.instarlab.org/research/index/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 3736,
+          "chrome": 746,
+          "total": 4482
+        },
+        "links": {
+          "content": 131,
+          "chrome": 182
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/research/innovation/",
       "title": "Research Innovation — INSTAR Lab",
       "family": "Research",
@@ -3058,7 +4056,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:53:34.419Z",
+        "capturedAt": "2026-12-20T13:24:21.109Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3112,7 +4110,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:59:48.141Z",
+        "capturedAt": "2026-12-20T13:22:42.876Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3155,6 +4153,58 @@
       }
     },
     {
+      "path": "/research/open-data/licences/",
+      "title": "Open Data Licences",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:55:32.318Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 23685,
+          "bytes": 1432362,
+          "thumbBytes": 146486
+        },
+        "mobile": {
+          "width": 390,
+          "height": 32522,
+          "bytes": 1421103,
+          "thumbBytes": 293773
+        },
+        "thumb": "/record/shots/thumbs/research-open-data-licences-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/open-data/licences/",
+        "status": "measured",
+        "title": "Open Data Licences — INSTAR Lab",
+        "description": "How the 60 datasets in the open data catalogue are licensed: a count per licence, a plain-language summary of each standard licence from its official page, and the datasets under each.",
+        "canonical": "https://www.instarlab.org/research/open-data/licences/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 6274,
+          "chrome": 746,
+          "total": 7020
+        },
+        "links": {
+          "content": 61,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/research/opportunities/",
       "title": "Research Opportunities — INSTAR Lab",
       "family": "Research",
@@ -3164,7 +4214,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:57.605Z",
+        "capturedAt": "2026-12-20T15:43:14.966Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3218,7 +4268,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:12.220Z",
+        "capturedAt": "2026-12-20T15:43:36.870Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3270,7 +4320,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:38.536Z",
+        "capturedAt": "2026-12-20T13:16:16.674Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3322,7 +4372,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:46:57.300Z",
+        "capturedAt": "2026-12-20T15:43:54.799Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3365,6 +4415,110 @@
       }
     },
     {
+      "path": "/research/sources/",
+      "title": "Research Sources",
+      "family": "Research",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:59:41.330Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 84221,
+          "bytes": 5164703,
+          "thumbBytes": 166267
+        },
+        "mobile": {
+          "width": 390,
+          "height": 137292,
+          "bytes": 5213260,
+          "thumbBytes": 56105
+        },
+        "thumb": "/record/shots/thumbs/research-sources-desktop.avif"
+      },
+      "measured": {
+        "route": "/research/sources/",
+        "status": "measured",
+        "title": "Research Sources — INSTAR Lab",
+        "description": "One searchable list of the 373 published works cited by the INSTAR Lab program pages, laboratory pages and research briefs, each linked back to the pages that cite it.",
+        "canonical": "https://www.instarlab.org/research/sources/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 20420,
+          "chrome": 745,
+          "total": 21165
+        },
+        "links": {
+          "content": 449,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/sciences/",
+      "title": "Sciences",
+      "family": "Sciences",
+      "kind": "section",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:55:41.014Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 5513,
+          "bytes": 413593,
+          "thumbBytes": 44872
+        },
+        "mobile": {
+          "width": 390,
+          "height": 11956,
+          "bytes": 392348,
+          "thumbBytes": 333511
+        },
+        "thumb": "/record/shots/thumbs/sciences-desktop.avif"
+      },
+      "measured": {
+        "route": "/sciences/",
+        "status": "measured",
+        "title": "Sciences — INSTAR Lab",
+        "description": "Every sciences page on the INSTAR Lab site, from agriculture to sociology: each a source-backed overview of a field with open questions, methods, an interactive explainer and numbered sources.",
+        "canonical": "https://www.instarlab.org/sciences/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 973,
+          "chrome": 744,
+          "total": 1717
+        },
+        "links": {
+          "content": 28,
+          "chrome": 180
+        },
+        "images": {
+          "total": 23,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/sciences/agriculture/",
       "title": "Agriculture Research — INSTAR Lab Sciences",
       "family": "Sciences",
@@ -3374,7 +4528,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:53:49.910Z",
+        "capturedAt": "2026-12-20T13:24:35.191Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3426,7 +4580,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:00:01.488Z",
+        "capturedAt": "2026-12-20T13:22:53.038Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3478,7 +4632,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:02:06.570Z",
+        "capturedAt": "2026-12-20T15:44:14.292Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3530,7 +4684,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:27.602Z",
+        "capturedAt": "2026-12-20T15:44:20.679Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3582,7 +4736,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:19:53.818Z",
+        "capturedAt": "2026-12-20T13:16:34.088Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3634,7 +4788,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:47:21.348Z",
+        "capturedAt": "2026-12-20T15:44:52.503Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3686,7 +4840,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:53:53.400Z",
+        "capturedAt": "2026-12-20T13:24:47.021Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3738,7 +4892,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:00:16.183Z",
+        "capturedAt": "2026-12-20T13:23:09.720Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3790,7 +4944,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:02:08.354Z",
+        "capturedAt": "2026-12-20T15:45:01.473Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3842,7 +4996,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:30.190Z",
+        "capturedAt": "2026-12-20T15:45:34.852Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3894,7 +5048,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:20:23.115Z",
+        "capturedAt": "2026-12-20T13:16:57.681Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3946,7 +5100,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:47:52.316Z",
+        "capturedAt": "2026-12-20T15:45:39.995Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3998,7 +5152,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:54:00.602Z",
+        "capturedAt": "2026-12-20T13:24:59.100Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4050,7 +5204,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:00:46.672Z",
+        "capturedAt": "2026-12-20T13:23:23.587Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4064,7 +5218,7 @@
           "width": 390,
           "height": 14477,
           "bytes": 666871,
-          "thumbBytes": 572853
+          "thumbBytes": 573106
         },
         "thumb": "/record/shots/thumbs/sciences-materials-science-desktop.avif"
       },
@@ -4102,7 +5256,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:02:24.874Z",
+        "capturedAt": "2026-12-20T15:46:21.750Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4154,7 +5308,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:21:58.617Z",
+        "capturedAt": "2026-12-20T15:46:36.589Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4206,7 +5360,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:20:30.117Z",
+        "capturedAt": "2026-12-20T13:17:09.197Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4258,7 +5412,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:47:57.394Z",
+        "capturedAt": "2026-12-20T15:47:02.270Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4310,7 +5464,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:54:36.102Z",
+        "capturedAt": "2026-12-20T13:25:19.099Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4362,7 +5516,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:00:57.092Z",
+        "capturedAt": "2026-12-20T13:23:38.343Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4414,7 +5568,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:02:41.921Z",
+        "capturedAt": "2026-12-20T15:47:03.826Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4466,7 +5620,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:22:15.708Z",
+        "capturedAt": "2026-12-20T15:47:17.567Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4509,6 +5663,110 @@
       }
     },
     {
+      "path": "/search/",
+      "title": "Search",
+      "family": "Utility",
+      "kind": "utility",
+      "indexable": false,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T00:02:06.232Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 8940,
+          "bytes": 807703,
+          "thumbBytes": 89271
+        },
+        "mobile": {
+          "width": 390,
+          "height": 23251,
+          "bytes": 828716,
+          "thumbBytes": 359063
+        },
+        "thumb": "/record/shots/thumbs/search-desktop.avif"
+      },
+      "measured": {
+        "route": "/search/",
+        "status": "measured",
+        "title": "Search — INSTAR Lab",
+        "description": "Search INSTAR Lab research, science, technology, fellowship, partnership, and community pages.",
+        "canonical": "https://www.instarlab.org/search/",
+        "indexable": false,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 2545,
+          "chrome": 744,
+          "total": 3289
+        },
+        "links": {
+          "content": 77,
+          "chrome": 180
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
+      "path": "/tech-transfer/",
+      "title": "Technology Transfer",
+      "family": "Tech transfer",
+      "kind": "section",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:57:13.198Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 2187,
+          "bytes": 161361,
+          "thumbBytes": 20328
+        },
+        "mobile": {
+          "width": 390,
+          "height": 3913,
+          "bytes": 140270,
+          "thumbBytes": 121038
+        },
+        "thumb": "/record/shots/thumbs/tech-transfer-desktop.avif"
+      },
+      "measured": {
+        "route": "/tech-transfer/",
+        "status": "measured",
+        "title": "Technology Transfer — INSTAR Lab",
+        "description": "The INSTAR Lab technology-transfer pages: how STTR partnerships work, the enterprise R&amp;D model, the research portfolio and the workshop formats.",
+        "canonical": "https://www.instarlab.org/tech-transfer/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 206,
+          "chrome": 745,
+          "total": 951
+        },
+        "links": {
+          "content": 9,
+          "chrome": 180
+        },
+        "images": {
+          "total": 7,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/tech-transfer/enterprise-rd/",
       "title": "Enterprise R&D — INSTAR Lab Technology Transfer",
       "family": "Tech transfer",
@@ -4520,7 +5778,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:20:31.816Z",
+        "capturedAt": "2026-12-20T13:17:18.269Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4574,7 +5832,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:48:28.211Z",
+        "capturedAt": "2026-12-20T15:47:34.065Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4617,6 +5875,58 @@
       }
     },
     {
+      "path": "/tech-transfer/sttr-partner/",
+      "title": "Partner With a Nonprofit Research Institution for STTR",
+      "family": "Tech transfer",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T13:25:25.807Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3219,
+          "bytes": 214011,
+          "thumbBytes": 27106
+        },
+        "mobile": {
+          "width": 390,
+          "height": 4812,
+          "bytes": 208363,
+          "thumbBytes": 179420
+        },
+        "thumb": "/record/shots/thumbs/tech-transfer-sttr-partner-desktop.avif"
+      },
+      "measured": {
+        "route": "/tech-transfer/sttr-partner/",
+        "status": "measured",
+        "title": "Partner With a Nonprofit Research Institution for STTR — INSTAR Lab",
+        "description": "Small business seeking an STTR research institution partner? See what INSTAR Lab needs from you, the work-share rules, and how to send a first brief.",
+        "canonical": "https://www.instarlab.org/tech-transfer/sttr-partner/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 734,
+          "chrome": 751,
+          "total": 1485
+        },
+        "links": {
+          "content": 3,
+          "chrome": 182
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/tech-transfer/sttr-programs/",
       "title": "STTR Programs — INSTAR Lab Technology Transfer",
       "family": "Tech transfer",
@@ -4628,7 +5938,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:15.882Z",
+        "capturedAt": "2026-12-20T13:23:40.162Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4671,6 +5981,58 @@
       }
     },
     {
+      "path": "/tech-transfer/sttr-research-posture/",
+      "title": "Research Posture for STTR Teams",
+      "family": "Tech transfer",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-20T15:47:38.707Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 4365,
+          "bytes": 300393,
+          "thumbBytes": 35013
+        },
+        "mobile": {
+          "width": 390,
+          "height": 6588,
+          "bytes": 296719,
+          "thumbBytes": 255528
+        },
+        "thumb": "/record/shots/thumbs/tech-transfer-sttr-research-posture-desktop.avif"
+      },
+      "measured": {
+        "route": "/tech-transfer/sttr-research-posture/",
+        "status": "measured",
+        "title": "Research Posture for STTR Teams — INSTAR Lab",
+        "description": "What INSTAR Lab brings to an STTR team as the nonprofit research institution: research areas, planned studies, method, tools, and how a small business can propose a joint project.",
+        "canonical": "https://www.instarlab.org/tech-transfer/sttr-research-posture/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 765,
+          "chrome": 748,
+          "total": 1513
+        },
+        "links": {
+          "content": 6,
+          "chrome": 182
+        },
+        "images": {
+          "total": 2,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/tech-transfer/workshops-events/",
       "title": "Workshops & Events — INSTAR Lab Technology Transfer",
       "family": "Tech transfer",
@@ -4680,7 +6042,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:22:20.413Z",
+        "capturedAt": "2026-12-20T15:47:45.408Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4723,6 +6085,58 @@
       }
     },
     {
+      "path": "/technology/",
+      "title": "Technology",
+      "family": "Technology",
+      "kind": "section",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:23:15.807Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 3068,
+          "bytes": 233901,
+          "thumbBytes": 26976
+        },
+        "mobile": {
+          "width": 390,
+          "height": 6228,
+          "bytes": 224285,
+          "thumbBytes": 190112
+        },
+        "thumb": "/record/shots/thumbs/technology-desktop.avif"
+      },
+      "measured": {
+        "route": "/technology/",
+        "status": "measured",
+        "title": "Technology — INSTAR Lab",
+        "description": "Every technology page on the INSTAR Lab site, from augmented reality to quantum computing: each a source-backed overview of a field with open questions, methods, an interactive explainer and numbered sources.",
+        "canonical": "https://www.instarlab.org/technology/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 493,
+          "chrome": 744,
+          "total": 1237
+        },
+        "links": {
+          "content": 15,
+          "chrome": 180
+        },
+        "images": {
+          "total": 10,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/technology/augmented-reality/",
       "title": "Augmented Reality Research — INSTAR Lab Technology",
       "family": "Technology",
@@ -4732,7 +6146,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:20:44.519Z",
+        "capturedAt": "2026-12-20T13:17:29.782Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4784,7 +6198,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:48:28.615Z",
+        "capturedAt": "2026-12-20T15:47:45.411Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4838,7 +6252,7 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:54:39.583Z",
+        "capturedAt": "2026-12-20T13:25:33.422Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4890,7 +6304,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:25.458Z",
+        "capturedAt": "2026-12-20T13:23:51.762Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4942,7 +6356,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:02:58.814Z",
+        "capturedAt": "2026-12-20T15:47:53.540Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -4994,7 +6408,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:22:38.330Z",
+        "capturedAt": "2026-12-20T15:47:57.608Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5046,7 +6460,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T11:21:00.616Z",
+        "capturedAt": "2026-12-20T13:17:38.169Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5098,7 +6512,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:48:40.111Z",
+        "capturedAt": "2026-12-20T15:48:18.888Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5150,7 +6564,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T09:54:55.329Z",
+        "capturedAt": "2026-12-20T13:25:38.596Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5202,7 +6616,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T10:01:31.879Z",
+        "capturedAt": "2026-12-20T13:23:52.227Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -5243,75 +6657,98 @@
           "missingAlt": 0
         }
       }
+    },
+    {
+      "path": "/timeline/",
+      "title": "Public timeline",
+      "family": "Core",
+      "kind": "core",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-19T23:57:42.705Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 5501,
+          "bytes": 416077,
+          "thumbBytes": 43373
+        },
+        "mobile": {
+          "width": 390,
+          "height": 8752,
+          "bytes": 390175,
+          "thumbBytes": 334952
+        },
+        "thumb": "/record/shots/thumbs/timeline-desktop.avif"
+      },
+      "measured": {
+        "route": "/timeline/",
+        "status": "measured",
+        "title": "Public timeline — INSTAR Lab",
+        "description": "A dated timeline of INSTAR Lab drawn only from public records: the IRS ruling, Ohio and ProPublica filings, and the public GitHub history of this website. Every entry links its source.",
+        "canonical": "https://www.instarlab.org/timeline/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 3467,
+          "chrome": 745,
+          "total": 4212
+        },
+        "links": {
+          "content": 1,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
     }
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "29ad10dd86bb8921518e1f14e69c7fe4e6f48513494d73a4be8e5f013c9f3cd3",
-    "generatedAt": "2026-12-20T11:23:16.201Z",
+    "generationId": "33202aadc88735336e36f73f2e1d1703068fda2b873814c917333a1b44e3ca2b",
+    "generatedAt": "2026-12-20T15:48:39.650Z",
     "complete": true,
     "required": 127,
     "success": 127,
     "failed": 0
   },
   "reconciliation": {
-    "inventoryRoutes": 99,
+    "inventoryRoutes": 127,
     "captureRequired": 127,
     "captureSuccess": 127,
     "captureFailed": 0,
-    "ledgerOnlyCaptures": [
-      "/capability-statement/",
-      "/community/",
-      "/faq/",
-      "/funders/",
-      "/funders/sttr-by-the-numbers/",
-      "/funders/sttr-in-practice/",
-      "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
-      "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
-      "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
-      "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
-      "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
-      "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
-      "/labs/",
-      "/press/",
-      "/research/at-a-glance/",
-      "/research/connections/",
-      "/research/glossary/",
-      "/research/how-we-check/",
-      "/research/index/",
-      "/research/open-data/licences/",
-      "/research/sources/",
-      "/sciences/",
-      "/search/",
-      "/tech-transfer/",
-      "/tech-transfer/sttr-partner/",
-      "/tech-transfer/sttr-research-posture/",
-      "/technology/",
-      "/timeline/"
-    ]
+    "ledgerOnlyCaptures": []
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation 29ad10dd86bb (RRP-201)",
+    "capture": "Record capture generation 33202aadc887 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-20T11:23:27.083Z",
-    "rows": 99,
-    "measured": 99,
+    "generatedAt": "2026-12-20T15:48:52.230Z",
+    "rows": 127,
+    "measured": 127,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 186372,
-      "chrome": 62226
+      "content": 248892,
+      "chrome": 83148
     },
     "links": {
-      "content": 3100,
-      "chrome": 14971
+      "content": 4560,
+      "chrome": 20052
     },
     "images": {
-      "total": 543,
+      "total": 626,
       "missingAlt": 0
     },
     "limits": "Static counts of the published HTML. They say nothing about traffic, funding, conversion, contrast, keyboard or screen-reader quality."
