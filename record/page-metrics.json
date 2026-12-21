@@ -3220,21 +3220,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T21:56:16.199Z",
+        "capturedAt": "2026-12-21T11:19:19.934Z",
         "selfCapture": true,
-        "depictsGeneration": "33202aadc88735336e36f73f2e1d1703068fda2b873814c917333a1b44e3ca2b",
+        "depictsGeneration": "0efcdd31db8f3e6156a23939ba0976f0c07b94be011e06464dca7d283969237c",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 14103,
-          "bytes": 1248374,
-          "thumbBytes": 147499
+          "bytes": 1248196,
+          "thumbBytes": 147162
         },
         "mobile": {
           "width": 390,
           "height": 20974,
-          "bytes": 678987,
-          "thumbBytes": 398644
+          "bytes": 678589,
+          "thumbBytes": 399005
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -3272,9 +3272,9 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T22:09:39.019Z",
+        "capturedAt": "2026-12-21T11:12:22.637Z",
         "selfCapture": true,
-        "depictsGeneration": "33202aadc88735336e36f73f2e1d1703068fda2b873814c917333a1b44e3ca2b",
+        "depictsGeneration": "0efcdd31db8f3e6156a23939ba0976f0c07b94be011e06464dca7d283969237c",
         "failure": null,
         "desktop": {
           "width": 1440,
@@ -3376,21 +3376,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-20T21:56:35.247Z",
+        "capturedAt": "2026-12-21T11:14:51.924Z",
         "selfCapture": true,
-        "depictsGeneration": "33202aadc88735336e36f73f2e1d1703068fda2b873814c917333a1b44e3ca2b",
+        "depictsGeneration": "0efcdd31db8f3e6156a23939ba0976f0c07b94be011e06464dca7d283969237c",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 43441,
-          "bytes": 3085295,
-          "thumbBytes": 424030
+          "bytes": 3085425,
+          "thumbBytes": 424195
         },
         "mobile": {
           "width": 390,
           "height": 102838,
-          "bytes": 2686756,
-          "thumbBytes": 75261
+          "bytes": 2686540,
+          "thumbBytes": 75637
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -6713,8 +6713,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "0efcdd31db8f3e6156a23939ba0976f0c07b94be011e06464dca7d283969237c",
-    "generatedAt": "2026-12-20T22:10:19.736Z",
+    "generationId": "9b5674591177401eb5597846f84102c820f49d97c4f8f3fe000313f096a2eac9",
+    "generatedAt": "2026-12-21T11:33:41.483Z",
     "complete": true,
     "required": 127,
     "success": 127,
@@ -6729,12 +6729,12 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation 0efcdd31db8f (RRP-201)",
+    "capture": "Record capture generation 9b5674591177 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-20T22:10:40.163Z",
+    "generatedAt": "2026-12-21T11:33:51.770Z",
     "rows": 127,
     "measured": 127,
     "unzoned": 0,
