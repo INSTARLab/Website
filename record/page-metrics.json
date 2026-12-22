@@ -926,21 +926,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T12:15:22.351Z",
+        "capturedAt": "2026-12-22T15:27:07.012Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 5816,
-          "bytes": 308965,
-          "thumbBytes": 41434
+          "height": 5947,
+          "bytes": 322953,
+          "thumbBytes": 43007
         },
         "mobile": {
           "width": 390,
-          "height": 8809,
-          "bytes": 294537,
-          "thumbBytes": 253658
+          "height": 8948,
+          "bytes": 301520,
+          "thumbBytes": 256972
         },
         "thumb": "/record/shots/thumbs/fellowship-desktop.avif"
       },
@@ -948,15 +948,15 @@
         "route": "/fellowship/",
         "status": "measured",
         "title": "INSTAR Lab R&D Fellowships — International and Resident Scholars",
-        "description": "Compare the International and Resident R&amp;D Scholar pathways associated with INSTAR Lab, then apply through the corresponding US Fellows program route.",
+        "description": "Compare the two INSTAR Lab research fellowship paths, International and Resident R&amp;D Scholar, then apply through the corresponding US Fellows program route.",
         "canonical": "https://www.instarlab.org/fellowship/",
         "indexable": true,
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 831,
+          "content": 861,
           "chrome": 749,
-          "total": 1580
+          "total": 1610
         },
         "links": {
           "content": 1,
@@ -3168,7 +3168,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T08:30:26.416Z",
+        "capturedAt": "2026-12-22T15:28:00.561Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3196,9 +3196,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 4465,
+          "content": 4466,
           "chrome": 13,
-          "total": 4478
+          "total": 4479
         },
         "links": {
           "content": 189,
@@ -3220,21 +3220,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T12:06:57.531Z",
+        "capturedAt": "2026-12-22T15:37:06.158Z",
         "selfCapture": true,
-        "depictsGeneration": "1fa8c47af081cda9a03e486c1c2ad115931d99800592abece8c36b7104a8d1d6",
+        "depictsGeneration": "d587e7f958e616767556fa48e06d59aa022b52786fd244d8fae4e6f87d2be3fd",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 14103,
-          "bytes": 1249593,
-          "thumbBytes": 147145
+          "bytes": 1249740,
+          "thumbBytes": 147194
         },
         "mobile": {
           "width": 390,
           "height": 20974,
-          "bytes": 678708,
-          "thumbBytes": 398898
+          "bytes": 679397,
+          "thumbBytes": 398901
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -3272,21 +3272,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T12:11:27.923Z",
+        "capturedAt": "2026-12-22T15:27:48.203Z",
         "selfCapture": true,
-        "depictsGeneration": "1fa8c47af081cda9a03e486c1c2ad115931d99800592abece8c36b7104a8d1d6",
+        "depictsGeneration": "d587e7f958e616767556fa48e06d59aa022b52786fd244d8fae4e6f87d2be3fd",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 22103,
-          "bytes": 1696433,
-          "thumbBytes": 169335
+          "bytes": 1696603,
+          "thumbBytes": 169453
         },
         "mobile": {
           "width": 390,
-          "height": 46475,
-          "bytes": 918356,
-          "thumbBytes": 124722
+          "height": 46498,
+          "bytes": 922521,
+          "thumbBytes": 124167
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
       },
@@ -3300,9 +3300,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10802,
+          "content": 10803,
           "chrome": 13,
-          "total": 10815
+          "total": 10816
         },
         "links": {
           "content": 567,
@@ -3376,21 +3376,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T12:15:56.309Z",
+        "capturedAt": "2026-12-22T15:28:12.357Z",
         "selfCapture": true,
-        "depictsGeneration": "1fa8c47af081cda9a03e486c1c2ad115931d99800592abece8c36b7104a8d1d6",
+        "depictsGeneration": "d587e7f958e616767556fa48e06d59aa022b52786fd244d8fae4e6f87d2be3fd",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 43441,
-          "bytes": 3087177,
-          "thumbBytes": 424282
+          "bytes": 3087837,
+          "thumbBytes": 424123
         },
         "mobile": {
           "width": 390,
           "height": 102838,
-          "bytes": 2686082,
-          "thumbBytes": 75419
+          "bytes": 2685844,
+          "thumbBytes": 75449
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -5672,21 +5672,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T12:19:32.829Z",
+        "capturedAt": "2026-12-22T15:31:21.824Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 8940,
-          "bytes": 807493,
-          "thumbBytes": 89392
+          "bytes": 807950,
+          "thumbBytes": 89247
         },
         "mobile": {
           "width": 390,
           "height": 23251,
-          "bytes": 828716,
-          "thumbBytes": 359063
+          "bytes": 828805,
+          "thumbBytes": 359336
         },
         "thumb": "/record/shots/thumbs/search-desktop.avif"
       },
@@ -5700,9 +5700,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2545,
+          "content": 2546,
           "chrome": 744,
-          "total": 3289
+          "total": 3290
         },
         "links": {
           "content": 77,
@@ -6713,8 +6713,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "d587e7f958e616767556fa48e06d59aa022b52786fd244d8fae4e6f87d2be3fd",
-    "generatedAt": "2026-12-22T12:28:11.644Z",
+    "generationId": "6b82718dc5c579233b3f17cad50e3af987fd1c63e76f93883edbb1911eb11c61",
+    "generatedAt": "2026-12-22T15:41:24.376Z",
     "complete": true,
     "required": 127,
     "success": 127,
@@ -6729,18 +6729,18 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation d587e7f958e6 (RRP-201)",
+    "capture": "Record capture generation 6b82718dc5c5 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-22T12:28:22.818Z",
+    "generatedAt": "2026-12-22T15:41:32.459Z",
     "rows": 127,
     "measured": 127,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 248974,
+      "content": 249007,
       "chrome": 83148
     },
     "links": {
