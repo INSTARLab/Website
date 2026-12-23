@@ -852,7 +852,7 @@
       "unzoned": [],
       "aliases": [],
       "undocumented": [],
-      "generatedAt": "2026-12-23T07:05:16.074Z"
+      "generatedAt": "2026-12-23T11:28:59.264Z"
     },
     "summary": {
       "nodes": 127,
@@ -7701,7 +7701,7 @@
       {
         "source": "/record/nav/",
         "target": "/community/about-us/",
-        "occurrences": 7,
+        "occurrences": 6,
         "label": "066. About Us — INSTAR Lab Community"
       },
       {
@@ -8037,7 +8037,7 @@
       {
         "source": "/record/nav/",
         "target": "/record/screens/",
-        "occurrences": 8,
+        "occurrences": 9,
         "label": "13 Visual archive"
       },
       {
@@ -8542,7 +8542,7 @@
         "source": "/record/screens/",
         "target": "/404.html",
         "occurrences": 2,
-        "label": "Open canonical route ↗"
+        "label": "Open live page"
       },
       {
         "source": "/record/screens/",
