@@ -249,7 +249,7 @@
     },
     {
       "id": "/news/open-data-research-philosophy/",
-      "label": "Why INSTAR Lab Commits to Open Data — INSTAR Lab",
+      "label": "Open data is part of the research infrastructure — INSTAR Lab",
       "family": "Research brief",
       "kind": "editorial"
     },
@@ -435,7 +435,7 @@
     },
     {
       "id": "/research/funding/",
-      "label": "Federal Research & Sponsored Programs — INSTAR Lab",
+      "label": "Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab",
       "family": "Research",
       "kind": "editorial"
     },
@@ -675,7 +675,7 @@
     },
     {
       "id": "/tech-transfer/sttr-programs/",
-      "label": "STTR Programs — INSTAR Lab Technology Transfer",
+      "label": "STTR Research Institution Partner — INSTAR Lab Technology Transfer",
       "family": "Tech transfer",
       "kind": "editorial"
     },
@@ -852,7 +852,7 @@
       "unzoned": [],
       "aliases": [],
       "undocumented": [],
-      "generatedAt": "2026-12-23T11:28:59.264Z"
+      "generatedAt": "2026-12-23T15:03:37.168Z"
     },
     "summary": {
       "nodes": 127,
@@ -1503,7 +1503,7 @@
       },
       {
         "id": "/news/open-data-research-philosophy/",
-        "title": "Why INSTAR Lab Commits to Open Data — INSTAR Lab",
+        "title": "Open data is part of the research infrastructure — INSTAR Lab",
         "family": "Research brief",
         "kind": "editorial",
         "indexable": true,
@@ -1975,7 +1975,7 @@
       },
       {
         "id": "/research/funding/",
-        "title": "Federal Research & Sponsored Programs — INSTAR Lab",
+        "title": "Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab",
         "family": "Research",
         "kind": "editorial",
         "indexable": true,
@@ -2585,7 +2585,7 @@
       },
       {
         "id": "/tech-transfer/sttr-programs/",
-        "title": "STTR Programs — INSTAR Lab Technology Transfer",
+        "title": "STTR Research Institution Partner — INSTAR Lab Technology Transfer",
         "family": "Tech transfer",
         "kind": "editorial",
         "indexable": true,
@@ -2836,13 +2836,13 @@
         "source": "/",
         "target": "/labs/biometric-security/",
         "occurrences": 1,
-        "label": "AI-generated illustration Applied sensing Biometrics &amp; drone sensing INSTAR "
+        "label": "AI-generated illustration Applied sensing Biometrics & drone sensing INSTAR rese"
       },
       {
         "source": "/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 1,
-        "label": "Machine intelligence Cognitive AI &amp; Persona Systems Research in language, co"
+        "label": "Machine intelligence Cognitive AI & Persona Systems Research in language, cognit"
       },
       {
         "source": "/",
@@ -2944,7 +2944,7 @@
         "source": "/",
         "target": "/sciences/energy/",
         "occurrences": 2,
-        "label": "Energy R&amp;D ↗"
+        "label": "Energy R&D ↗"
       },
       {
         "source": "/",
@@ -3064,19 +3064,19 @@
         "source": "/capability-statement/",
         "target": "/fellowship/",
         "occurrences": 1,
-        "label": "R&amp;D Fellowships"
+        "label": "R&D Fellowships"
       },
       {
         "source": "/capability-statement/",
         "target": "/labs/biometric-security/",
         "occurrences": 1,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/capability-statement/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 1,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/capability-statement/",
@@ -3214,13 +3214,13 @@
         "source": "/community/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Research &amp; Partnership Inquiries"
+        "label": "Research & Partnership Inquiries"
       },
       {
         "source": "/community/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Research Leadership &amp; Governance"
+        "label": "Research Leadership & Governance"
       },
       {
         "source": "/community/",
@@ -3262,25 +3262,25 @@
         "source": "/community/about-us/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/about-us/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/about-us/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Community Research Leadership &amp; Governance — INSTAR Lab ↗"
+        "label": "Community Research Leadership & Governance — INSTAR Lab ↗"
       },
       {
         "source": "/community/about-us/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy ↗"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy ↗"
       },
       {
         "source": "/community/about-us/",
@@ -3310,19 +3310,19 @@
         "source": "/community/careers/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/careers/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy ↗"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy ↗"
       },
       {
         "source": "/community/careers/",
         "target": "/community/support/",
         "occurrences": 1,
-        "label": "Community Give to INSTAR Lab — One-Time Gifts &amp; Friends Membership ↗"
+        "label": "Community Give to INSTAR Lab — One-Time Gifts & Friends Membership ↗"
       },
       {
         "source": "/community/careers/",
@@ -3352,19 +3352,19 @@
         "source": "/community/contact/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/contact/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Community Research Leadership &amp; Governance — INSTAR Lab ↗"
+        "label": "Community Research Leadership & Governance — INSTAR Lab ↗"
       },
       {
         "source": "/community/contact/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy ↗"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy ↗"
       },
       {
         "source": "/community/contact/",
@@ -3388,19 +3388,19 @@
         "source": "/community/leadership/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/leadership/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/leadership/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy ↗"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy ↗"
       },
       {
         "source": "/community/leadership/",
@@ -3430,19 +3430,19 @@
         "source": "/community/partner/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/partner/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/partner/",
         "target": "/community/support/",
         "occurrences": 1,
-        "label": "Community Give to INSTAR Lab — One-Time Gifts &amp; Friends Membership ↗"
+        "label": "Community Give to INSTAR Lab — One-Time Gifts & Friends Membership ↗"
       },
       {
         "source": "/community/partner/",
@@ -3472,19 +3472,19 @@
         "source": "/community/support/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/support/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/support/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy ↗"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy ↗"
       },
       {
         "source": "/community/support/",
@@ -3508,19 +3508,19 @@
         "source": "/community/work-with-us/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs ↗"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs ↗"
       },
       {
         "source": "/community/work-with-us/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab ↗"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab ↗"
       },
       {
         "source": "/community/work-with-us/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Community Research Leadership &amp; Governance — INSTAR Lab ↗"
+        "label": "Community Research Leadership & Governance — INSTAR Lab ↗"
       },
       {
         "source": "/community/work-with-us/",
@@ -3880,13 +3880,13 @@
         "source": "/labs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/labs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/labs/",
@@ -6070,7 +6070,7 @@
         "source": "/record/journeys/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/record/journeys/",
@@ -6118,13 +6118,13 @@
         "source": "/record/leadership/",
         "target": "/community/leadership/",
         "occurrences": 2,
-        "label": "Research Leadership &amp; Governance — INSTAR Lab"
+        "label": "Research Leadership & Governance — INSTAR Lab"
       },
       {
         "source": "/record/leadership/",
         "target": "/community/partner/",
         "occurrences": 2,
-        "label": "Partner With INSTAR Lab — Research &amp; Philanthropy"
+        "label": "Partner With INSTAR Lab — Research & Philanthropy"
       },
       {
         "source": "/record/leadership/",
@@ -6952,31 +6952,31 @@
         "source": "/record/metrics/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Careers at INSTAR Lab — Research &amp; Science Jobs"
+        "label": "Careers at INSTAR Lab — Research & Science Jobs"
       },
       {
         "source": "/record/metrics/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Research &amp; Partnership Inquiries — INSTAR Lab"
+        "label": "Research & Partnership Inquiries — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Research Leadership &amp; Governance — INSTAR Lab"
+        "label": "Research Leadership & Governance — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Partner With INSTAR Lab — Research &amp; Philanthropy"
+        "label": "Partner With INSTAR Lab — Research & Philanthropy"
       },
       {
         "source": "/record/metrics/",
         "target": "/community/support/",
         "occurrences": 1,
-        "label": "Give to INSTAR Lab — One-Time Gifts &amp; Friends Membership"
+        "label": "Give to INSTAR Lab — One-Time Gifts & Friends Membership"
       },
       {
         "source": "/record/metrics/",
@@ -6988,7 +6988,7 @@
         "source": "/record/metrics/",
         "target": "/contact-us/",
         "occurrences": 1,
-        "label": "Contact INSTAR Lab — Federal Research, Contracts &amp; Partnerships"
+        "label": "Contact INSTAR Lab — Federal Research, Contracts & Partnerships"
       },
       {
         "source": "/record/metrics/",
@@ -7006,7 +7006,7 @@
         "source": "/record/metrics/",
         "target": "/fellowship/",
         "occurrences": 1,
-        "label": "INSTAR Lab R&amp;D Fellowships — International and Resident Scholars"
+        "label": "INSTAR Lab R&D Fellowships — International and Resident Scholars"
       },
       {
         "source": "/record/metrics/",
@@ -7072,13 +7072,13 @@
         "source": "/record/metrics/",
         "target": "/labs/biometric-security/",
         "occurrences": 1,
-        "label": "Biometrics &amp; Drone Sensing — INSTAR Lab"
+        "label": "Biometrics & Drone Sensing — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 1,
-        "label": "Cognitive AI &amp; Persona Systems — INSTAR Lab"
+        "label": "Cognitive AI & Persona Systems — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
@@ -7156,7 +7156,7 @@
         "source": "/record/metrics/",
         "target": "/news/open-data-research-philosophy/",
         "occurrences": 1,
-        "label": "Why INSTAR Lab Commits to Open Data — INSTAR Lab"
+        "label": "Open data is part of the research infrastructure — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
@@ -7336,7 +7336,7 @@
         "source": "/record/metrics/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Federal Research &amp; Sponsored Programs — INSTAR Lab"
+        "label": "Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
@@ -7366,7 +7366,7 @@
         "source": "/record/metrics/",
         "target": "/research/open-data/",
         "occurrences": 1,
-        "label": "Open Data &amp; Public Datasets — INSTAR Lab"
+        "label": "Open Data & Public Datasets — INSTAR Lab"
       },
       {
         "source": "/record/metrics/",
@@ -7480,7 +7480,7 @@
         "source": "/record/metrics/",
         "target": "/sciences/law/",
         "occurrences": 1,
-        "label": "Law &amp; Legal Research — INSTAR Lab Sciences"
+        "label": "Law & Legal Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/metrics/",
@@ -7498,7 +7498,7 @@
         "source": "/record/metrics/",
         "target": "/sciences/medicine/",
         "occurrences": 1,
-        "label": "Medicine &amp; Health Research — INSTAR Lab Sciences"
+        "label": "Medicine & Health Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/metrics/",
@@ -7558,7 +7558,7 @@
         "source": "/record/metrics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Enterprise R&amp;D — INSTAR Lab Technology Transfer"
+        "label": "Enterprise R&D — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/metrics/",
@@ -7576,7 +7576,7 @@
         "source": "/record/metrics/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 1,
-        "label": "STTR Programs — INSTAR Lab Technology Transfer"
+        "label": "STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/metrics/",
@@ -7588,7 +7588,7 @@
         "source": "/record/metrics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 1,
-        "label": "Workshops &amp; Events — INSTAR Lab Technology Transfer"
+        "label": "Workshops & Events — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/metrics/",
@@ -7708,31 +7708,31 @@
         "source": "/record/nav/",
         "target": "/community/careers/",
         "occurrences": 5,
-        "label": "067. Careers at INSTAR Lab — Research &amp; Science Jobs"
+        "label": "067. Careers at INSTAR Lab — Research & Science Jobs"
       },
       {
         "source": "/record/nav/",
         "target": "/community/contact/",
         "occurrences": 4,
-        "label": "068. Research &amp; Partnership Inquiries — INSTAR Lab"
+        "label": "068. Research & Partnership Inquiries — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/community/leadership/",
         "occurrences": 4,
-        "label": "069. Research Leadership &amp; Governance — INSTAR Lab"
+        "label": "069. Research Leadership & Governance — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/community/partner/",
         "occurrences": 4,
-        "label": "070. Partner With INSTAR Lab — Research &amp; Philanthropy"
+        "label": "070. Partner With INSTAR Lab — Research & Philanthropy"
       },
       {
         "source": "/record/nav/",
         "target": "/community/support/",
         "occurrences": 5,
-        "label": "071. Give to INSTAR Lab — One-Time Gifts &amp; Friends Membership"
+        "label": "071. Give to INSTAR Lab — One-Time Gifts & Friends Membership"
       },
       {
         "source": "/record/nav/",
@@ -7744,7 +7744,7 @@
         "source": "/record/nav/",
         "target": "/contact-us/",
         "occurrences": 4,
-        "label": "006. Contact INSTAR Lab — Federal Research, Contracts &amp; Partnerships"
+        "label": "006. Contact INSTAR Lab — Federal Research, Contracts & Partnerships"
       },
       {
         "source": "/record/nav/",
@@ -7762,7 +7762,7 @@
         "source": "/record/nav/",
         "target": "/fellowship/",
         "occurrences": 4,
-        "label": "094. INSTAR Lab R&amp;D Fellowships — International and Resident Scholars"
+        "label": "094. INSTAR Lab R&D Fellowships — International and Resident Scholars"
       },
       {
         "source": "/record/nav/",
@@ -7828,13 +7828,13 @@
         "source": "/record/nav/",
         "target": "/labs/biometric-security/",
         "occurrences": 4,
-        "label": "074. Biometrics &amp; Drone Sensing — INSTAR Lab"
+        "label": "074. Biometrics & Drone Sensing — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 4,
-        "label": "075. Cognitive AI &amp; Persona Systems — INSTAR Lab"
+        "label": "075. Cognitive AI & Persona Systems — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
@@ -7912,7 +7912,7 @@
         "source": "/record/nav/",
         "target": "/news/open-data-research-philosophy/",
         "occurrences": 4,
-        "label": "087. Why INSTAR Lab Commits to Open Data — INSTAR Lab"
+        "label": "087. Open data is part of the research infrastructure — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
@@ -8092,7 +8092,7 @@
         "source": "/record/nav/",
         "target": "/research/funding/",
         "occurrences": 4,
-        "label": "020. Federal Research &amp; Sponsored Programs — INSTAR Lab"
+        "label": "020. Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
@@ -8122,7 +8122,7 @@
         "source": "/record/nav/",
         "target": "/research/open-data/",
         "occurrences": 5,
-        "label": "025. Open Data &amp; Public Datasets — INSTAR Lab"
+        "label": "025. Open Data & Public Datasets — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
@@ -8236,7 +8236,7 @@
         "source": "/record/nav/",
         "target": "/sciences/law/",
         "occurrences": 4,
-        "label": "054. Law &amp; Legal Research — INSTAR Lab Sciences"
+        "label": "054. Law & Legal Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
@@ -8254,7 +8254,7 @@
         "source": "/record/nav/",
         "target": "/sciences/medicine/",
         "occurrences": 4,
-        "label": "057. Medicine &amp; Health Research — INSTAR Lab Sciences"
+        "label": "057. Medicine & Health Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
@@ -8314,7 +8314,7 @@
         "source": "/record/nav/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 5,
-        "label": "096. Enterprise R&amp;D — INSTAR Lab Technology Transfer"
+        "label": "096. Enterprise R&D — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
@@ -8332,7 +8332,7 @@
         "source": "/record/nav/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 5,
-        "label": "099. STTR Programs — INSTAR Lab Technology Transfer"
+        "label": "099. STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
@@ -8344,7 +8344,7 @@
         "source": "/record/nav/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 4,
-        "label": "101. Workshops &amp; Events — INSTAR Lab Technology Transfer"
+        "label": "101. Workshops & Events — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
@@ -9574,7 +9574,7 @@
         "source": "/research/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "01 FUNDING Federal Research &amp; Sponsored Programs — INSTAR Lab Review the rou"
+        "label": "01 FUNDING Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab "
       },
       {
         "source": "/research/",
@@ -9604,7 +9604,7 @@
         "source": "/research/",
         "target": "/research/open-data/",
         "occurrences": 2,
-        "label": "02 OPEN DATA &amp; PUBLIC DATASETS Open Data &amp; Public Datasets — INSTAR Lab "
+        "label": "02 OPEN DATA & PUBLIC DATASETS Open Data & Public Datasets — INSTAR Lab Review t"
       },
       {
         "source": "/research/",
@@ -10192,7 +10192,7 @@
         "source": "/research/consortium/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Research Federal Research &amp; Sponsored Programs — INSTAR Lab ↗"
+        "label": "Research Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab ↗"
       },
       {
         "source": "/research/consortium/",
@@ -10222,7 +10222,7 @@
         "source": "/research/current-programs/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "03 FUNDING Federal Research &amp; Sponsored Programs — INSTAR Lab Open portfolio"
+        "label": "03 FUNDING Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab "
       },
       {
         "source": "/research/current-programs/",
@@ -10234,7 +10234,7 @@
         "source": "/research/current-programs/",
         "target": "/research/open-data/",
         "occurrences": 2,
-        "label": "05 OPEN DATA &amp; PUBLIC DATASETS Open Data &amp; Public Datasets — INSTAR Lab "
+        "label": "05 OPEN DATA & PUBLIC DATASETS Open Data & Public Datasets — INSTAR Lab Open por"
       },
       {
         "source": "/research/current-programs/",
@@ -10558,13 +10558,13 @@
         "source": "/research/index/",
         "target": "/labs/biometric-security/",
         "occurrences": 1,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/index/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 1,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/index/",
@@ -10702,7 +10702,7 @@
         "source": "/research/index/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Federal Research &amp; Sponsored Programs"
+        "label": "Federal R&D Funding Guide: SBIR, STTR and Agency Grants"
       },
       {
         "source": "/research/index/",
@@ -10972,7 +10972,7 @@
         "source": "/research/innovation/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Research Federal Research &amp; Sponsored Programs — INSTAR Lab ↗"
+        "label": "Research Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab ↗"
       },
       {
         "source": "/research/open-data/",
@@ -11008,7 +11008,7 @@
         "source": "/research/open-data/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Research Federal Research &amp; Sponsored Programs — INSTAR Lab ↗"
+        "label": "Research Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab ↗"
       },
       {
         "source": "/research/open-data/",
@@ -11500,7 +11500,7 @@
         "source": "/research/outputs/",
         "target": "/sciences/law/",
         "occurrences": 1,
-        "label": "Law &amp; Legal Research"
+        "label": "Law & Legal Research"
       },
       {
         "source": "/research/outputs/",
@@ -11518,7 +11518,7 @@
         "source": "/research/outputs/",
         "target": "/sciences/medicine/",
         "occurrences": 1,
-        "label": "Medicine &amp; Health Research"
+        "label": "Medicine & Health Research"
       },
       {
         "source": "/research/outputs/",
@@ -11764,13 +11764,13 @@
         "source": "/research/sources/",
         "target": "/labs/biometric-security/",
         "occurrences": 9,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/sources/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 10,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/sources/",
@@ -13870,31 +13870,31 @@
         "source": "/search/",
         "target": "/community/careers/",
         "occurrences": 1,
-        "label": "Community Careers at INSTAR Lab — Research &amp; Science Jobs Learn how to expre"
+        "label": "Community Careers at INSTAR Lab — Research & Science Jobs Learn how to express i"
       },
       {
         "source": "/search/",
         "target": "/community/contact/",
         "occurrences": 1,
-        "label": "Community Research &amp; Partnership Inquiries — INSTAR Lab Contact INSTAR Lab a"
+        "label": "Community Research & Partnership Inquiries — INSTAR Lab Contact INSTAR Lab about"
       },
       {
         "source": "/search/",
         "target": "/community/leadership/",
         "occurrences": 1,
-        "label": "Community Research Leadership &amp; Governance — INSTAR Lab Leadership and gover"
+        "label": "Community Research Leadership & Governance — INSTAR Lab Leadership and governanc"
       },
       {
         "source": "/search/",
         "target": "/community/partner/",
         "occurrences": 1,
-        "label": "Community Partner With INSTAR Lab — Research &amp; Philanthropy Partner with INS"
+        "label": "Community Partner With INSTAR Lab — Research & Philanthropy Partner with INSTAR "
       },
       {
         "source": "/search/",
         "target": "/community/support/",
         "occurrences": 1,
-        "label": "Community Give to INSTAR Lab — One-Time Gifts &amp; Friends Membership Support I"
+        "label": "Community Give to INSTAR Lab — One-Time Gifts & Friends Membership Support INSTA"
       },
       {
         "source": "/search/",
@@ -13912,19 +13912,19 @@
         "source": "/search/",
         "target": "/fellowship/",
         "occurrences": 1,
-        "label": "Fellowship INSTAR Lab R&amp;D Fellowships — International and Resident Scholars "
+        "label": "Fellowship INSTAR Lab R&D Fellowships — International and Resident Scholars Comp"
       },
       {
         "source": "/search/",
         "target": "/labs/biometric-security/",
         "occurrences": 1,
-        "label": "Labs Biometrics &amp; Drone Sensing — INSTAR Lab INSTAR Lab researches advanced "
+        "label": "Labs Biometrics & Drone Sensing — INSTAR Lab INSTAR Lab researches advanced biom"
       },
       {
         "source": "/search/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 1,
-        "label": "Labs Cognitive AI &amp; Persona Systems — INSTAR Lab INSTAR Lab investigates lan"
+        "label": "Labs Cognitive AI & Persona Systems — INSTAR Lab INSTAR Lab investigates languag"
       },
       {
         "source": "/search/",
@@ -14002,7 +14002,7 @@
         "source": "/search/",
         "target": "/news/open-data-research-philosophy/",
         "occurrences": 1,
-        "label": "Research brief Why INSTAR Lab Commits to Open Data — INSTAR Lab An INSTAR Lab re"
+        "label": "Research brief Open data is part of the research infrastructure — INSTAR Lab An "
       },
       {
         "source": "/search/",
@@ -14062,7 +14062,7 @@
         "source": "/search/",
         "target": "/research/funding/",
         "occurrences": 1,
-        "label": "Research Federal Research &amp; Sponsored Programs — INSTAR Lab Review how INSTA"
+        "label": "Research Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab Re"
       },
       {
         "source": "/search/",
@@ -14074,7 +14074,7 @@
         "source": "/search/",
         "target": "/research/open-data/",
         "occurrences": 1,
-        "label": "Research Open Data &amp; Public Datasets — INSTAR Lab A curated, searchable refe"
+        "label": "Research Open Data & Public Datasets — INSTAR Lab A curated, searchable referenc"
       },
       {
         "source": "/search/",
@@ -14170,7 +14170,7 @@
         "source": "/search/",
         "target": "/sciences/law/",
         "occurrences": 1,
-        "label": "Sciences Law &amp; Legal Research — INSTAR Lab Sciences A source-backed overview"
+        "label": "Sciences Law & Legal Research — INSTAR Lab Sciences A source-backed overview of "
       },
       {
         "source": "/search/",
@@ -14188,7 +14188,7 @@
         "source": "/search/",
         "target": "/sciences/medicine/",
         "occurrences": 1,
-        "label": "Sciences Medicine &amp; Health Research — INSTAR Lab Sciences A source-backed ov"
+        "label": "Sciences Medicine & Health Research — INSTAR Lab Sciences A source-backed overvi"
       },
       {
         "source": "/search/",
@@ -14236,7 +14236,7 @@
         "source": "/search/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Tech transfer Enterprise R&amp;D — INSTAR Lab Technology Transfer INSTAR Lab is "
+        "label": "Tech transfer Enterprise R&D — INSTAR Lab Technology Transfer INSTAR Lab is a 50"
       },
       {
         "source": "/search/",
@@ -14248,13 +14248,13 @@
         "source": "/search/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 1,
-        "label": "Tech transfer STTR Programs — INSTAR Lab Technology Transfer INSTAR Lab particip"
+        "label": "Tech transfer STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/search/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 1,
-        "label": "Tech transfer Workshops &amp; Events — INSTAR Lab Technology Transfer Workshop a"
+        "label": "Tech transfer Workshops & Events — INSTAR Lab Technology Transfer Workshop and k"
       },
       {
         "source": "/search/",
@@ -14332,7 +14332,7 @@
         "source": "/tech-transfer/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/",
@@ -14362,7 +14362,7 @@
         "source": "/tech-transfer/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 1,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
@@ -14386,13 +14386,13 @@
         "source": "/tech-transfer/enterprise-rd/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 1,
-        "label": "Tech transfer STTR Programs — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 1,
-        "label": "Tech transfer Workshops &amp; Events — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer Workshops & Events — INSTAR Lab Technology Transfer ↗"
       },
       {
         "source": "/tech-transfer/portfolio/",
@@ -14410,19 +14410,19 @@
         "source": "/tech-transfer/portfolio/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Tech transfer Enterprise R&amp;D — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer Enterprise R&D — INSTAR Lab Technology Transfer ↗"
       },
       {
         "source": "/tech-transfer/portfolio/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 1,
-        "label": "Tech transfer STTR Programs — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/tech-transfer/portfolio/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 1,
-        "label": "Tech transfer Workshops &amp; Events — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer Workshops & Events — INSTAR Lab Technology Transfer ↗"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
@@ -14518,7 +14518,7 @@
         "source": "/tech-transfer/workshops-events/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 1,
-        "label": "Tech transfer Enterprise R&amp;D — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer Enterprise R&D — INSTAR Lab Technology Transfer ↗"
       },
       {
         "source": "/tech-transfer/workshops-events/",
@@ -14530,7 +14530,7 @@
         "source": "/tech-transfer/workshops-events/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 1,
-        "label": "Tech transfer STTR Programs — INSTAR Lab Technology Transfer ↗"
+        "label": "Tech transfer STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/technology/",
@@ -15444,13 +15444,13 @@
         "source": "/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/",
@@ -15780,7 +15780,7 @@
         "source": "/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/",
@@ -15798,7 +15798,7 @@
         "source": "/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/",
@@ -15960,13 +15960,13 @@
         "source": "/404.html",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/404.html",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/404.html",
@@ -16296,7 +16296,7 @@
         "source": "/404.html",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/404.html",
@@ -16314,7 +16314,7 @@
         "source": "/404.html",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/404.html",
@@ -16476,13 +16476,13 @@
         "source": "/about/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/about/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/about/",
@@ -16812,7 +16812,7 @@
         "source": "/about/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/about/",
@@ -16830,7 +16830,7 @@
         "source": "/about/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/about/",
@@ -16986,13 +16986,13 @@
         "source": "/accessibility/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/accessibility/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/accessibility/",
@@ -17322,7 +17322,7 @@
         "source": "/accessibility/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/accessibility/",
@@ -17340,7 +17340,7 @@
         "source": "/accessibility/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/accessibility/",
@@ -17496,13 +17496,13 @@
         "source": "/capability-statement/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/capability-statement/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/capability-statement/",
@@ -17832,7 +17832,7 @@
         "source": "/capability-statement/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/capability-statement/",
@@ -17850,7 +17850,7 @@
         "source": "/capability-statement/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/capability-statement/",
@@ -18006,13 +18006,13 @@
         "source": "/community/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/",
@@ -18342,7 +18342,7 @@
         "source": "/community/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/",
@@ -18360,7 +18360,7 @@
         "source": "/community/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/",
@@ -18516,13 +18516,13 @@
         "source": "/community/about-us/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/about-us/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/about-us/",
@@ -18852,7 +18852,7 @@
         "source": "/community/about-us/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/about-us/",
@@ -18870,7 +18870,7 @@
         "source": "/community/about-us/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/about-us/",
@@ -19026,13 +19026,13 @@
         "source": "/community/careers/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/careers/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/careers/",
@@ -19362,7 +19362,7 @@
         "source": "/community/careers/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/careers/",
@@ -19380,7 +19380,7 @@
         "source": "/community/careers/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/careers/",
@@ -19542,13 +19542,13 @@
         "source": "/community/contact/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/contact/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/contact/",
@@ -19878,7 +19878,7 @@
         "source": "/community/contact/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/contact/",
@@ -19896,7 +19896,7 @@
         "source": "/community/contact/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/contact/",
@@ -20052,13 +20052,13 @@
         "source": "/community/leadership/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/leadership/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/leadership/",
@@ -20388,7 +20388,7 @@
         "source": "/community/leadership/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/leadership/",
@@ -20406,7 +20406,7 @@
         "source": "/community/leadership/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/leadership/",
@@ -20562,13 +20562,13 @@
         "source": "/community/partner/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/partner/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/partner/",
@@ -20898,7 +20898,7 @@
         "source": "/community/partner/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/partner/",
@@ -20916,7 +20916,7 @@
         "source": "/community/partner/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/partner/",
@@ -21072,13 +21072,13 @@
         "source": "/community/support/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/support/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/support/",
@@ -21408,7 +21408,7 @@
         "source": "/community/support/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/support/",
@@ -21426,7 +21426,7 @@
         "source": "/community/support/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/support/",
@@ -21582,13 +21582,13 @@
         "source": "/community/work-with-us/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/community/work-with-us/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/community/work-with-us/",
@@ -21918,7 +21918,7 @@
         "source": "/community/work-with-us/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/community/work-with-us/",
@@ -21936,7 +21936,7 @@
         "source": "/community/work-with-us/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/community/work-with-us/",
@@ -22092,13 +22092,13 @@
         "source": "/contact-us/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/contact-us/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/contact-us/",
@@ -22428,7 +22428,7 @@
         "source": "/contact-us/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/contact-us/",
@@ -22446,7 +22446,7 @@
         "source": "/contact-us/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/contact-us/",
@@ -22602,13 +22602,13 @@
         "source": "/cookies-and-partners/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/cookies-and-partners/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/cookies-and-partners/",
@@ -22938,7 +22938,7 @@
         "source": "/cookies-and-partners/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/cookies-and-partners/",
@@ -22956,7 +22956,7 @@
         "source": "/cookies-and-partners/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/cookies-and-partners/",
@@ -23112,13 +23112,13 @@
         "source": "/faq/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/faq/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/faq/",
@@ -23448,7 +23448,7 @@
         "source": "/faq/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/faq/",
@@ -23466,7 +23466,7 @@
         "source": "/faq/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/faq/",
@@ -23622,13 +23622,13 @@
         "source": "/fellowship/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/fellowship/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/fellowship/",
@@ -23958,7 +23958,7 @@
         "source": "/fellowship/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/fellowship/",
@@ -23976,7 +23976,7 @@
         "source": "/fellowship/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/fellowship/",
@@ -24138,13 +24138,13 @@
         "source": "/funders/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/",
@@ -24474,7 +24474,7 @@
         "source": "/funders/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/",
@@ -24492,7 +24492,7 @@
         "source": "/funders/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/",
@@ -24654,13 +24654,13 @@
         "source": "/funders/sttr-by-the-numbers/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-by-the-numbers/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-by-the-numbers/",
@@ -24990,7 +24990,7 @@
         "source": "/funders/sttr-by-the-numbers/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-by-the-numbers/",
@@ -25008,7 +25008,7 @@
         "source": "/funders/sttr-by-the-numbers/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-by-the-numbers/",
@@ -25170,13 +25170,13 @@
         "source": "/funders/sttr-in-practice/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/",
@@ -25506,7 +25506,7 @@
         "source": "/funders/sttr-in-practice/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/",
@@ -25524,7 +25524,7 @@
         "source": "/funders/sttr-in-practice/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/",
@@ -25686,13 +25686,13 @@
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
@@ -26022,7 +26022,7 @@
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
@@ -26040,7 +26040,7 @@
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
@@ -26202,13 +26202,13 @@
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
@@ -26538,7 +26538,7 @@
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
@@ -26556,7 +26556,7 @@
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
@@ -26718,13 +26718,13 @@
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
@@ -27054,7 +27054,7 @@
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
@@ -27072,7 +27072,7 @@
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
@@ -27234,13 +27234,13 @@
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
@@ -27570,7 +27570,7 @@
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
@@ -27588,7 +27588,7 @@
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
@@ -27750,13 +27750,13 @@
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
@@ -28086,7 +28086,7 @@
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
@@ -28104,7 +28104,7 @@
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
@@ -28266,13 +28266,13 @@
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
@@ -28602,7 +28602,7 @@
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
@@ -28620,7 +28620,7 @@
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
@@ -28776,13 +28776,13 @@
         "source": "/labs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/labs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/labs/",
@@ -29112,7 +29112,7 @@
         "source": "/labs/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/labs/",
@@ -29130,7 +29130,7 @@
         "source": "/labs/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/labs/",
@@ -29292,7 +29292,7 @@
         "source": "/labs/biometric-security/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/labs/biometric-security/",
@@ -29622,7 +29622,7 @@
         "source": "/labs/biometric-security/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/labs/biometric-security/",
@@ -29640,7 +29640,7 @@
         "source": "/labs/biometric-security/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/labs/biometric-security/",
@@ -29802,7 +29802,7 @@
         "source": "/labs/cognitive-ai/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/labs/cognitive-ai/",
@@ -30132,7 +30132,7 @@
         "source": "/labs/cognitive-ai/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/labs/cognitive-ai/",
@@ -30150,7 +30150,7 @@
         "source": "/labs/cognitive-ai/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/labs/cognitive-ai/",
@@ -30312,13 +30312,13 @@
         "source": "/labs/sovereign-ai/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/labs/sovereign-ai/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/labs/sovereign-ai/",
@@ -30642,7 +30642,7 @@
         "source": "/labs/sovereign-ai/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/labs/sovereign-ai/",
@@ -30660,7 +30660,7 @@
         "source": "/labs/sovereign-ai/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/labs/sovereign-ai/",
@@ -30822,13 +30822,13 @@
         "source": "/mission/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/mission/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/mission/",
@@ -31152,7 +31152,7 @@
         "source": "/mission/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/mission/",
@@ -31170,7 +31170,7 @@
         "source": "/mission/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/mission/",
@@ -31332,13 +31332,13 @@
         "source": "/news/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/",
@@ -31662,7 +31662,7 @@
         "source": "/news/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/",
@@ -31680,7 +31680,7 @@
         "source": "/news/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/",
@@ -31842,13 +31842,13 @@
         "source": "/news/ai-benchmark-scores/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/ai-benchmark-scores/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/ai-benchmark-scores/",
@@ -32178,7 +32178,7 @@
         "source": "/news/ai-benchmark-scores/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/ai-benchmark-scores/",
@@ -32196,7 +32196,7 @@
         "source": "/news/ai-benchmark-scores/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/ai-benchmark-scores/",
@@ -32358,13 +32358,13 @@
         "source": "/news/brain-scan-studies/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/brain-scan-studies/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/brain-scan-studies/",
@@ -32694,7 +32694,7 @@
         "source": "/news/brain-scan-studies/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/brain-scan-studies/",
@@ -32712,7 +32712,7 @@
         "source": "/news/brain-scan-studies/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/brain-scan-studies/",
@@ -32874,13 +32874,13 @@
         "source": "/news/clinical-ai-safety/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/clinical-ai-safety/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/clinical-ai-safety/",
@@ -33210,7 +33210,7 @@
         "source": "/news/clinical-ai-safety/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/clinical-ai-safety/",
@@ -33228,7 +33228,7 @@
         "source": "/news/clinical-ai-safety/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/clinical-ai-safety/",
@@ -33390,13 +33390,13 @@
         "source": "/news/coral-heat-stress/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/coral-heat-stress/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/coral-heat-stress/",
@@ -33726,7 +33726,7 @@
         "source": "/news/coral-heat-stress/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/coral-heat-stress/",
@@ -33744,7 +33744,7 @@
         "source": "/news/coral-heat-stress/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/coral-heat-stress/",
@@ -33906,13 +33906,13 @@
         "source": "/news/exoplanet-detections/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/exoplanet-detections/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/exoplanet-detections/",
@@ -34242,7 +34242,7 @@
         "source": "/news/exoplanet-detections/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/exoplanet-detections/",
@@ -34260,7 +34260,7 @@
         "source": "/news/exoplanet-detections/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/exoplanet-detections/",
@@ -34422,13 +34422,13 @@
         "source": "/news/formal-methods-safety-critical-trust/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/formal-methods-safety-critical-trust/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/formal-methods-safety-critical-trust/",
@@ -34758,7 +34758,7 @@
         "source": "/news/formal-methods-safety-critical-trust/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/formal-methods-safety-critical-trust/",
@@ -34776,7 +34776,7 @@
         "source": "/news/formal-methods-safety-critical-trust/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/formal-methods-safety-critical-trust/",
@@ -34938,13 +34938,13 @@
         "source": "/news/hpc-infrastructure-for-ai/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/hpc-infrastructure-for-ai/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/hpc-infrastructure-for-ai/",
@@ -35274,7 +35274,7 @@
         "source": "/news/hpc-infrastructure-for-ai/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/hpc-infrastructure-for-ai/",
@@ -35292,7 +35292,7 @@
         "source": "/news/hpc-infrastructure-for-ai/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/hpc-infrastructure-for-ai/",
@@ -35454,13 +35454,13 @@
         "source": "/news/legal-foundations-tech-governance/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/legal-foundations-tech-governance/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/legal-foundations-tech-governance/",
@@ -35790,7 +35790,7 @@
         "source": "/news/legal-foundations-tech-governance/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/legal-foundations-tech-governance/",
@@ -35808,7 +35808,7 @@
         "source": "/news/legal-foundations-tech-governance/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/legal-foundations-tech-governance/",
@@ -35970,13 +35970,13 @@
         "source": "/news/materials-science-energy-transition/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/materials-science-energy-transition/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/materials-science-energy-transition/",
@@ -36306,7 +36306,7 @@
         "source": "/news/materials-science-energy-transition/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/materials-science-energy-transition/",
@@ -36324,7 +36324,7 @@
         "source": "/news/materials-science-energy-transition/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/materials-science-energy-transition/",
@@ -36486,13 +36486,13 @@
         "source": "/news/open-data-research-philosophy/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/open-data-research-philosophy/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/open-data-research-philosophy/",
@@ -36822,7 +36822,7 @@
         "source": "/news/open-data-research-philosophy/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/open-data-research-philosophy/",
@@ -36840,7 +36840,7 @@
         "source": "/news/open-data-research-philosophy/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/open-data-research-philosophy/",
@@ -37002,13 +37002,13 @@
         "source": "/news/polygenic-scores/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/polygenic-scores/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/polygenic-scores/",
@@ -37338,7 +37338,7 @@
         "source": "/news/polygenic-scores/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/polygenic-scores/",
@@ -37356,7 +37356,7 @@
         "source": "/news/polygenic-scores/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/polygenic-scores/",
@@ -37518,13 +37518,13 @@
         "source": "/news/precision-agriculture-open-data/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/precision-agriculture-open-data/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/precision-agriculture-open-data/",
@@ -37854,7 +37854,7 @@
         "source": "/news/precision-agriculture-open-data/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/precision-agriculture-open-data/",
@@ -37872,7 +37872,7 @@
         "source": "/news/precision-agriculture-open-data/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/precision-agriculture-open-data/",
@@ -38034,13 +38034,13 @@
         "source": "/news/psychology-replication/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/psychology-replication/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/psychology-replication/",
@@ -38370,7 +38370,7 @@
         "source": "/news/psychology-replication/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/psychology-replication/",
@@ -38388,7 +38388,7 @@
         "source": "/news/psychology-replication/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/psychology-replication/",
@@ -38550,13 +38550,13 @@
         "source": "/news/quantum-sensing-breakthroughs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/quantum-sensing-breakthroughs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/quantum-sensing-breakthroughs/",
@@ -38886,7 +38886,7 @@
         "source": "/news/quantum-sensing-breakthroughs/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/quantum-sensing-breakthroughs/",
@@ -38904,7 +38904,7 @@
         "source": "/news/quantum-sensing-breakthroughs/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/quantum-sensing-breakthroughs/",
@@ -39066,13 +39066,13 @@
         "source": "/news/radiocarbon-dates/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/radiocarbon-dates/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/radiocarbon-dates/",
@@ -39402,7 +39402,7 @@
         "source": "/news/radiocarbon-dates/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/radiocarbon-dates/",
@@ -39420,7 +39420,7 @@
         "source": "/news/radiocarbon-dates/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/radiocarbon-dates/",
@@ -39582,13 +39582,13 @@
         "source": "/news/wearable-heart-rate/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/news/wearable-heart-rate/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/news/wearable-heart-rate/",
@@ -39918,7 +39918,7 @@
         "source": "/news/wearable-heart-rate/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/news/wearable-heart-rate/",
@@ -39936,7 +39936,7 @@
         "source": "/news/wearable-heart-rate/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/news/wearable-heart-rate/",
@@ -40098,13 +40098,13 @@
         "source": "/press/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/press/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/press/",
@@ -40428,7 +40428,7 @@
         "source": "/press/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/press/",
@@ -40446,7 +40446,7 @@
         "source": "/press/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/press/",
@@ -40608,13 +40608,13 @@
         "source": "/privacy/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/privacy/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/privacy/",
@@ -40938,7 +40938,7 @@
         "source": "/privacy/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/privacy/",
@@ -40956,7 +40956,7 @@
         "source": "/privacy/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/privacy/",
@@ -41118,13 +41118,13 @@
         "source": "/research/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/",
@@ -41454,7 +41454,7 @@
         "source": "/research/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/",
@@ -41472,7 +41472,7 @@
         "source": "/research/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/",
@@ -41634,13 +41634,13 @@
         "source": "/research/at-a-glance/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/at-a-glance/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/at-a-glance/",
@@ -41970,7 +41970,7 @@
         "source": "/research/at-a-glance/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/at-a-glance/",
@@ -41988,7 +41988,7 @@
         "source": "/research/at-a-glance/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/at-a-glance/",
@@ -42150,13 +42150,13 @@
         "source": "/research/connections/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/connections/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/connections/",
@@ -42486,7 +42486,7 @@
         "source": "/research/connections/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/connections/",
@@ -42504,7 +42504,7 @@
         "source": "/research/connections/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/connections/",
@@ -42666,13 +42666,13 @@
         "source": "/research/consortium/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/consortium/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/consortium/",
@@ -42996,7 +42996,7 @@
         "source": "/research/consortium/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/consortium/",
@@ -43014,7 +43014,7 @@
         "source": "/research/consortium/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/consortium/",
@@ -43176,13 +43176,13 @@
         "source": "/research/current-programs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/current-programs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/current-programs/",
@@ -43506,7 +43506,7 @@
         "source": "/research/current-programs/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/current-programs/",
@@ -43524,7 +43524,7 @@
         "source": "/research/current-programs/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/current-programs/",
@@ -43686,13 +43686,13 @@
         "source": "/research/facilities/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/facilities/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/facilities/",
@@ -44016,7 +44016,7 @@
         "source": "/research/facilities/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/facilities/",
@@ -44034,7 +44034,7 @@
         "source": "/research/facilities/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/facilities/",
@@ -44196,13 +44196,13 @@
         "source": "/research/funding/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/funding/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/funding/",
@@ -44526,7 +44526,7 @@
         "source": "/research/funding/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/funding/",
@@ -44544,7 +44544,7 @@
         "source": "/research/funding/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/funding/",
@@ -44706,13 +44706,13 @@
         "source": "/research/glossary/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/glossary/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/glossary/",
@@ -45042,7 +45042,7 @@
         "source": "/research/glossary/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/glossary/",
@@ -45060,7 +45060,7 @@
         "source": "/research/glossary/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/glossary/",
@@ -45222,13 +45222,13 @@
         "source": "/research/how-we-check/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/how-we-check/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/how-we-check/",
@@ -45558,7 +45558,7 @@
         "source": "/research/how-we-check/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/how-we-check/",
@@ -45576,7 +45576,7 @@
         "source": "/research/how-we-check/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/how-we-check/",
@@ -45738,13 +45738,13 @@
         "source": "/research/index/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/index/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/index/",
@@ -46074,7 +46074,7 @@
         "source": "/research/index/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/index/",
@@ -46092,7 +46092,7 @@
         "source": "/research/index/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/index/",
@@ -46254,13 +46254,13 @@
         "source": "/research/innovation/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/innovation/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/innovation/",
@@ -46584,7 +46584,7 @@
         "source": "/research/innovation/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/innovation/",
@@ -46602,7 +46602,7 @@
         "source": "/research/innovation/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/innovation/",
@@ -46764,13 +46764,13 @@
         "source": "/research/open-data/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/open-data/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/open-data/",
@@ -47094,7 +47094,7 @@
         "source": "/research/open-data/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/open-data/",
@@ -47112,7 +47112,7 @@
         "source": "/research/open-data/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/open-data/",
@@ -47274,13 +47274,13 @@
         "source": "/research/open-data/licences/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/open-data/licences/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/open-data/licences/",
@@ -47610,7 +47610,7 @@
         "source": "/research/open-data/licences/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/open-data/licences/",
@@ -47628,7 +47628,7 @@
         "source": "/research/open-data/licences/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/open-data/licences/",
@@ -47790,13 +47790,13 @@
         "source": "/research/opportunities/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/opportunities/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/opportunities/",
@@ -48120,7 +48120,7 @@
         "source": "/research/opportunities/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/opportunities/",
@@ -48138,7 +48138,7 @@
         "source": "/research/opportunities/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/opportunities/",
@@ -48300,13 +48300,13 @@
         "source": "/research/our-process/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/our-process/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/our-process/",
@@ -48630,7 +48630,7 @@
         "source": "/research/our-process/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/our-process/",
@@ -48648,7 +48648,7 @@
         "source": "/research/our-process/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/our-process/",
@@ -48810,13 +48810,13 @@
         "source": "/research/outputs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/outputs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/outputs/",
@@ -49146,7 +49146,7 @@
         "source": "/research/outputs/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/outputs/",
@@ -49164,7 +49164,7 @@
         "source": "/research/outputs/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/outputs/",
@@ -49326,13 +49326,13 @@
         "source": "/research/publications/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/publications/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/publications/",
@@ -49662,7 +49662,7 @@
         "source": "/research/publications/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/publications/",
@@ -49680,7 +49680,7 @@
         "source": "/research/publications/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/publications/",
@@ -49842,13 +49842,13 @@
         "source": "/research/sources/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/research/sources/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/research/sources/",
@@ -50178,7 +50178,7 @@
         "source": "/research/sources/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/research/sources/",
@@ -50196,7 +50196,7 @@
         "source": "/research/sources/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/research/sources/",
@@ -50358,13 +50358,13 @@
         "source": "/sciences/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/",
@@ -50688,7 +50688,7 @@
         "source": "/sciences/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/",
@@ -50706,7 +50706,7 @@
         "source": "/sciences/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/",
@@ -50868,13 +50868,13 @@
         "source": "/sciences/agriculture/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/agriculture/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/agriculture/",
@@ -51198,7 +51198,7 @@
         "source": "/sciences/agriculture/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/agriculture/",
@@ -51216,7 +51216,7 @@
         "source": "/sciences/agriculture/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/agriculture/",
@@ -51378,13 +51378,13 @@
         "source": "/sciences/anthropology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/anthropology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/anthropology/",
@@ -51708,7 +51708,7 @@
         "source": "/sciences/anthropology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/anthropology/",
@@ -51726,7 +51726,7 @@
         "source": "/sciences/anthropology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/anthropology/",
@@ -51888,13 +51888,13 @@
         "source": "/sciences/archaeology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/archaeology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/archaeology/",
@@ -52218,7 +52218,7 @@
         "source": "/sciences/archaeology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/archaeology/",
@@ -52236,7 +52236,7 @@
         "source": "/sciences/archaeology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/archaeology/",
@@ -52398,13 +52398,13 @@
         "source": "/sciences/biology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/biology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/biology/",
@@ -52728,7 +52728,7 @@
         "source": "/sciences/biology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/biology/",
@@ -52746,7 +52746,7 @@
         "source": "/sciences/biology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/biology/",
@@ -52908,13 +52908,13 @@
         "source": "/sciences/chemistry/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/chemistry/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/chemistry/",
@@ -53238,7 +53238,7 @@
         "source": "/sciences/chemistry/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/chemistry/",
@@ -53256,7 +53256,7 @@
         "source": "/sciences/chemistry/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/chemistry/",
@@ -53418,13 +53418,13 @@
         "source": "/sciences/cognitive-sciences/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/cognitive-sciences/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/cognitive-sciences/",
@@ -53748,7 +53748,7 @@
         "source": "/sciences/cognitive-sciences/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/cognitive-sciences/",
@@ -53766,7 +53766,7 @@
         "source": "/sciences/cognitive-sciences/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/cognitive-sciences/",
@@ -53928,13 +53928,13 @@
         "source": "/sciences/economics/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/economics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/economics/",
@@ -54258,7 +54258,7 @@
         "source": "/sciences/economics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/economics/",
@@ -54276,7 +54276,7 @@
         "source": "/sciences/economics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/economics/",
@@ -54438,13 +54438,13 @@
         "source": "/sciences/energy/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/energy/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/energy/",
@@ -54768,7 +54768,7 @@
         "source": "/sciences/energy/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/energy/",
@@ -54786,7 +54786,7 @@
         "source": "/sciences/energy/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/energy/",
@@ -54948,13 +54948,13 @@
         "source": "/sciences/genetics/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/genetics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/genetics/",
@@ -55278,7 +55278,7 @@
         "source": "/sciences/genetics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/genetics/",
@@ -55296,7 +55296,7 @@
         "source": "/sciences/genetics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/genetics/",
@@ -55458,13 +55458,13 @@
         "source": "/sciences/geology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/geology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/geology/",
@@ -55788,7 +55788,7 @@
         "source": "/sciences/geology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/geology/",
@@ -55806,7 +55806,7 @@
         "source": "/sciences/geology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/geology/",
@@ -55968,13 +55968,13 @@
         "source": "/sciences/kinesiology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/kinesiology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/kinesiology/",
@@ -56298,7 +56298,7 @@
         "source": "/sciences/kinesiology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/kinesiology/",
@@ -56316,7 +56316,7 @@
         "source": "/sciences/kinesiology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/kinesiology/",
@@ -56478,13 +56478,13 @@
         "source": "/sciences/law/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/law/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/law/",
@@ -56808,7 +56808,7 @@
         "source": "/sciences/law/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/law/",
@@ -56826,7 +56826,7 @@
         "source": "/sciences/law/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/law/",
@@ -56988,13 +56988,13 @@
         "source": "/sciences/linguistics/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/linguistics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/linguistics/",
@@ -57318,7 +57318,7 @@
         "source": "/sciences/linguistics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/linguistics/",
@@ -57336,7 +57336,7 @@
         "source": "/sciences/linguistics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/linguistics/",
@@ -57498,13 +57498,13 @@
         "source": "/sciences/materials-science/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/materials-science/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/materials-science/",
@@ -57828,7 +57828,7 @@
         "source": "/sciences/materials-science/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/materials-science/",
@@ -57846,7 +57846,7 @@
         "source": "/sciences/materials-science/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/materials-science/",
@@ -58008,13 +58008,13 @@
         "source": "/sciences/medicine/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/medicine/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/medicine/",
@@ -58338,7 +58338,7 @@
         "source": "/sciences/medicine/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/medicine/",
@@ -58356,7 +58356,7 @@
         "source": "/sciences/medicine/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/medicine/",
@@ -58518,13 +58518,13 @@
         "source": "/sciences/neuroscience/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/neuroscience/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/neuroscience/",
@@ -58848,7 +58848,7 @@
         "source": "/sciences/neuroscience/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/neuroscience/",
@@ -58866,7 +58866,7 @@
         "source": "/sciences/neuroscience/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/neuroscience/",
@@ -59028,13 +59028,13 @@
         "source": "/sciences/ocean-science/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/ocean-science/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/ocean-science/",
@@ -59358,7 +59358,7 @@
         "source": "/sciences/ocean-science/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/ocean-science/",
@@ -59376,7 +59376,7 @@
         "source": "/sciences/ocean-science/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/ocean-science/",
@@ -59538,13 +59538,13 @@
         "source": "/sciences/outer-space/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/outer-space/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/outer-space/",
@@ -59868,7 +59868,7 @@
         "source": "/sciences/outer-space/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/outer-space/",
@@ -59886,7 +59886,7 @@
         "source": "/sciences/outer-space/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/outer-space/",
@@ -60048,13 +60048,13 @@
         "source": "/sciences/physics/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/physics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/physics/",
@@ -60378,7 +60378,7 @@
         "source": "/sciences/physics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/physics/",
@@ -60396,7 +60396,7 @@
         "source": "/sciences/physics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/physics/",
@@ -60558,13 +60558,13 @@
         "source": "/sciences/physiology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/physiology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/physiology/",
@@ -60888,7 +60888,7 @@
         "source": "/sciences/physiology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/physiology/",
@@ -60906,7 +60906,7 @@
         "source": "/sciences/physiology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/physiology/",
@@ -61068,13 +61068,13 @@
         "source": "/sciences/psychology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/psychology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/psychology/",
@@ -61398,7 +61398,7 @@
         "source": "/sciences/psychology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/psychology/",
@@ -61416,7 +61416,7 @@
         "source": "/sciences/psychology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/psychology/",
@@ -61578,13 +61578,13 @@
         "source": "/sciences/sociology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/sciences/sociology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/sciences/sociology/",
@@ -61908,7 +61908,7 @@
         "source": "/sciences/sociology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/sciences/sociology/",
@@ -61926,7 +61926,7 @@
         "source": "/sciences/sociology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/sciences/sociology/",
@@ -62088,13 +62088,13 @@
         "source": "/search/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/search/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/search/",
@@ -62418,7 +62418,7 @@
         "source": "/search/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/search/",
@@ -62436,7 +62436,7 @@
         "source": "/search/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/search/",
@@ -62598,13 +62598,13 @@
         "source": "/tech-transfer/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/",
@@ -62928,7 +62928,7 @@
         "source": "/tech-transfer/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/",
@@ -62946,7 +62946,7 @@
         "source": "/tech-transfer/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/",
@@ -63108,13 +63108,13 @@
         "source": "/tech-transfer/enterprise-rd/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
@@ -63456,7 +63456,7 @@
         "source": "/tech-transfer/enterprise-rd/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
@@ -63618,13 +63618,13 @@
         "source": "/tech-transfer/portfolio/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/portfolio/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/portfolio/",
@@ -63954,7 +63954,7 @@
         "source": "/tech-transfer/portfolio/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/portfolio/",
@@ -63966,7 +63966,7 @@
         "source": "/tech-transfer/portfolio/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/portfolio/",
@@ -64128,13 +64128,13 @@
         "source": "/tech-transfer/sttr-partner/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
@@ -64464,7 +64464,7 @@
         "source": "/tech-transfer/sttr-partner/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
@@ -64482,7 +64482,7 @@
         "source": "/tech-transfer/sttr-partner/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
@@ -64644,13 +64644,13 @@
         "source": "/tech-transfer/sttr-programs/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/sttr-programs/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/sttr-programs/",
@@ -64980,7 +64980,7 @@
         "source": "/tech-transfer/sttr-programs/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/sttr-programs/",
@@ -64992,7 +64992,7 @@
         "source": "/tech-transfer/sttr-programs/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/sttr-programs/",
@@ -65154,13 +65154,13 @@
         "source": "/tech-transfer/sttr-research-posture/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/sttr-research-posture/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/sttr-research-posture/",
@@ -65490,7 +65490,7 @@
         "source": "/tech-transfer/sttr-research-posture/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/sttr-research-posture/",
@@ -65508,7 +65508,7 @@
         "source": "/tech-transfer/sttr-research-posture/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/tech-transfer/sttr-research-posture/",
@@ -65670,13 +65670,13 @@
         "source": "/tech-transfer/workshops-events/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/tech-transfer/workshops-events/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/tech-transfer/workshops-events/",
@@ -66006,7 +66006,7 @@
         "source": "/tech-transfer/workshops-events/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/tech-transfer/workshops-events/",
@@ -66180,13 +66180,13 @@
         "source": "/technology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/",
@@ -66516,7 +66516,7 @@
         "source": "/technology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/",
@@ -66534,7 +66534,7 @@
         "source": "/technology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/",
@@ -66690,13 +66690,13 @@
         "source": "/technology/augmented-reality/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/augmented-reality/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/augmented-reality/",
@@ -67026,7 +67026,7 @@
         "source": "/technology/augmented-reality/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/augmented-reality/",
@@ -67044,7 +67044,7 @@
         "source": "/technology/augmented-reality/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/augmented-reality/",
@@ -67200,13 +67200,13 @@
         "source": "/technology/biotechnology/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/biotechnology/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/biotechnology/",
@@ -67536,7 +67536,7 @@
         "source": "/technology/biotechnology/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/biotechnology/",
@@ -67554,7 +67554,7 @@
         "source": "/technology/biotechnology/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/biotechnology/",
@@ -67710,13 +67710,13 @@
         "source": "/technology/computer-science/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/computer-science/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/computer-science/",
@@ -68046,7 +68046,7 @@
         "source": "/technology/computer-science/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/computer-science/",
@@ -68064,7 +68064,7 @@
         "source": "/technology/computer-science/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/computer-science/",
@@ -68220,13 +68220,13 @@
         "source": "/technology/data-science/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/data-science/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/data-science/",
@@ -68556,7 +68556,7 @@
         "source": "/technology/data-science/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/data-science/",
@@ -68574,7 +68574,7 @@
         "source": "/technology/data-science/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/data-science/",
@@ -68730,13 +68730,13 @@
         "source": "/technology/formal-methods/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/formal-methods/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/formal-methods/",
@@ -69066,7 +69066,7 @@
         "source": "/technology/formal-methods/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/formal-methods/",
@@ -69084,7 +69084,7 @@
         "source": "/technology/formal-methods/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/formal-methods/",
@@ -69240,13 +69240,13 @@
         "source": "/technology/machine-intelligence/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/machine-intelligence/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/machine-intelligence/",
@@ -69576,7 +69576,7 @@
         "source": "/technology/machine-intelligence/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/machine-intelligence/",
@@ -69594,7 +69594,7 @@
         "source": "/technology/machine-intelligence/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/machine-intelligence/",
@@ -69750,13 +69750,13 @@
         "source": "/technology/natural-language-processing/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/natural-language-processing/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/natural-language-processing/",
@@ -70086,7 +70086,7 @@
         "source": "/technology/natural-language-processing/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/natural-language-processing/",
@@ -70104,7 +70104,7 @@
         "source": "/technology/natural-language-processing/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/natural-language-processing/",
@@ -70260,13 +70260,13 @@
         "source": "/technology/quantum-computing/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/quantum-computing/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/quantum-computing/",
@@ -70596,7 +70596,7 @@
         "source": "/technology/quantum-computing/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/quantum-computing/",
@@ -70614,7 +70614,7 @@
         "source": "/technology/quantum-computing/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/quantum-computing/",
@@ -70770,13 +70770,13 @@
         "source": "/technology/robotics/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/technology/robotics/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/technology/robotics/",
@@ -71106,7 +71106,7 @@
         "source": "/technology/robotics/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/technology/robotics/",
@@ -71124,7 +71124,7 @@
         "source": "/technology/robotics/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/technology/robotics/",
@@ -71280,13 +71280,13 @@
         "source": "/terms/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/terms/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/terms/",
@@ -71616,7 +71616,7 @@
         "source": "/terms/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/terms/",
@@ -71634,7 +71634,7 @@
         "source": "/terms/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/terms/",
@@ -71790,13 +71790,13 @@
         "source": "/timeline/",
         "target": "/labs/biometric-security/",
         "occurrences": 2,
-        "label": "Biometrics &amp; Drone Sensing"
+        "label": "Biometrics & Drone Sensing"
       },
       {
         "source": "/timeline/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 2,
-        "label": "Cognitive AI &amp; Persona Systems"
+        "label": "Cognitive AI & Persona Systems"
       },
       {
         "source": "/timeline/",
@@ -72126,7 +72126,7 @@
         "source": "/timeline/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 2,
-        "label": "Enterprise R&amp;D"
+        "label": "Enterprise R&D"
       },
       {
         "source": "/timeline/",
@@ -72144,7 +72144,7 @@
         "source": "/timeline/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 2,
-        "label": "Workshops &amp; Events"
+        "label": "Workshops & Events"
       },
       {
         "source": "/timeline/",

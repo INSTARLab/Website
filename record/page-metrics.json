@@ -2222,7 +2222,7 @@
     },
     {
       "path": "/news/open-data-research-philosophy/",
-      "title": "Why INSTAR Lab Commits to Open Data — INSTAR Lab",
+      "title": "Open data is part of the research infrastructure — INSTAR Lab",
       "family": "Research brief",
       "kind": "editorial",
       "indexable": true,
@@ -2698,7 +2698,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:38.501Z",
+        "capturedAt": "2026-12-23T14:48:38.671Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2750,7 +2750,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:53.333Z",
+        "capturedAt": "2026-12-23T14:56:52.564Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2762,9 +2762,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 6355,
-          "bytes": 137012,
-          "thumbBytes": 124082
+          "height": 5826,
+          "bytes": 136236,
+          "thumbBytes": 124260
         },
         "thumb": "/record/shots/thumbs/record-affiliations-desktop.avif"
       },
@@ -2802,7 +2802,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:20:05.498Z",
+        "capturedAt": "2026-12-23T14:51:33.016Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2856,21 +2856,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:25:28.333Z",
+        "capturedAt": "2026-12-23T14:53:02.965Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3191,
-          "bytes": 236670,
-          "thumbBytes": 27580
+          "bytes": 237408,
+          "thumbBytes": 27670
         },
         "mobile": {
           "width": 390,
-          "height": 4825,
-          "bytes": 187787,
-          "thumbBytes": 163163
+          "height": 4640,
+          "bytes": 186416,
+          "thumbBytes": 161570
         },
         "thumb": "/record/shots/thumbs/record-federal-desktop.avif"
       },
@@ -2884,9 +2884,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 816,
+          "content": 820,
           "chrome": 12,
-          "total": 828
+          "total": 832
         },
         "links": {
           "content": 47,
@@ -2908,7 +2908,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:25:55.206Z",
+        "capturedAt": "2026-12-23T14:53:45.796Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2920,9 +2920,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 3902,
-          "bytes": 70011,
-          "thumbBytes": 65053
+          "height": 3776,
+          "bytes": 69362,
+          "thumbBytes": 64066
         },
         "thumb": "/record/shots/thumbs/record-files-desktop.avif"
       },
@@ -2960,7 +2960,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:18:43.179Z",
+        "capturedAt": "2026-12-23T14:56:22.123Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -2972,9 +2972,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 9604,
-          "bytes": 217658,
-          "thumbBytes": 199770
+          "height": 8911,
+          "bytes": 208518,
+          "thumbBytes": 190764
         },
         "thumb": "/record/shots/thumbs/record-governance-desktop.avif"
       },
@@ -3012,7 +3012,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:38.507Z",
+        "capturedAt": "2026-12-23T14:48:38.690Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3064,7 +3064,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:53.338Z",
+        "capturedAt": "2026-12-23T14:56:52.566Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3076,9 +3076,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 3812,
-          "bytes": 129802,
-          "thumbBytes": 112478
+          "height": 3680,
+          "bytes": 129008,
+          "thumbBytes": 111473
         },
         "thumb": "/record/shots/thumbs/record-leadership-desktop.avif"
       },
@@ -3116,7 +3116,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:20:05.509Z",
+        "capturedAt": "2026-12-23T14:51:33.026Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3128,9 +3128,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 9472,
-          "bytes": 269996,
-          "thumbBytes": 244470
+          "height": 9297,
+          "bytes": 264409,
+          "thumbBytes": 240029
         },
         "thumb": "/record/shots/thumbs/record-legal-desktop.avif"
       },
@@ -3168,7 +3168,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:25:28.349Z",
+        "capturedAt": "2026-12-23T14:53:02.967Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3196,9 +3196,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 4461,
+          "content": 4468,
           "chrome": 13,
-          "total": 4474
+          "total": 4481
         },
         "links": {
           "content": 189,
@@ -3220,21 +3220,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:25:55.207Z",
+        "capturedAt": "2026-12-23T14:53:45.799Z",
         "selfCapture": true,
-        "depictsGeneration": "4c351b445923cf90ec2bb772d5a1ea426742b6dab63890332ceb64c29fa590f6",
+        "depictsGeneration": "39e4e00289fcc2dd1f091ca7333dbd1eb1ad284c2f6e72d0ce2353381994e979",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 16250,
-          "bytes": 1416975,
-          "thumbBytes": 167945
+          "bytes": 1419332,
+          "thumbBytes": 168268
         },
         "mobile": {
           "width": 390,
-          "height": 20465,
-          "bytes": 668162,
-          "thumbBytes": 401685
+          "height": 18793,
+          "bytes": 606860,
+          "thumbBytes": 403216
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -3248,9 +3248,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 5156,
+          "content": 5174,
           "chrome": 14,
-          "total": 5170
+          "total": 5188
         },
         "links": {
           "content": 170,
@@ -3272,21 +3272,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:18:43.180Z",
+        "capturedAt": "2026-12-23T14:56:22.137Z",
         "selfCapture": true,
-        "depictsGeneration": "4c351b445923cf90ec2bb772d5a1ea426742b6dab63890332ceb64c29fa590f6",
+        "depictsGeneration": "39e4e00289fcc2dd1f091ca7333dbd1eb1ad284c2f6e72d0ce2353381994e979",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 15379,
-          "bytes": 1028215,
-          "thumbBytes": 150693
+          "height": 15395,
+          "bytes": 1031767,
+          "thumbBytes": 150969
         },
         "mobile": {
           "width": 390,
-          "height": 24071,
-          "bytes": 649229,
-          "thumbBytes": 310050
+          "height": 21319,
+          "bytes": 587540,
+          "thumbBytes": 336839
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
       },
@@ -3300,9 +3300,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10798,
+          "content": 10854,
           "chrome": 13,
-          "total": 10811
+          "total": 10867
         },
         "links": {
           "content": 567,
@@ -3324,7 +3324,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:38.508Z",
+        "capturedAt": "2026-12-23T14:48:38.698Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3336,9 +3336,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 11953,
-          "bytes": 384155,
-          "thumbBytes": 327621
+          "height": 11560,
+          "bytes": 385732,
+          "thumbBytes": 329685
         },
         "thumb": "/record/shots/thumbs/record-ops-desktop.avif"
       },
@@ -3376,21 +3376,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:19:53.339Z",
+        "capturedAt": "2026-12-23T14:56:52.566Z",
         "selfCapture": true,
-        "depictsGeneration": "4c351b445923cf90ec2bb772d5a1ea426742b6dab63890332ceb64c29fa590f6",
+        "depictsGeneration": "39e4e00289fcc2dd1f091ca7333dbd1eb1ad284c2f6e72d0ce2353381994e979",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 44901,
-          "bytes": 3245378,
-          "thumbBytes": 438288
+          "bytes": 3245585,
+          "thumbBytes": 438252
         },
         "mobile": {
           "width": 390,
-          "height": 106959,
-          "bytes": 2851681,
-          "thumbBytes": 75596
+          "height": 106983,
+          "bytes": 2850638,
+          "thumbBytes": 75633
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -3398,15 +3398,15 @@
         "route": "/record/screens/",
         "status": "measured",
         "title": "See the public site in context | INSTAR Lab",
-        "description": "Full-page browser screenshots of every public page, captured from one frozen production build with per-page provenance. This archive page’s own capture depicts the previous generation by design.",
+        "description": "Full-page browser screenshots of every public page, captured by the site’s own pipeline and labelled page by page with the source commit it shows. This archive page’s own capture depicts the previous generation by design.",
         "canonical": "https://www.instarlab.org/record/screens/",
         "indexable": true,
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10896,
+          "content": 10912,
           "chrome": 13,
-          "total": 10909
+          "total": 10925
         },
         "links": {
           "content": 169,
@@ -3428,7 +3428,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:20:05.510Z",
+        "capturedAt": "2026-12-23T14:51:33.047Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3480,7 +3480,7 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T11:25:28.360Z",
+        "capturedAt": "2026-12-23T14:53:03.038Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
@@ -3492,9 +3492,9 @@
         },
         "mobile": {
           "width": 390,
-          "height": 6494,
-          "bytes": 145628,
-          "thumbBytes": 134404
+          "height": 6307,
+          "bytes": 145296,
+          "thumbBytes": 133548
         },
         "thumb": "/record/shots/thumbs/record-verify-desktop.avif"
       },
@@ -3532,21 +3532,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:21.548Z",
+        "capturedAt": "2026-12-23T14:53:45.874Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 6432,
-          "bytes": 257608,
-          "thumbBytes": 42559
+          "height": 6441,
+          "bytes": 253638,
+          "thumbBytes": 42570
         },
         "mobile": {
           "width": 390,
           "height": 10250,
-          "bytes": 304517,
-          "thumbBytes": 260744
+          "bytes": 306598,
+          "thumbBytes": 262339
         },
         "thumb": "/record/shots/thumbs/research-desktop.avif"
       },
@@ -3560,9 +3560,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 816,
+          "content": 820,
           "chrome": 744,
-          "total": 1560
+          "total": 1564
         },
         "links": {
           "content": 24,
@@ -3688,21 +3688,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:35.600Z",
+        "capturedAt": "2026-12-23T14:56:22.145Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3375,
-          "bytes": 151608,
-          "thumbBytes": 23585
+          "bytes": 152481,
+          "thumbBytes": 23849
         },
         "mobile": {
           "width": 390,
           "height": 4567,
-          "bytes": 115133,
-          "thumbBytes": 100260
+          "bytes": 115979,
+          "thumbBytes": 101110
         },
         "thumb": "/record/shots/thumbs/research-consortium-desktop.avif"
       },
@@ -3716,9 +3716,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 126,
+          "content": 130,
           "chrome": 746,
-          "total": 872
+          "total": 876
         },
         "links": {
           "content": 9,
@@ -3742,21 +3742,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:15.255Z",
+        "capturedAt": "2026-12-23T14:48:55.656Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 3866,
-          "bytes": 182901,
-          "thumbBytes": 27066
+          "height": 3873,
+          "bytes": 182533,
+          "thumbBytes": 27574
         },
         "mobile": {
           "width": 390,
-          "height": 6529,
-          "bytes": 162523,
-          "thumbBytes": 139688
+          "height": 6535,
+          "bytes": 163531,
+          "thumbBytes": 141134
         },
         "thumb": "/record/shots/thumbs/research-current-programs-desktop.avif"
       },
@@ -3770,9 +3770,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 302,
+          "content": 306,
           "chrome": 746,
-          "total": 1048
+          "total": 1052
         },
         "links": {
           "content": 15,
@@ -3840,7 +3840,7 @@
     },
     {
       "path": "/research/funding/",
-      "title": "Federal Research & Sponsored Programs — INSTAR Lab",
+      "title": "Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab",
       "family": "Research",
       "kind": "editorial",
       "indexable": true,
@@ -4004,21 +4004,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:39.683Z",
+        "capturedAt": "2026-12-23T14:57:06.039Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 16831,
-          "bytes": 1519812,
-          "thumbBytes": 161013
+          "bytes": 1520819,
+          "thumbBytes": 161090
         },
         "mobile": {
           "width": 390,
           "height": 34666,
-          "bytes": 1423539,
-          "thumbBytes": 251164
+          "bytes": 1424121,
+          "thumbBytes": 251129
         },
         "thumb": "/record/shots/thumbs/research-index-desktop.avif"
       },
@@ -4032,9 +4032,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 3736,
+          "content": 3740,
           "chrome": 746,
-          "total": 4482
+          "total": 4486
         },
         "links": {
           "content": 131,
@@ -4056,21 +4056,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:15.867Z",
+        "capturedAt": "2026-12-23T14:51:43.615Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3342,
-          "bytes": 148323,
-          "thumbBytes": 23070
+          "bytes": 149845,
+          "thumbBytes": 23201
         },
         "mobile": {
           "width": 390,
           "height": 4309,
-          "bytes": 105692,
-          "thumbBytes": 90871
+          "bytes": 106450,
+          "thumbBytes": 91448
         },
         "thumb": "/record/shots/thumbs/research-innovation-desktop.avif"
       },
@@ -4084,9 +4084,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 109,
+          "content": 113,
           "chrome": 745,
-          "total": 854
+          "total": 858
         },
         "links": {
           "content": 8,
@@ -4110,21 +4110,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:06:00.212Z",
+        "capturedAt": "2026-12-23T14:53:14.815Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 23202,
-          "bytes": 1906440,
-          "thumbBytes": 188046
+          "bytes": 1907839,
+          "thumbBytes": 187896
         },
         "mobile": {
           "width": 390,
           "height": 45800,
-          "bytes": 1824179,
-          "thumbBytes": 163197
+          "bytes": 1825458,
+          "thumbBytes": 163226
         },
         "thumb": "/record/shots/thumbs/research-open-data-desktop.avif"
       },
@@ -4138,9 +4138,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 7859,
+          "content": 7863,
           "chrome": 748,
-          "total": 8607
+          "total": 8611
         },
         "links": {
           "content": 36,
@@ -4214,21 +4214,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:02.932Z",
+        "capturedAt": "2026-12-23T14:53:56.087Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3052,
-          "bytes": 184378,
-          "thumbBytes": 23202
+          "bytes": 185446,
+          "thumbBytes": 23288
         },
         "mobile": {
           "width": 390,
           "height": 5037,
-          "bytes": 163045,
-          "thumbBytes": 140203
+          "bytes": 164123,
+          "thumbBytes": 140572
         },
         "thumb": "/record/shots/thumbs/research-opportunities-desktop.avif"
       },
@@ -4242,9 +4242,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 291,
+          "content": 295,
           "chrome": 745,
-          "total": 1036
+          "total": 1040
         },
         "links": {
           "content": 13,
@@ -5672,21 +5672,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:09:59.917Z",
+        "capturedAt": "2026-12-23T14:56:33.853Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 8940,
-          "bytes": 807856,
-          "thumbBytes": 89181
+          "height": 8984,
+          "bytes": 826473,
+          "thumbBytes": 89709
         },
         "mobile": {
           "width": 390,
-          "height": 23251,
-          "bytes": 828805,
-          "thumbBytes": 359336
+          "height": 23317,
+          "bytes": 831522,
+          "thumbBytes": 355540
         },
         "thumb": "/record/shots/thumbs/search-desktop.avif"
       },
@@ -5700,9 +5700,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2546,
+          "content": 2553,
           "chrome": 744,
-          "total": 3290
+          "total": 3297
         },
         "links": {
           "content": 77,
@@ -5778,21 +5778,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:06:03.719Z",
+        "capturedAt": "2026-12-23T14:48:56.015Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3095,
-          "bytes": 154923,
-          "thumbBytes": 23922
+          "bytes": 155860,
+          "thumbBytes": 24055
         },
         "mobile": {
           "width": 390,
           "height": 4386,
-          "bytes": 120938,
-          "thumbBytes": 105115
+          "bytes": 122393,
+          "thumbBytes": 106128
         },
         "thumb": "/record/shots/thumbs/tech-transfer-enterprise-rd-desktop.avif"
       },
@@ -5806,9 +5806,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 158,
+          "content": 160,
           "chrome": 747,
-          "total": 905
+          "total": 907
         },
         "links": {
           "content": 8,
@@ -5832,21 +5832,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:17.613Z",
+        "capturedAt": "2026-12-23T14:57:08.831Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3755,
-          "bytes": 152376,
-          "thumbBytes": 24476
+          "bytes": 153659,
+          "thumbBytes": 24629
         },
         "mobile": {
           "width": 390,
           "height": 4530,
-          "bytes": 118494,
-          "thumbBytes": 102057
+          "bytes": 120037,
+          "thumbBytes": 103255
         },
         "thumb": "/record/shots/thumbs/tech-transfer-portfolio-desktop.avif"
       },
@@ -5860,9 +5860,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 131,
+          "content": 133,
           "chrome": 747,
-          "total": 878
+          "total": 880
         },
         "links": {
           "content": 7,
@@ -5928,7 +5928,7 @@
     },
     {
       "path": "/tech-transfer/sttr-programs/",
-      "title": "STTR Programs — INSTAR Lab Technology Transfer",
+      "title": "STTR Research Institution Partner — INSTAR Lab Technology Transfer",
       "family": "Tech transfer",
       "kind": "editorial",
       "indexable": true,
@@ -6042,21 +6042,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:06:32.054Z",
+        "capturedAt": "2026-12-23T14:51:53.110Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 4374,
-          "bytes": 182257,
-          "thumbBytes": 27735
+          "bytes": 183420,
+          "thumbBytes": 27616
         },
         "mobile": {
           "width": 390,
           "height": 5458,
-          "bytes": 148464,
-          "thumbBytes": 128020
+          "bytes": 149751,
+          "thumbBytes": 129025
         },
         "thumb": "/record/shots/thumbs/tech-transfer-workshops-events-desktop.avif"
       },
@@ -6070,9 +6070,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 218,
+          "content": 220,
           "chrome": 748,
-          "total": 966
+          "total": 968
         },
         "links": {
           "content": 8,
@@ -6713,8 +6713,8 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "39e4e00289fcc2dd1f091ca7333dbd1eb1ad284c2f6e72d0ce2353381994e979",
-    "generatedAt": "2026-12-23T11:28:51.372Z",
+    "generationId": "3d1aa15e6ae812586ef32521e05c2c1992fa1899482dd87c67590a35a317ced7",
+    "generatedAt": "2026-12-23T15:03:20.047Z",
     "complete": true,
     "required": 127,
     "success": 127,
@@ -6729,18 +6729,18 @@
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation 39e4e00289fc (RRP-201)",
+    "capture": "Record capture generation 3d1aa15e6ae8 (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-23T11:28:59.923Z",
+    "generatedAt": "2026-12-23T15:03:38.291Z",
     "rows": 127,
     "measured": 127,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 250498,
+      "content": 250640,
       "chrome": 83148
     },
     "links": {
