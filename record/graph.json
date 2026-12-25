@@ -852,7 +852,7 @@
       "unzoned": [],
       "aliases": [],
       "undocumented": [],
-      "generatedAt": "2026-12-25T02:58:31.114Z"
+      "generatedAt": "2026-12-25T05:57:19.695Z"
     },
     "summary": {
       "nodes": 127,
@@ -5205,7 +5205,7 @@
       {
         "source": "/record/",
         "target": "/record/legal/",
-        "occurrences": 3,
+        "occurrences": 4,
         "label": "05 Legal status"
       },
       {
@@ -6177,7 +6177,7 @@
       {
         "source": "/record/leadership/",
         "target": "/record/legal/",
-        "occurrences": 2,
+        "occurrences": 3,
         "label": "05 Legal status"
       },
       {
