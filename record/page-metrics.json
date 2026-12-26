@@ -1,8 +1,8 @@
 {
-  "sitePages": 127,
-  "indexablePages": 125,
-  "editorialPages": 73,
-  "researchBriefs": 16,
+  "sitePages": 128,
+  "indexablePages": 126,
+  "editorialPages": 74,
+  "researchBriefs": 17,
   "publicMediaPolicies": 81,
   "routeFamilies": 13,
   "recordPages": 16,
@@ -41,8 +41,8 @@
     },
     {
       "family": "Research brief",
-      "routes": 17,
-      "indexable": 17
+      "routes": 18,
+      "indexable": 18
     },
     {
       "family": "Public record",
@@ -1710,21 +1710,21 @@
       ],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:03:55.244Z",
+        "capturedAt": "2026-12-26T19:01:38.410Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 8997,
-          "bytes": 687038,
-          "thumbBytes": 87833
+          "height": 9011,
+          "bytes": 729257,
+          "thumbBytes": 92417
         },
         "mobile": {
           "width": 390,
-          "height": 13248,
-          "bytes": 501789,
-          "thumbBytes": 432229
+          "height": 13728,
+          "bytes": 489888,
+          "thumbBytes": 419817
         },
         "thumb": "/record/shots/thumbs/news-desktop.avif"
       },
@@ -1738,12 +1738,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 1008,
+          "content": 1063,
           "chrome": 744,
-          "total": 1752
+          "total": 1807
         },
         "links": {
-          "content": 48,
+          "content": 50,
           "chrome": 180
         },
         "images": {
@@ -1762,21 +1762,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:14.285Z",
+        "capturedAt": "2026-12-26T19:01:48.373Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 7784,
-          "bytes": 505311,
-          "thumbBytes": 62953
+          "bytes": 505377,
+          "thumbBytes": 62926
         },
         "mobile": {
           "width": 390,
           "height": 10123,
-          "bytes": 499728,
-          "thumbBytes": 426190
+          "bytes": 500768,
+          "thumbBytes": 427536
         },
         "thumb": "/record/shots/thumbs/news-ai-benchmark-scores-desktop.avif"
       },
@@ -1814,21 +1814,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:32.450Z",
+        "capturedAt": "2026-12-26T19:01:46.773Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 8594,
-          "bytes": 545545,
-          "thumbBytes": 69564
+          "bytes": 545331,
+          "thumbBytes": 69548
         },
         "mobile": {
           "width": 390,
           "height": 11609,
-          "bytes": 614236,
-          "thumbBytes": 524015
+          "bytes": 614490,
+          "thumbBytes": 524534
         },
         "thumb": "/record/shots/thumbs/news-brain-scan-studies-desktop.avif"
       },
@@ -1842,9 +1842,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 1960,
+          "content": 1959,
           "chrome": 753,
-          "total": 2713
+          "total": 2712
         },
         "links": {
           "content": 20,
@@ -1866,21 +1866,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:56.074Z",
+        "capturedAt": "2026-12-26T19:01:31.891Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 5956,
-          "bytes": 348260,
-          "thumbBytes": 46026
+          "bytes": 348088,
+          "thumbBytes": 46140
         },
         "mobile": {
           "width": 390,
           "height": 7374,
-          "bytes": 328914,
-          "thumbBytes": 280848
+          "bytes": 328881,
+          "thumbBytes": 280870
         },
         "thumb": "/record/shots/thumbs/news-clinical-ai-safety-desktop.avif"
       },
@@ -1918,21 +1918,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:02.018Z",
+        "capturedAt": "2026-12-26T19:01:47.632Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 7827,
-          "bytes": 552762,
-          "thumbBytes": 72159
+          "bytes": 552867,
+          "thumbBytes": 72094
         },
         "mobile": {
           "width": 390,
           "height": 10254,
-          "bytes": 541317,
-          "thumbBytes": 463659
+          "bytes": 541776,
+          "thumbBytes": 463909
         },
         "thumb": "/record/shots/thumbs/news-coral-heat-stress-desktop.avif"
       },
@@ -1970,21 +1970,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:27.016Z",
+        "capturedAt": "2026-12-26T19:02:24.195Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 10209,
-          "bytes": 712784,
-          "thumbBytes": 88982
+          "bytes": 712314,
+          "thumbBytes": 88714
         },
         "mobile": {
           "width": 390,
           "height": 14129,
-          "bytes": 785358,
-          "thumbBytes": 676398
+          "bytes": 785252,
+          "thumbBytes": 676148
         },
         "thumb": "/record/shots/thumbs/news-exoplanet-detections-desktop.avif"
       },
@@ -1998,9 +1998,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2674,
+          "content": 2673,
           "chrome": 752,
-          "total": 3426
+          "total": 3425
         },
         "links": {
           "content": 22,
@@ -2022,21 +2022,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:02.835Z",
+        "capturedAt": "2026-12-26T19:01:38.412Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 6018,
-          "bytes": 341963,
-          "thumbBytes": 46146
+          "bytes": 342062,
+          "thumbBytes": 46223
         },
         "mobile": {
           "width": 390,
           "height": 7343,
-          "bytes": 327290,
-          "thumbBytes": 280142
+          "bytes": 327229,
+          "thumbBytes": 279874
         },
         "thumb": "/record/shots/thumbs/news-formal-methods-safety-critical-trust-desktop.avif"
       },
@@ -2074,21 +2074,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:16.892Z",
+        "capturedAt": "2026-12-26T19:01:48.395Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 5904,
-          "bytes": 371461,
-          "thumbBytes": 45624
+          "bytes": 371500,
+          "thumbBytes": 45720
         },
         "mobile": {
           "width": 390,
           "height": 7501,
-          "bytes": 331363,
-          "thumbBytes": 279894
+          "bytes": 331322,
+          "thumbBytes": 280600
         },
         "thumb": "/record/shots/thumbs/news-hpc-infrastructure-for-ai-desktop.avif"
       },
@@ -2126,21 +2126,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:35.770Z",
+        "capturedAt": "2026-12-26T19:01:46.822Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 6149,
-          "bytes": 352411,
-          "thumbBytes": 46617
+          "bytes": 352545,
+          "thumbBytes": 46778
         },
         "mobile": {
           "width": 390,
           "height": 7557,
-          "bytes": 339438,
-          "thumbBytes": 289276
+          "bytes": 339260,
+          "thumbBytes": 288864
         },
         "thumb": "/record/shots/thumbs/news-legal-foundations-tech-governance-desktop.avif"
       },
@@ -2169,6 +2169,58 @@
       }
     },
     {
+      "path": "/news/master-method/",
+      "title": "MASTER: Six Words for Deciding What Comes Next — INSTAR Lab",
+      "family": "Research brief",
+      "kind": "editorial",
+      "indexable": true,
+      "inbound": 0,
+      "journeys": [],
+      "capture": {
+        "status": "success",
+        "capturedAt": "2026-12-26T19:01:31.895Z",
+        "selfCapture": false,
+        "depictsGeneration": null,
+        "failure": null,
+        "desktop": {
+          "width": 1440,
+          "height": 7674,
+          "bytes": 352612,
+          "thumbBytes": 48370
+        },
+        "mobile": {
+          "width": 390,
+          "height": 9293,
+          "bytes": 366308,
+          "thumbBytes": 314314
+        },
+        "thumb": "/record/shots/thumbs/news-master-method-desktop.avif"
+      },
+      "measured": {
+        "route": "/news/master-method/",
+        "status": "measured",
+        "title": "MASTER: Six Words for Deciding What Comes Next — INSTAR Lab",
+        "description": "MASTER is a working method for putting open tasks in order: one gate, four weighed questions and a division by effort. It is not a research finding.",
+        "canonical": "https://www.instarlab.org/news/master-method/",
+        "indexable": true,
+        "h1Count": 1,
+        "mainCount": 1,
+        "words": {
+          "content": 1355,
+          "chrome": 751,
+          "total": 2106
+        },
+        "links": {
+          "content": 10,
+          "chrome": 182
+        },
+        "images": {
+          "total": 1,
+          "missingAlt": 0
+        }
+      }
+    },
+    {
       "path": "/news/materials-science-energy-transition/",
       "title": "Materials Science and the Energy Transition — INSTAR Lab",
       "family": "Research brief",
@@ -2178,21 +2230,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:58.398Z",
+        "capturedAt": "2026-12-26T19:01:47.646Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 6055,
-          "bytes": 300811,
-          "thumbBytes": 43524
+          "bytes": 300867,
+          "thumbBytes": 43642
         },
         "mobile": {
           "width": 390,
           "height": 7423,
-          "bytes": 325664,
-          "thumbBytes": 278049
+          "bytes": 325178,
+          "thumbBytes": 278345
         },
         "thumb": "/record/shots/thumbs/news-materials-science-energy-transition-desktop.avif"
       },
@@ -2230,21 +2282,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:02.028Z",
+        "capturedAt": "2026-12-26T19:02:24.196Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 5934,
-          "bytes": 383688,
-          "thumbBytes": 47623
+          "bytes": 384109,
+          "thumbBytes": 47640
         },
         "mobile": {
           "width": 390,
           "height": 7488,
-          "bytes": 335327,
-          "thumbBytes": 284695
+          "bytes": 335308,
+          "thumbBytes": 284384
         },
         "thumb": "/record/shots/thumbs/news-open-data-research-philosophy-desktop.avif"
       },
@@ -2282,21 +2334,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:27.268Z",
+        "capturedAt": "2026-12-26T19:01:38.415Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 7950,
-          "bytes": 483284,
-          "thumbBytes": 63681
+          "bytes": 483352,
+          "thumbBytes": 63607
         },
         "mobile": {
           "width": 390,
           "height": 10473,
-          "bytes": 530771,
-          "thumbBytes": 455262
+          "bytes": 530728,
+          "thumbBytes": 455713
         },
         "thumb": "/record/shots/thumbs/news-polygenic-scores-desktop.avif"
       },
@@ -2310,9 +2362,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 1619,
+          "content": 1618,
           "chrome": 752,
-          "total": 2371
+          "total": 2370
         },
         "links": {
           "content": 15,
@@ -2334,21 +2386,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:05.715Z",
+        "capturedAt": "2026-12-26T19:01:48.418Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 6039,
-          "bytes": 407681,
-          "thumbBytes": 58982
+          "bytes": 407806,
+          "thumbBytes": 58989
         },
         "mobile": {
           "width": 390,
           "height": 7320,
-          "bytes": 331363,
-          "thumbBytes": 283863
+          "bytes": 331564,
+          "thumbBytes": 283999
         },
         "thumb": "/record/shots/thumbs/news-precision-agriculture-open-data-desktop.avif"
       },
@@ -2362,9 +2414,9 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 837,
+          "content": 836,
           "chrome": 749,
-          "total": 1586
+          "total": 1585
         },
         "links": {
           "content": 10,
@@ -2386,21 +2438,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:17.168Z",
+        "capturedAt": "2026-12-26T19:01:46.823Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 7884,
-          "bytes": 521510,
-          "thumbBytes": 61456
+          "bytes": 522375,
+          "thumbBytes": 61504
         },
         "mobile": {
           "width": 390,
           "height": 10381,
-          "bytes": 517209,
-          "thumbBytes": 442287
+          "bytes": 516822,
+          "thumbBytes": 442100
         },
         "thumb": "/record/shots/thumbs/news-psychology-replication-desktop.avif"
       },
@@ -2438,21 +2490,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:55.857Z",
+        "capturedAt": "2026-12-26T19:01:31.940Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 5855,
-          "bytes": 331443,
-          "thumbBytes": 44460
+          "bytes": 331507,
+          "thumbBytes": 44623
         },
         "mobile": {
           "width": 390,
           "height": 7321,
-          "bytes": 310611,
-          "thumbBytes": 263004
+          "bytes": 311510,
+          "thumbBytes": 263634
         },
         "thumb": "/record/shots/thumbs/news-quantum-sensing-breakthroughs-desktop.avif"
       },
@@ -2490,21 +2542,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:17.900Z",
+        "capturedAt": "2026-12-26T19:01:47.654Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 10339,
-          "bytes": 754419,
-          "thumbBytes": 97128
+          "bytes": 754762,
+          "thumbBytes": 97237
         },
         "mobile": {
           "width": 390,
           "height": 13973,
-          "bytes": 779481,
-          "thumbBytes": 670871
+          "bytes": 779564,
+          "thumbBytes": 671314
         },
         "thumb": "/record/shots/thumbs/news-radiocarbon-dates-desktop.avif"
       },
@@ -2542,21 +2594,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:17.129Z",
+        "capturedAt": "2026-12-26T19:02:24.240Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 8095,
-          "bytes": 588290,
-          "thumbBytes": 72030
+          "bytes": 531081,
+          "thumbBytes": 72069
         },
         "mobile": {
           "width": 390,
           "height": 10583,
-          "bytes": 549429,
-          "thumbBytes": 470154
+          "bytes": 550000,
+          "thumbBytes": 470745
         },
         "thumb": "/record/shots/thumbs/news-wearable-heart-rate-desktop.avif"
       },
@@ -2698,21 +2750,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-25T07:49:01.937Z",
+        "capturedAt": "2026-12-26T19:01:59.188Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3627,
-          "bytes": 218529,
+          "bytes": 218586,
           "thumbBytes": 25898
         },
         "mobile": {
           "width": 390,
           "height": 6829,
-          "bytes": 214173,
-          "thumbBytes": 181683
+          "bytes": 214317,
+          "thumbBytes": 182207
         },
         "thumb": "/record/shots/thumbs/record-desktop.avif"
       },
@@ -2908,15 +2960,15 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-25T07:48:47.655Z",
+        "capturedAt": "2026-12-26T19:02:08.374Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 2501,
-          "bytes": 159394,
-          "thumbBytes": 19244
+          "bytes": 159531,
+          "thumbBytes": 19196
         },
         "mobile": {
           "width": 390,
@@ -3168,21 +3220,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-25T07:48:40.232Z",
+        "capturedAt": "2026-12-26T19:02:02.758Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 3136,
-          "bytes": 196575,
-          "thumbBytes": 23625
+          "bytes": 196717,
+          "thumbBytes": 23505
         },
         "mobile": {
           "width": 390,
           "height": 5088,
-          "bytes": 185699,
-          "thumbBytes": 160159
+          "bytes": 185607,
+          "thumbBytes": 159874
         },
         "thumb": "/record/shots/thumbs/record-marketing-desktop.avif"
       },
@@ -3196,12 +3248,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 4509,
+          "content": 4571,
           "chrome": 13,
-          "total": 4522
+          "total": 4584
         },
         "links": {
-          "content": 191,
+          "content": 193,
           "chrome": 0
         },
         "images": {
@@ -3220,21 +3272,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-26T06:05:49.064Z",
+        "capturedAt": "2026-12-26T19:01:51.831Z",
         "selfCapture": true,
-        "depictsGeneration": "cd56a51d68baca030b859ae28a0bb0d9165ad5a8e50212c144030b401828664d",
+        "depictsGeneration": "1d3b947b4c68a3bc7f2cdaad0496c3470a37ae4389388c1556d17df7ff2a65ba",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 16250,
-          "bytes": 1418641,
-          "thumbBytes": 167903
+          "height": 16347,
+          "bytes": 1425578,
+          "thumbBytes": 170582
         },
         "mobile": {
           "width": 390,
-          "height": 18793,
-          "bytes": 607146,
-          "thumbBytes": 402346
+          "height": 18890,
+          "bytes": 607859,
+          "thumbBytes": 405874
         },
         "thumb": "/record/shots/thumbs/record-metrics-desktop.avif"
       },
@@ -3248,12 +3300,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 5177,
+          "content": 5219,
           "chrome": 14,
-          "total": 5191
+          "total": 5233
         },
         "links": {
-          "content": 170,
+          "content": 171,
           "chrome": 0
         },
         "images": {
@@ -3272,21 +3324,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-26T06:06:11.427Z",
+        "capturedAt": "2026-12-26T19:02:05.146Z",
         "selfCapture": true,
-        "depictsGeneration": "cd56a51d68baca030b859ae28a0bb0d9165ad5a8e50212c144030b401828664d",
+        "depictsGeneration": "1d3b947b4c68a3bc7f2cdaad0496c3470a37ae4389388c1556d17df7ff2a65ba",
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 15395,
-          "bytes": 1031868,
-          "thumbBytes": 150883
+          "height": 15492,
+          "bytes": 1037330,
+          "thumbBytes": 151585
         },
         "mobile": {
           "width": 390,
-          "height": 21319,
-          "bytes": 588480,
-          "thumbBytes": 336660
+          "height": 21416,
+          "bytes": 594244,
+          "thumbBytes": 333042
         },
         "thumb": "/record/shots/thumbs/record-nav-desktop.avif"
       },
@@ -3300,12 +3352,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10779,
+          "content": 10889,
           "chrome": 13,
-          "total": 10792
+          "total": 10902
         },
         "links": {
-          "content": 567,
+          "content": 571,
           "chrome": 0
         },
         "images": {
@@ -3376,21 +3428,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-26T06:06:23.889Z",
+        "capturedAt": "2026-12-26T19:02:54.256Z",
         "selfCapture": true,
-        "depictsGeneration": "cd56a51d68baca030b859ae28a0bb0d9165ad5a8e50212c144030b401828664d",
+        "depictsGeneration": "1d3b947b4c68a3bc7f2cdaad0496c3470a37ae4389388c1556d17df7ff2a65ba",
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 45031,
-          "bytes": 3271977,
-          "thumbBytes": 440129
+          "bytes": 3272435,
+          "thumbBytes": 439663
         },
         "mobile": {
           "width": 390,
           "height": 107129,
-          "bytes": 2863023,
-          "thumbBytes": 75537
+          "bytes": 2863691,
+          "thumbBytes": 75497
         },
         "thumb": "/record/shots/thumbs/record-screens-desktop.avif"
       },
@@ -3404,16 +3456,16 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 10945,
+          "content": 11034,
           "chrome": 13,
-          "total": 10958
+          "total": 11047
         },
         "links": {
-          "content": 169,
+          "content": 170,
           "chrome": 0
         },
         "images": {
-          "total": 258,
+          "total": 260,
           "missingAlt": 0
         }
       }
@@ -3532,21 +3584,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T14:53:45.874Z",
+        "capturedAt": "2026-12-26T19:02:03.811Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 6441,
-          "bytes": 253638,
-          "thumbBytes": 42570
+          "bytes": 253780,
+          "thumbBytes": 42585
         },
         "mobile": {
           "width": 390,
           "height": 10250,
-          "bytes": 306598,
-          "thumbBytes": 262339
+          "bytes": 306449,
+          "thumbBytes": 262443
         },
         "thumb": "/record/shots/thumbs/research-desktop.avif"
       },
@@ -3584,21 +3636,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:53.066Z",
+        "capturedAt": "2026-12-26T19:02:08.387Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 10141,
-          "bytes": 520481,
-          "thumbBytes": 63838
+          "height": 10189,
+          "bytes": 521995,
+          "thumbBytes": 63849
         },
         "mobile": {
           "width": 390,
-          "height": 16602,
-          "bytes": 494941,
-          "thumbBytes": 385688
+          "height": 16667,
+          "bytes": 495445,
+          "thumbBytes": 383706
         },
         "thumb": "/record/shots/thumbs/research-at-a-glance-desktop.avif"
       },
@@ -3612,12 +3664,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2463,
+          "content": 2493,
           "chrome": 747,
-          "total": 3210
+          "total": 3240
         },
         "links": {
-          "content": 131,
+          "content": 133,
           "chrome": 182
         },
         "images": {
@@ -3952,21 +4004,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:26.025Z",
+        "capturedAt": "2026-12-26T19:02:06.569Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
           "height": 2279,
-          "bytes": 137396,
-          "thumbBytes": 15712
+          "bytes": 137221,
+          "thumbBytes": 15740
         },
         "mobile": {
           "width": 390,
           "height": 3936,
-          "bytes": 128706,
-          "thumbBytes": 109314
+          "bytes": 128575,
+          "thumbBytes": 109368
         },
         "thumb": "/record/shots/thumbs/research-how-we-check-desktop.avif"
       },
@@ -4004,21 +4056,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T14:57:06.039Z",
+        "capturedAt": "2026-12-26T19:01:53.278Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 16831,
-          "bytes": 1520819,
-          "thumbBytes": 161090
+          "height": 17062,
+          "bytes": 1537037,
+          "thumbBytes": 161459
         },
         "mobile": {
           "width": 390,
-          "height": 34666,
-          "bytes": 1424121,
-          "thumbBytes": 251129
+          "height": 34906,
+          "bytes": 1429240,
+          "thumbBytes": 249388
         },
         "thumb": "/record/shots/thumbs/research-index-desktop.avif"
       },
@@ -4032,12 +4084,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 3740,
+          "content": 3777,
           "chrome": 746,
-          "total": 4486
+          "total": 4523
         },
         "links": {
-          "content": 131,
+          "content": 132,
           "chrome": 182
         },
         "images": {
@@ -4320,21 +4372,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:04:46.910Z",
+        "capturedAt": "2026-12-26T19:02:12.517Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 10504,
-          "bytes": 995083,
-          "thumbBytes": 107967
+          "height": 10482,
+          "bytes": 1017976,
+          "thumbBytes": 110818
         },
         "mobile": {
           "width": 390,
-          "height": 24197,
-          "bytes": 931097,
-          "thumbBytes": 360260
+          "height": 24657,
+          "bytes": 955706,
+          "thumbBytes": 356708
         },
         "thumb": "/record/shots/thumbs/research-outputs-desktop.avif"
       },
@@ -4348,12 +4400,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2641,
+          "content": 2714,
           "chrome": 745,
-          "total": 3386
+          "total": 3459
         },
         "links": {
-          "content": 68,
+          "content": 69,
           "chrome": 182
         },
         "images": {
@@ -4372,21 +4424,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:05:27.196Z",
+        "capturedAt": "2026-12-26T19:03:04.690Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 6438,
-          "bytes": 508320,
-          "thumbBytes": 58762
+          "height": 6478,
+          "bytes": 535822,
+          "thumbBytes": 59924
         },
         "mobile": {
           "width": 390,
-          "height": 12483,
-          "bytes": 479200,
-          "thumbBytes": 409555
+          "height": 12944,
+          "bytes": 499769,
+          "thumbBytes": 427523
         },
         "thumb": "/record/shots/thumbs/research-publications-desktop.avif"
       },
@@ -4400,12 +4452,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 1414,
+          "content": 1487,
           "chrome": 745,
-          "total": 2159
+          "total": 2232
         },
         "links": {
-          "content": 26,
+          "content": 27,
           "chrome": 182
         },
         "images": {
@@ -4424,21 +4476,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-22T16:06:05.668Z",
+        "capturedAt": "2026-12-26T19:02:14.215Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 84221,
-          "bytes": 5164703,
-          "thumbBytes": 166494
+          "height": 85555,
+          "bytes": 5249611,
+          "thumbBytes": 162163
         },
         "mobile": {
           "width": 390,
-          "height": 137292,
-          "bytes": 5213260,
-          "thumbBytes": 56105
+          "height": 139003,
+          "bytes": 5271144,
+          "thumbBytes": 56026
         },
         "thumb": "/record/shots/thumbs/research-sources-desktop.avif"
       },
@@ -4446,18 +4498,18 @@
         "route": "/research/sources/",
         "status": "measured",
         "title": "Research Sources — INSTAR Lab",
-        "description": "One searchable list of the 373 published works cited by the INSTAR Lab program pages, laboratory pages and research briefs, each linked back to the pages that cite it.",
+        "description": "One searchable list of the 378 published works cited by the INSTAR Lab program pages, laboratory pages and research briefs, each linked back to the pages that cite it.",
         "canonical": "https://www.instarlab.org/research/sources/",
         "indexable": true,
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 20420,
+          "content": 20671,
           "chrome": 745,
-          "total": 21165
+          "total": 21416
         },
         "links": {
-          "content": 449,
+          "content": 454,
           "chrome": 182
         },
         "images": {
@@ -5672,21 +5724,21 @@
       "journeys": [],
       "capture": {
         "status": "success",
-        "capturedAt": "2026-12-23T14:56:33.853Z",
+        "capturedAt": "2026-12-26T19:02:13.210Z",
         "selfCapture": false,
         "depictsGeneration": null,
         "failure": null,
         "desktop": {
           "width": 1440,
-          "height": 8984,
-          "bytes": 826473,
-          "thumbBytes": 89709
+          "height": 9004,
+          "bytes": 834795,
+          "thumbBytes": 90894
         },
         "mobile": {
           "width": 390,
-          "height": 23317,
-          "bytes": 831522,
-          "thumbBytes": 355540
+          "height": 23588,
+          "bytes": 842238,
+          "thumbBytes": 358247
         },
         "thumb": "/record/shots/thumbs/search-desktop.avif"
       },
@@ -5700,12 +5752,12 @@
         "h1Count": 1,
         "mainCount": 1,
         "words": {
-          "content": 2553,
+          "content": 2594,
           "chrome": 744,
-          "total": 3297
+          "total": 3338
         },
         "links": {
-          "content": 77,
+          "content": 78,
           "chrome": 180
         },
         "images": {
@@ -6713,42 +6765,42 @@
   ],
   "journeyCount": 5,
   "capture": {
-    "generationId": "1d3b947b4c68a3bc7f2cdaad0496c3470a37ae4389388c1556d17df7ff2a65ba",
-    "generatedAt": "2026-12-26T06:12:23.574Z",
+    "generationId": "77cf4e41183ea4c00c1f675eec843174885c70ad6865a877bc19acaf41527a60",
+    "generatedAt": "2026-12-26T19:17:23.904Z",
     "complete": true,
-    "required": 127,
-    "success": 127,
+    "required": 128,
+    "success": 128,
     "failed": 0
   },
   "reconciliation": {
-    "inventoryRoutes": 127,
-    "captureRequired": 127,
-    "captureSuccess": 127,
+    "inventoryRoutes": 128,
+    "captureRequired": 128,
+    "captureSuccess": 128,
     "captureFailed": 0,
     "ledgerOnlyCaptures": []
   },
   "provenance": {
     "inventory": "Route manifests (SRC-002)",
-    "capture": "Record capture generation 1d3b947b4c68 (RRP-201)",
+    "capture": "Record capture generation 77cf4e41183e (RRP-201)",
     "limits": "No traffic, funding, conversion, contrast, keyboard, or screen-reader figures. Unmeasured content fields are null, never zero."
   },
   "measurement": {
     "source": "rendered production HTML, measured after the build by the record page-metrics builder (RRP-205)",
-    "generatedAt": "2026-12-26T06:12:39.950Z",
-    "rows": 127,
-    "measured": 127,
+    "generatedAt": "2026-12-26T19:17:32.684Z",
+    "rows": 128,
+    "measured": 128,
     "unzoned": 0,
     "unmeasured": 0,
     "words": {
-      "content": 250972,
-      "chrome": 83148
+      "content": 253186,
+      "chrome": 83899
     },
     "links": {
-      "content": 4566,
-      "chrome": 20052
+      "content": 4597,
+      "chrome": 20234
     },
     "images": {
-      "total": 626,
+      "total": 629,
       "missingAlt": 0
     },
     "limits": "Static counts of the published HTML. They say nothing about traffic, funding, conversion, contrast, keyboard or screen-reader quality."
