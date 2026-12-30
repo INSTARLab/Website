@@ -104,6 +104,12 @@
       "kind": "editorial"
     },
     {
+      "id": "/financial-conflict-of-interest-policy/",
+      "label": "Financial Conflict of Interest Policy — INSTAR Lab",
+      "family": "Core",
+      "kind": "core"
+    },
+    {
       "id": "/funders/",
       "label": "Fund and Partner with INSTAR Lab",
       "family": "Funders",
@@ -853,17 +859,17 @@
       "generator": "record link-graph builder over the production build (RRP-203)",
       "base": "/",
       "origin": "https://www.instarlab.org",
-      "routeCount": 128,
-      "documentCount": 128,
+      "routeCount": 129,
+      "documentCount": 129,
       "unzoned": [],
       "aliases": [],
       "undocumented": [],
-      "generatedAt": "2026-12-28T11:14:47.039Z"
+      "generatedAt": "2026-12-30T12:54:08.674Z"
     },
     "summary": {
-      "nodes": 128,
-      "contentPairs": 2109,
-      "chromePairs": 9562,
+      "nodes": 129,
+      "contentPairs": 2112,
+      "chromePairs": 9760,
       "journeyLinks": 19,
       "observedJourneyLinks": 19,
       "orphans": 0,
@@ -881,8 +887,8 @@
         "aliasOf": null,
         "inboundContent": 75,
         "outboundContent": 33,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -897,7 +903,7 @@
         "inboundContent": 3,
         "outboundContent": 4,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -912,7 +918,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -926,8 +932,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -941,8 +947,8 @@
         "aliasOf": null,
         "inboundContent": 6,
         "outboundContent": 24,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -956,8 +962,8 @@
         "aliasOf": null,
         "inboundContent": 10,
         "outboundContent": 10,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -971,8 +977,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 7,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "supporter"
         ]
@@ -988,8 +994,8 @@
         "aliasOf": null,
         "inboundContent": 14,
         "outboundContent": 7,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "researcher"
         ]
@@ -1006,7 +1012,7 @@
         "inboundContent": 12,
         "outboundContent": 6,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1020,8 +1026,8 @@
         "aliasOf": null,
         "inboundContent": 12,
         "outboundContent": 7,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1035,8 +1041,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 7,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "institutional-partner"
         ]
@@ -1052,8 +1058,8 @@
         "aliasOf": null,
         "inboundContent": 11,
         "outboundContent": 6,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "supporter"
         ]
@@ -1069,8 +1075,8 @@
         "aliasOf": null,
         "inboundContent": 8,
         "outboundContent": 6,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "technical-collaborator"
         ]
@@ -1086,8 +1092,8 @@
         "aliasOf": null,
         "inboundContent": 72,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "institutional-partner",
           "program-officer",
@@ -1105,8 +1111,8 @@
         "aliasOf": null,
         "inboundContent": 4,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1120,8 +1126,8 @@
         "aliasOf": null,
         "inboundContent": 4,
         "outboundContent": 14,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1135,11 +1141,26 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "researcher"
         ]
+      },
+      {
+        "id": "/financial-conflict-of-interest-policy/",
+        "title": "Financial Conflict of Interest Policy — INSTAR Lab",
+        "family": "Core",
+        "kind": "core",
+        "indexable": true,
+        "inLedger": true,
+        "inInventory": true,
+        "aliasOf": null,
+        "inboundContent": 3,
+        "outboundContent": 0,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
+        "journeys": []
       },
       {
         "id": "/funders/",
@@ -1153,7 +1174,7 @@
         "inboundContent": 24,
         "outboundContent": 23,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1168,7 +1189,7 @@
         "inboundContent": 7,
         "outboundContent": 3,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1183,7 +1204,7 @@
         "inboundContent": 15,
         "outboundContent": 8,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1198,7 +1219,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1213,7 +1234,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1228,7 +1249,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1243,7 +1264,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1258,7 +1279,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1273,7 +1294,7 @@
         "inboundContent": 4,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1287,8 +1308,8 @@
         "aliasOf": null,
         "inboundContent": 8,
         "outboundContent": 8,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1302,8 +1323,8 @@
         "aliasOf": null,
         "inboundContent": 11,
         "outboundContent": 11,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1317,8 +1338,8 @@
         "aliasOf": null,
         "inboundContent": 12,
         "outboundContent": 11,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1332,8 +1353,8 @@
         "aliasOf": null,
         "inboundContent": 18,
         "outboundContent": 14,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "technical-collaborator"
         ]
@@ -1349,8 +1370,8 @@
         "aliasOf": null,
         "inboundContent": 8,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "supporter"
         ]
@@ -1366,8 +1387,8 @@
         "aliasOf": null,
         "inboundContent": 26,
         "outboundContent": 17,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "researcher"
         ]
@@ -1384,7 +1405,7 @@
         "inboundContent": 20,
         "outboundContent": 14,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1399,7 +1420,7 @@
         "inboundContent": 28,
         "outboundContent": 9,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1414,7 +1435,7 @@
         "inboundContent": 18,
         "outboundContent": 12,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1429,7 +1450,7 @@
         "inboundContent": 20,
         "outboundContent": 9,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1444,7 +1465,7 @@
         "inboundContent": 18,
         "outboundContent": 8,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1459,7 +1480,7 @@
         "inboundContent": 12,
         "outboundContent": 7,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1474,7 +1495,7 @@
         "inboundContent": 12,
         "outboundContent": 7,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1489,7 +1510,7 @@
         "inboundContent": 17,
         "outboundContent": 12,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1504,7 +1525,7 @@
         "inboundContent": 27,
         "outboundContent": 6,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1519,7 +1540,7 @@
         "inboundContent": 13,
         "outboundContent": 7,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1534,7 +1555,7 @@
         "inboundContent": 17,
         "outboundContent": 10,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1549,7 +1570,7 @@
         "inboundContent": 15,
         "outboundContent": 9,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1564,7 +1585,7 @@
         "inboundContent": 13,
         "outboundContent": 6,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1579,7 +1600,7 @@
         "inboundContent": 16,
         "outboundContent": 10,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1594,7 +1615,7 @@
         "inboundContent": 12,
         "outboundContent": 7,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1609,7 +1630,7 @@
         "inboundContent": 12,
         "outboundContent": 8,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1624,7 +1645,7 @@
         "inboundContent": 14,
         "outboundContent": 9,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1638,8 +1659,8 @@
         "aliasOf": null,
         "inboundContent": 3,
         "outboundContent": 7,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1653,8 +1674,8 @@
         "aliasOf": null,
         "inboundContent": 21,
         "outboundContent": 2,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1668,7 +1689,7 @@
         "aliasOf": null,
         "inboundContent": 20,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1683,7 +1704,7 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1698,7 +1719,7 @@
         "aliasOf": null,
         "inboundContent": 18,
         "outboundContent": 20,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1713,7 +1734,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 25,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": [
           "program-officer"
@@ -1730,7 +1751,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1745,7 +1766,7 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1760,7 +1781,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 38,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1775,7 +1796,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 23,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1790,7 +1811,7 @@
         "aliasOf": null,
         "inboundContent": 18,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1805,7 +1826,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 94,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1819,8 +1840,8 @@
         "inInventory": true,
         "aliasOf": null,
         "inboundContent": 15,
-        "outboundContent": 127,
-        "inboundChrome": 112,
+        "outboundContent": 128,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1834,8 +1855,8 @@
         "inInventory": true,
         "aliasOf": null,
         "inboundContent": 15,
-        "outboundContent": 127,
-        "inboundChrome": 112,
+        "outboundContent": 128,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1850,7 +1871,7 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1864,8 +1885,8 @@
         "inInventory": true,
         "aliasOf": null,
         "inboundContent": 16,
-        "outboundContent": 127,
-        "inboundChrome": 112,
+        "outboundContent": 128,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1880,7 +1901,7 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 19,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1895,7 +1916,7 @@
         "aliasOf": null,
         "inboundContent": 22,
         "outboundContent": 21,
-        "inboundChrome": 112,
+        "inboundChrome": 113,
         "outboundChrome": 0,
         "journeys": []
       },
@@ -1911,7 +1932,7 @@
         "inboundContent": 11,
         "outboundContent": 19,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1926,7 +1947,7 @@
         "inboundContent": 5,
         "outboundContent": 55,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1941,7 +1962,7 @@
         "inboundContent": 6,
         "outboundContent": 33,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -1955,8 +1976,8 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 6,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -1970,8 +1991,8 @@
         "aliasOf": null,
         "inboundContent": 22,
         "outboundContent": 10,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "program-officer",
           "supporter"
@@ -1988,8 +2009,8 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 6,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "program-officer"
         ]
@@ -2005,8 +2026,8 @@
         "aliasOf": null,
         "inboundContent": 47,
         "outboundContent": 2,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2021,7 +2042,7 @@
         "inboundContent": 41,
         "outboundContent": 32,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2036,7 +2057,7 @@
         "inboundContent": 17,
         "outboundContent": 9,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2051,7 +2072,7 @@
         "inboundContent": 9,
         "outboundContent": 65,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2065,8 +2086,8 @@
         "aliasOf": null,
         "inboundContent": 10,
         "outboundContent": 6,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "technical-collaborator"
         ]
@@ -2082,8 +2103,8 @@
         "aliasOf": null,
         "inboundContent": 42,
         "outboundContent": 33,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "researcher"
         ]
@@ -2100,7 +2121,7 @@
         "inboundContent": 6,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2114,8 +2135,8 @@
         "aliasOf": null,
         "inboundContent": 9,
         "outboundContent": 8,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2129,8 +2150,8 @@
         "aliasOf": null,
         "inboundContent": 11,
         "outboundContent": 2,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "program-officer"
         ]
@@ -2147,7 +2168,7 @@
         "inboundContent": 13,
         "outboundContent": 65,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2162,7 +2183,7 @@
         "inboundContent": 10,
         "outboundContent": 24,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2177,7 +2198,7 @@
         "inboundContent": 58,
         "outboundContent": 52,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2191,8 +2212,8 @@
         "aliasOf": null,
         "inboundContent": 28,
         "outboundContent": 27,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2206,8 +2227,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2221,8 +2242,8 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 11,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2236,8 +2257,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 10,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2251,8 +2272,8 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 14,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2266,8 +2287,8 @@
         "aliasOf": null,
         "inboundContent": 18,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2281,8 +2302,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 15,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2296,8 +2317,8 @@
         "aliasOf": null,
         "inboundContent": 13,
         "outboundContent": 9,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2311,8 +2332,8 @@
         "aliasOf": null,
         "inboundContent": 21,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2326,8 +2347,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 12,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2341,8 +2362,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 12,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2356,8 +2377,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2371,8 +2392,8 @@
         "aliasOf": null,
         "inboundContent": 20,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2386,8 +2407,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 9,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2401,8 +2422,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2416,8 +2437,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2431,8 +2452,8 @@
         "aliasOf": null,
         "inboundContent": 20,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2446,8 +2467,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2461,8 +2482,8 @@
         "aliasOf": null,
         "inboundContent": 18,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2476,8 +2497,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2491,8 +2512,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2506,8 +2527,8 @@
         "aliasOf": null,
         "inboundContent": 19,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2521,8 +2542,8 @@
         "aliasOf": null,
         "inboundContent": 14,
         "outboundContent": 9,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2536,8 +2557,8 @@
         "aliasOf": null,
         "inboundContent": 4,
         "outboundContent": 78,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2551,8 +2572,8 @@
         "aliasOf": null,
         "inboundContent": 6,
         "outboundContent": 9,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2566,8 +2587,8 @@
         "aliasOf": null,
         "inboundContent": 9,
         "outboundContent": 5,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "institutional-partner"
         ]
@@ -2583,8 +2604,8 @@
         "aliasOf": null,
         "inboundContent": 9,
         "outboundContent": 5,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "institutional-partner"
         ]
@@ -2601,7 +2622,7 @@
         "inboundContent": 9,
         "outboundContent": 3,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2615,8 +2636,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 5,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "institutional-partner"
         ]
@@ -2633,7 +2654,7 @@
         "inboundContent": 5,
         "outboundContent": 5,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       },
       {
@@ -2647,8 +2668,8 @@
         "aliasOf": null,
         "inboundContent": 8,
         "outboundContent": 5,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2662,8 +2683,8 @@
         "aliasOf": null,
         "inboundContent": 15,
         "outboundContent": 14,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2677,8 +2698,8 @@
         "aliasOf": null,
         "inboundContent": 14,
         "outboundContent": 10,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2692,8 +2713,8 @@
         "aliasOf": null,
         "inboundContent": 17,
         "outboundContent": 16,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2707,8 +2728,8 @@
         "aliasOf": null,
         "inboundContent": 23,
         "outboundContent": 12,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": [
           "technical-collaborator"
         ]
@@ -2724,8 +2745,8 @@
         "aliasOf": null,
         "inboundContent": 40,
         "outboundContent": 13,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2739,8 +2760,8 @@
         "aliasOf": null,
         "inboundContent": 20,
         "outboundContent": 11,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2754,8 +2775,8 @@
         "aliasOf": null,
         "inboundContent": 48,
         "outboundContent": 18,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2769,8 +2790,8 @@
         "aliasOf": null,
         "inboundContent": 25,
         "outboundContent": 15,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2784,8 +2805,8 @@
         "aliasOf": null,
         "inboundContent": 21,
         "outboundContent": 12,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2799,8 +2820,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 14,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2814,8 +2835,8 @@
         "aliasOf": null,
         "inboundContent": 16,
         "outboundContent": 1,
-        "inboundChrome": 111,
-        "outboundChrome": 85,
+        "inboundChrome": 112,
+        "outboundChrome": 86,
         "journeys": []
       },
       {
@@ -2830,7 +2851,7 @@
         "inboundContent": 6,
         "outboundContent": 1,
         "inboundChrome": 0,
-        "outboundChrome": 86,
+        "outboundChrome": 87,
         "journeys": []
       }
     ],
@@ -7091,6 +7112,12 @@
       },
       {
         "source": "/record/metrics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial Conflict of Interest Policy — INSTAR Lab"
+      },
+      {
+        "source": "/record/metrics/",
         "target": "/funders/",
         "occurrences": 1,
         "label": "Fund and Partner with INSTAR Lab"
@@ -7783,49 +7810,49 @@
         "source": "/record/nav/",
         "target": "/community/",
         "occurrences": 4,
-        "label": "065. Community"
+        "label": "066. Community"
       },
       {
         "source": "/record/nav/",
         "target": "/community/about-us/",
         "occurrences": 6,
-        "label": "066. About Us — INSTAR Lab Community"
+        "label": "067. About Us — INSTAR Lab Community"
       },
       {
         "source": "/record/nav/",
         "target": "/community/careers/",
         "occurrences": 5,
-        "label": "067. Careers at INSTAR Lab — Research & Science Jobs"
+        "label": "068. Careers at INSTAR Lab — Research & Science Jobs"
       },
       {
         "source": "/record/nav/",
         "target": "/community/contact/",
         "occurrences": 4,
-        "label": "068. Research & Partnership Inquiries — INSTAR Lab"
+        "label": "069. Research & Partnership Inquiries — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/community/leadership/",
         "occurrences": 4,
-        "label": "069. Research Leadership & Governance — INSTAR Lab"
+        "label": "070. Research Leadership & Governance — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/community/partner/",
         "occurrences": 4,
-        "label": "070. Partner With INSTAR Lab — Research & Philanthropy"
+        "label": "071. Partner With INSTAR Lab — Research & Philanthropy"
       },
       {
         "source": "/record/nav/",
         "target": "/community/support/",
         "occurrences": 5,
-        "label": "071. Give to INSTAR Lab — One-Time Gifts & Friends Membership"
+        "label": "072. Give to INSTAR Lab — One-Time Gifts & Friends Membership"
       },
       {
         "source": "/record/nav/",
         "target": "/community/work-with-us/",
         "occurrences": 5,
-        "label": "072. Work With INSTAR Lab — Collaboration Opportunities"
+        "label": "073. Work With INSTAR Lab — Collaboration Opportunities"
       },
       {
         "source": "/record/nav/",
@@ -7849,211 +7876,217 @@
         "source": "/record/nav/",
         "target": "/fellowship/",
         "occurrences": 4,
-        "label": "095. INSTAR Lab R&D Fellowships — International and Resident Scholars"
+        "label": "096. INSTAR Lab R&D Fellowships — International and Resident Scholars"
+      },
+      {
+        "source": "/record/nav/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 4,
+        "label": "009. Financial Conflict of Interest Policy — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/",
         "occurrences": 4,
-        "label": "119. Fund and Partner with INSTAR Lab"
+        "label": "120. Fund and Partner with INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-by-the-numbers/",
         "occurrences": 4,
-        "label": "120. STTR by the Numbers"
+        "label": "121. STTR by the Numbers"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/",
         "occurrences": 4,
-        "label": "121. STTR in Practice"
+        "label": "122. STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
         "occurrences": 4,
-        "label": "122. A small, low-cost camera that sees colour in detail — STTR in Practice"
+        "label": "123. A small, low-cost camera that sees colour in detail — STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
         "occurrences": 4,
-        "label": "123. An early-warning blood profile for dementia risk — STTR in Practice"
+        "label": "124. An early-warning blood profile for dementia risk — STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
         "occurrences": 4,
-        "label": "124. Measuring a baby’s oxygen level through the mother’s abdomen — STTR in Prac"
+        "label": "125. Measuring a baby’s oxygen level through the mother’s abdomen — STTR in Prac"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
         "occurrences": 4,
-        "label": "125. Antibody drug candidates for hearing loss — STTR in Practice"
+        "label": "126. Antibody drug candidates for hearing loss — STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
         "occurrences": 4,
-        "label": "126. Trackable particles for heart-repair therapy — STTR in Practice"
+        "label": "127. Trackable particles for heart-repair therapy — STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
         "occurrences": 4,
-        "label": "127. Matching college students to mental health care — STTR in Practice"
+        "label": "128. Matching college students to mental health care — STTR in Practice"
       },
       {
         "source": "/record/nav/",
         "target": "/labs/",
         "occurrences": 4,
-        "label": "073. Laboratories"
+        "label": "074. Laboratories"
       },
       {
         "source": "/record/nav/",
         "target": "/labs/biometric-security/",
         "occurrences": 4,
-        "label": "074. Biometrics & Drone Sensing — INSTAR Lab"
+        "label": "075. Biometrics & Drone Sensing — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/labs/cognitive-ai/",
         "occurrences": 4,
-        "label": "075. Cognitive AI & Persona Systems — INSTAR Lab"
+        "label": "076. Cognitive AI & Persona Systems — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/labs/sovereign-ai/",
         "occurrences": 5,
-        "label": "076. Sovereign AI Laboratory — INSTAR Lab"
+        "label": "077. Sovereign AI Laboratory — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/mission/",
         "occurrences": 4,
-        "label": "009. Our Mission — INSTAR Lab"
+        "label": "010. Our Mission — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/",
         "occurrences": 5,
-        "label": "077. News — INSTAR Lab"
+        "label": "078. News — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/ai-benchmark-scores/",
         "occurrences": 4,
-        "label": "078. What an AI Benchmark Score Does and Does Not Tell You — INSTAR Lab"
+        "label": "079. What an AI Benchmark Score Does and Does Not Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/brain-scan-studies/",
         "occurrences": 4,
-        "label": "079. What a Brain Scan Study Can and Cannot Tell You — INSTAR Lab"
+        "label": "080. What a Brain Scan Study Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/clinical-ai-safety/",
         "occurrences": 4,
-        "label": "080. Clinical AI Safety Research — INSTAR Lab"
+        "label": "081. Clinical AI Safety Research — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/coral-heat-stress/",
         "occurrences": 4,
-        "label": "081. What a Coral Heat-Stress Map Can and Cannot Tell You — INSTAR Lab"
+        "label": "082. What a Coral Heat-Stress Map Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/exoplanet-detections/",
         "occurrences": 4,
-        "label": "082. What an Exoplanet Detection Can and Cannot Tell You — INSTAR Lab"
+        "label": "083. What an Exoplanet Detection Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/formal-methods-safety-critical-trust/",
         "occurrences": 4,
-        "label": "083. Formal Methods and Trust in Safety-Critical Software — INSTAR Lab"
+        "label": "084. Formal Methods and Trust in Safety-Critical Software — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/hpc-infrastructure-for-ai/",
         "occurrences": 4,
-        "label": "084. HPC Infrastructure for AI — INSTAR Lab"
+        "label": "085. HPC Infrastructure for AI — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/legal-foundations-tech-governance/",
         "occurrences": 4,
-        "label": "085. Legal Foundations for Emerging Technology Governance — INSTAR Lab"
+        "label": "086. Legal Foundations for Emerging Technology Governance — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/master-method/",
         "occurrences": 4,
-        "label": "086. MASTER: Six Words for Deciding What Comes Next — INSTAR Lab"
+        "label": "087. MASTER: Six Words for Deciding What Comes Next — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/materials-science-energy-transition/",
         "occurrences": 4,
-        "label": "087. Materials Science and the Energy Transition — INSTAR Lab"
+        "label": "088. Materials Science and the Energy Transition — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/open-data-research-philosophy/",
         "occurrences": 4,
-        "label": "088. Open data is part of the research infrastructure — INSTAR Lab"
+        "label": "089. Open data is part of the research infrastructure — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/polygenic-scores/",
         "occurrences": 4,
-        "label": "089. What a Polygenic Score Can and Cannot Tell You — INSTAR Lab"
+        "label": "090. What a Polygenic Score Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/precision-agriculture-open-data/",
         "occurrences": 4,
-        "label": "090. Precision Agriculture and Open Agricultural Data — INSTAR Lab"
+        "label": "091. Precision Agriculture and Open Agricultural Data — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/psychology-replication/",
         "occurrences": 4,
-        "label": "091. What a Single Psychology Study Can and Cannot Tell You — INSTAR Lab"
+        "label": "092. What a Single Psychology Study Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/quantum-sensing-breakthroughs/",
         "occurrences": 4,
-        "label": "092. Quantum Sensing Breakthroughs — INSTAR Lab"
+        "label": "093. Quantum Sensing Breakthroughs — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/radiocarbon-dates/",
         "occurrences": 4,
-        "label": "093. What a Radiocarbon Date Can and Cannot Tell You — INSTAR Lab"
+        "label": "094. What a Radiocarbon Date Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/news/wearable-heart-rate/",
         "occurrences": 4,
-        "label": "094. What a Wearable Heart-Rate Reading Can and Cannot Tell You — INSTAR Lab"
+        "label": "095. What a Wearable Heart-Rate Reading Can and Cannot Tell You — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/press/",
         "occurrences": 4,
-        "label": "010. Press kit"
+        "label": "011. Press kit"
       },
       {
         "source": "/record/nav/",
         "target": "/privacy/",
         "occurrences": 5,
-        "label": "011. Privacy Policy — INSTAR Lab"
+        "label": "012. Privacy Policy — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
@@ -8149,367 +8182,367 @@
         "source": "/record/nav/",
         "target": "/research/",
         "occurrences": 4,
-        "label": "014. Research"
+        "label": "015. Research"
       },
       {
         "source": "/record/nav/",
         "target": "/research/at-a-glance/",
         "occurrences": 4,
-        "label": "015. Research at a glance"
+        "label": "016. Research at a glance"
       },
       {
         "source": "/record/nav/",
         "target": "/research/connections/",
         "occurrences": 4,
-        "label": "016. Research Connections"
+        "label": "017. Research Connections"
       },
       {
         "source": "/record/nav/",
         "target": "/research/consortium/",
         "occurrences": 4,
-        "label": "017. INSTAR Consortium — Collaborative Research Network"
+        "label": "018. INSTAR Consortium — Collaborative Research Network"
       },
       {
         "source": "/record/nav/",
         "target": "/research/current-programs/",
         "occurrences": 5,
-        "label": "018. Current Research Programs — INSTAR Lab"
+        "label": "019. Current Research Programs — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/facilities/",
         "occurrences": 5,
-        "label": "019. Research Facilities — INSTAR Lab"
+        "label": "020. Research Facilities — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/funding/",
         "occurrences": 4,
-        "label": "020. Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab"
+        "label": "021. Federal R&D Funding Guide: SBIR, STTR and Agency Grants — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/glossary/",
         "occurrences": 4,
-        "label": "021. Research Glossary"
+        "label": "022. Research Glossary"
       },
       {
         "source": "/record/nav/",
         "target": "/research/how-we-check/",
         "occurrences": 4,
-        "label": "022. How this site checks a fact"
+        "label": "023. How this site checks a fact"
       },
       {
         "source": "/record/nav/",
         "target": "/research/index/",
         "occurrences": 4,
-        "label": "023. Research A–Z Index"
+        "label": "024. Research A–Z Index"
       },
       {
         "source": "/record/nav/",
         "target": "/research/innovation/",
         "occurrences": 4,
-        "label": "024. Research Innovation — INSTAR Lab"
+        "label": "025. Research Innovation — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/open-data/",
         "occurrences": 5,
-        "label": "025. Open Data & Public Datasets — INSTAR Lab"
+        "label": "026. Open Data & Public Datasets — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/open-data/licences/",
         "occurrences": 4,
-        "label": "026. Open Data Licences"
+        "label": "027. Open Data Licences"
       },
       {
         "source": "/record/nav/",
         "target": "/research/opportunities/",
         "occurrences": 4,
-        "label": "027. Research Opportunities — INSTAR Lab"
+        "label": "028. Research Opportunities — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/our-process/",
         "occurrences": 5,
-        "label": "028. Our Research Process — INSTAR Lab"
+        "label": "029. Our Research Process — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/outputs/",
         "occurrences": 4,
-        "label": "029. Research Outputs — INSTAR Lab"
+        "label": "030. Research Outputs — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/publications/",
         "occurrences": 4,
-        "label": "030. Research Publications — INSTAR Lab"
+        "label": "031. Research Publications — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/research/sources/",
         "occurrences": 4,
-        "label": "031. Research Sources"
+        "label": "032. Research Sources"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/",
         "occurrences": 4,
-        "label": "042. Sciences"
+        "label": "043. Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/agriculture/",
         "occurrences": 4,
-        "label": "043. Agriculture Research — INSTAR Lab Sciences"
+        "label": "044. Agriculture Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/anthropology/",
         "occurrences": 4,
-        "label": "044. Anthropology Research — INSTAR Lab Sciences"
+        "label": "045. Anthropology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/archaeology/",
         "occurrences": 4,
-        "label": "045. Archaeology Research — INSTAR Lab Sciences"
+        "label": "046. Archaeology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/biology/",
         "occurrences": 4,
-        "label": "046. Biology Research — INSTAR Lab Sciences"
+        "label": "047. Biology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/chemistry/",
         "occurrences": 4,
-        "label": "047. Chemistry Research — INSTAR Lab Sciences"
+        "label": "048. Chemistry Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/cognitive-sciences/",
         "occurrences": 4,
-        "label": "048. Cognitive Sciences Research — INSTAR Lab Sciences"
+        "label": "049. Cognitive Sciences Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/economics/",
         "occurrences": 4,
-        "label": "049. Economics Research — INSTAR Lab Sciences"
+        "label": "050. Economics Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/energy/",
         "occurrences": 4,
-        "label": "050. Energy Research — INSTAR Lab Sciences"
+        "label": "051. Energy Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/genetics/",
         "occurrences": 4,
-        "label": "051. Genetics Research — INSTAR Lab Sciences"
+        "label": "052. Genetics Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/geology/",
         "occurrences": 4,
-        "label": "052. Geology Research — INSTAR Lab Sciences"
+        "label": "053. Geology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/kinesiology/",
         "occurrences": 4,
-        "label": "053. Kinesiology Research — INSTAR Lab Sciences"
+        "label": "054. Kinesiology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/law/",
         "occurrences": 4,
-        "label": "054. Law & Legal Research — INSTAR Lab Sciences"
+        "label": "055. Law & Legal Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/linguistics/",
         "occurrences": 4,
-        "label": "055. Linguistics Research — INSTAR Lab Sciences"
+        "label": "056. Linguistics Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/materials-science/",
         "occurrences": 4,
-        "label": "056. Materials Science Research — INSTAR Lab Sciences"
+        "label": "057. Materials Science Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/medicine/",
         "occurrences": 4,
-        "label": "057. Medicine & Health Research — INSTAR Lab Sciences"
+        "label": "058. Medicine & Health Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/neuroscience/",
         "occurrences": 4,
-        "label": "058. Neuroscience Research — INSTAR Lab Sciences"
+        "label": "059. Neuroscience Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/ocean-science/",
         "occurrences": 4,
-        "label": "059. Ocean Science Research — INSTAR Lab Sciences"
+        "label": "060. Ocean Science Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/outer-space/",
         "occurrences": 4,
-        "label": "060. Outer Space Research — INSTAR Lab Sciences"
+        "label": "061. Outer Space Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/physics/",
         "occurrences": 4,
-        "label": "061. Physics Research — INSTAR Lab Sciences"
+        "label": "062. Physics Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/physiology/",
         "occurrences": 4,
-        "label": "062. Physiology Research — INSTAR Lab Sciences"
+        "label": "063. Physiology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/psychology/",
         "occurrences": 4,
-        "label": "063. Psychology Research — INSTAR Lab Sciences"
+        "label": "064. Psychology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/sciences/sociology/",
         "occurrences": 4,
-        "label": "064. Sociology Research — INSTAR Lab Sciences"
+        "label": "065. Sociology Research — INSTAR Lab Sciences"
       },
       {
         "source": "/record/nav/",
         "target": "/search/",
         "occurrences": 4,
-        "label": "128. Search"
+        "label": "129. Search"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/",
         "occurrences": 4,
-        "label": "096. Technology Transfer"
+        "label": "097. Technology Transfer"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/enterprise-rd/",
         "occurrences": 5,
-        "label": "097. Enterprise R&D — INSTAR Lab Technology Transfer"
+        "label": "098. Enterprise R&D — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/portfolio/",
         "occurrences": 5,
-        "label": "098. Research Portfolio — INSTAR Lab Technology Transfer"
+        "label": "099. Research Portfolio — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/sttr-partner/",
         "occurrences": 4,
-        "label": "099. Partner With a Nonprofit Research Institution for STTR"
+        "label": "100. Partner With a Nonprofit Research Institution for STTR"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/sttr-programs/",
         "occurrences": 5,
-        "label": "100. STTR Research Institution Partner — INSTAR Lab Technology Transfer"
+        "label": "101. STTR Research Institution Partner — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/sttr-research-posture/",
         "occurrences": 4,
-        "label": "101. Research Posture for STTR Teams"
+        "label": "102. Research Posture for STTR Teams"
       },
       {
         "source": "/record/nav/",
         "target": "/tech-transfer/workshops-events/",
         "occurrences": 4,
-        "label": "102. Workshops & Events — INSTAR Lab Technology Transfer"
+        "label": "103. Workshops & Events — INSTAR Lab Technology Transfer"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/",
         "occurrences": 4,
-        "label": "032. Technology"
+        "label": "033. Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/augmented-reality/",
         "occurrences": 4,
-        "label": "033. Augmented Reality Research — INSTAR Lab Technology"
+        "label": "034. Augmented Reality Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/biotechnology/",
         "occurrences": 4,
-        "label": "034. Biotechnology Research — INSTAR Lab Technology"
+        "label": "035. Biotechnology Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/computer-science/",
         "occurrences": 5,
-        "label": "035. Computer Science Research — INSTAR Lab Technology"
+        "label": "036. Computer Science Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/data-science/",
         "occurrences": 4,
-        "label": "036. Data Science Research — INSTAR Lab Technology"
+        "label": "037. Data Science Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/formal-methods/",
         "occurrences": 4,
-        "label": "037. Formal Methods Research — INSTAR Lab Technology"
+        "label": "038. Formal Methods Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/machine-intelligence/",
         "occurrences": 4,
-        "label": "038. Machine Intelligence Research — INSTAR Lab Technology"
+        "label": "039. Machine Intelligence Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/natural-language-processing/",
         "occurrences": 4,
-        "label": "039. Natural Language Processing Research — INSTAR Lab Technology"
+        "label": "040. Natural Language Processing Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/quantum-computing/",
         "occurrences": 4,
-        "label": "040. Quantum Computing Research — INSTAR Lab Technology"
+        "label": "041. Quantum Computing Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/technology/robotics/",
         "occurrences": 4,
-        "label": "041. Robotics Research — INSTAR Lab Technology"
+        "label": "042. Robotics Research — INSTAR Lab Technology"
       },
       {
         "source": "/record/nav/",
         "target": "/terms/",
         "occurrences": 5,
-        "label": "012. Terms of Use — INSTAR Lab"
+        "label": "013. Terms of Use — INSTAR Lab"
       },
       {
         "source": "/record/nav/",
         "target": "/timeline/",
         "occurrences": 4,
-        "label": "013. Public timeline"
+        "label": "014. Public timeline"
       },
       {
         "source": "/record/ops/",
@@ -8724,6 +8757,12 @@
       {
         "source": "/record/screens/",
         "target": "/fellowship/",
+        "occurrences": 1,
+        "label": "Open canonical route ↗"
+      },
+      {
+        "source": "/record/screens/",
+        "target": "/financial-conflict-of-interest-policy/",
         "occurrences": 1,
         "label": "Open canonical route ↗"
       },
@@ -15571,6 +15610,12 @@
       },
       {
         "source": "/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -16087,6 +16132,12 @@
       },
       {
         "source": "/404.html",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/404.html",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -16603,6 +16654,12 @@
       },
       {
         "source": "/about/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/about/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -17110,6 +17167,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/accessibility/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/accessibility/",
@@ -17623,6 +17686,12 @@
       },
       {
         "source": "/capability-statement/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/capability-statement/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -18130,6 +18199,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/community/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/community/",
@@ -18643,6 +18718,12 @@
       },
       {
         "source": "/community/about-us/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/community/about-us/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -19150,6 +19231,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/community/careers/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/community/careers/",
@@ -19669,6 +19756,12 @@
       },
       {
         "source": "/community/contact/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/community/contact/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -20176,6 +20269,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/community/leadership/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/community/leadership/",
@@ -20689,6 +20788,12 @@
       },
       {
         "source": "/community/partner/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/community/partner/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -21196,6 +21301,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/community/support/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/community/support/",
@@ -21709,6 +21820,12 @@
       },
       {
         "source": "/community/work-with-us/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/community/work-with-us/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -22216,6 +22333,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/contact-us/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/contact-us/",
@@ -22729,6 +22852,12 @@
       },
       {
         "source": "/cookies-and-partners/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/cookies-and-partners/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -23236,6 +23365,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/faq/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/faq/",
@@ -23749,6 +23884,12 @@
       },
       {
         "source": "/fellowship/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
+      },
+      {
+        "source": "/fellowship/",
         "target": "/labs/",
         "occurrences": 2,
         "label": "All laboratories"
@@ -24175,6 +24316,522 @@
       },
       {
         "source": "/fellowship/",
+        "target": "/terms/",
+        "occurrences": 1,
+        "label": "Terms of use"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/",
+        "occurrences": 1,
+        "label": ""
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/accessibility/",
+        "occurrences": 1,
+        "label": "Accessibility"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/capability-statement/",
+        "occurrences": 1,
+        "label": "Capability statement"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/",
+        "occurrences": 2,
+        "label": "All community pages"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/about-us/",
+        "occurrences": 3,
+        "label": "About Us"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/careers/",
+        "occurrences": 3,
+        "label": "Careers"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/leadership/",
+        "occurrences": 2,
+        "label": "Leadership"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/partner/",
+        "occurrences": 2,
+        "label": "Partner"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/support/",
+        "occurrences": 1,
+        "label": "Donate"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/community/work-with-us/",
+        "occurrences": 2,
+        "label": "Collaborate"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/contact-us/",
+        "occurrences": 3,
+        "label": "Contact"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/cookies-and-partners/",
+        "occurrences": 5,
+        "label": "Cookies and partners"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/faq/",
+        "occurrences": 1,
+        "label": "FAQ"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/fellowship/",
+        "occurrences": 3,
+        "label": "Fellowship"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/labs/",
+        "occurrences": 2,
+        "label": "All laboratories"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/labs/biometric-security/",
+        "occurrences": 2,
+        "label": "Biometrics & Drone Sensing"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/labs/cognitive-ai/",
+        "occurrences": 2,
+        "label": "Cognitive AI & Persona Systems"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/labs/sovereign-ai/",
+        "occurrences": 2,
+        "label": "Sovereign AI Laboratory"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/mission/",
+        "occurrences": 2,
+        "label": "Mission"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/news/",
+        "occurrences": 2,
+        "label": "Research Briefs"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/press/",
+        "occurrences": 1,
+        "label": "Press kit"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/privacy/",
+        "occurrences": 3,
+        "label": "Privacy policy"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/",
+        "occurrences": 2,
+        "label": "Record room"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/affiliations/",
+        "occurrences": 2,
+        "label": "Affiliations"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/corrections/",
+        "occurrences": 2,
+        "label": "Corrections"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/federal/",
+        "occurrences": 2,
+        "label": "Federal"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/files/",
+        "occurrences": 2,
+        "label": "Documents"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/governance/",
+        "occurrences": 2,
+        "label": "Governance"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/journeys/",
+        "occurrences": 2,
+        "label": "Decision briefs"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/leadership/",
+        "occurrences": 2,
+        "label": "Leadership"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/legal/",
+        "occurrences": 2,
+        "label": "Legal"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/marketing/",
+        "occurrences": 2,
+        "label": "Positioning"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/metrics/",
+        "occurrences": 2,
+        "label": "Inventory"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/nav/",
+        "occurrences": 2,
+        "label": "Site map"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/ops/",
+        "occurrences": 2,
+        "label": "Ops"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/screens/",
+        "occurrences": 2,
+        "label": "Visuals"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/style/",
+        "occurrences": 2,
+        "label": "Style"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/record/verify/",
+        "occurrences": 2,
+        "label": "Sources"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/consortium/",
+        "occurrences": 2,
+        "label": "INSTAR Consortium"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/current-programs/",
+        "occurrences": 3,
+        "label": "Review research programs"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/facilities/",
+        "occurrences": 2,
+        "label": "Facilities"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/funding/",
+        "occurrences": 3,
+        "label": "Funding"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/innovation/",
+        "occurrences": 2,
+        "label": "Innovation"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/open-data/",
+        "occurrences": 2,
+        "label": "Open Data"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/opportunities/",
+        "occurrences": 2,
+        "label": "Opportunities"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/research/our-process/",
+        "occurrences": 3,
+        "label": "Our Process"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/",
+        "occurrences": 2,
+        "label": "All sciences pages"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/agriculture/",
+        "occurrences": 2,
+        "label": "Agriculture"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/anthropology/",
+        "occurrences": 2,
+        "label": "Anthropology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/archaeology/",
+        "occurrences": 2,
+        "label": "Archaeology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/biology/",
+        "occurrences": 2,
+        "label": "Biology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/chemistry/",
+        "occurrences": 2,
+        "label": "Chemistry"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/cognitive-sciences/",
+        "occurrences": 2,
+        "label": "Cognitive Sciences"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/economics/",
+        "occurrences": 2,
+        "label": "Economics"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/energy/",
+        "occurrences": 3,
+        "label": "Energy"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/genetics/",
+        "occurrences": 2,
+        "label": "Genetics"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/geology/",
+        "occurrences": 2,
+        "label": "Geology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/kinesiology/",
+        "occurrences": 2,
+        "label": "Kinesiology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/law/",
+        "occurrences": 2,
+        "label": "Law"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/linguistics/",
+        "occurrences": 2,
+        "label": "Linguistics"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/materials-science/",
+        "occurrences": 2,
+        "label": "Materials Science"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/medicine/",
+        "occurrences": 3,
+        "label": "Medicine"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/neuroscience/",
+        "occurrences": 2,
+        "label": "Neuroscience"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/ocean-science/",
+        "occurrences": 2,
+        "label": "Ocean Science"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/outer-space/",
+        "occurrences": 2,
+        "label": "Outer Space"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/physics/",
+        "occurrences": 2,
+        "label": "Physics"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/physiology/",
+        "occurrences": 2,
+        "label": "Physiology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/psychology/",
+        "occurrences": 2,
+        "label": "Psychology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/sciences/sociology/",
+        "occurrences": 2,
+        "label": "Sociology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/search/",
+        "occurrences": 2,
+        "label": "Search"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/tech-transfer/",
+        "occurrences": 2,
+        "label": "All technology transfer pages"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/tech-transfer/enterprise-rd/",
+        "occurrences": 2,
+        "label": "Enterprise R&D"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/tech-transfer/portfolio/",
+        "occurrences": 2,
+        "label": "Portfolio"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/tech-transfer/sttr-programs/",
+        "occurrences": 2,
+        "label": "STTR Programs"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/tech-transfer/workshops-events/",
+        "occurrences": 2,
+        "label": "Workshops & Events"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/",
+        "occurrences": 2,
+        "label": "All technology pages"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/augmented-reality/",
+        "occurrences": 2,
+        "label": "Augmented Reality"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/biotechnology/",
+        "occurrences": 2,
+        "label": "Biotechnology"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/computer-science/",
+        "occurrences": 3,
+        "label": "Computer Science"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/data-science/",
+        "occurrences": 3,
+        "label": "Data Science"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/formal-methods/",
+        "occurrences": 2,
+        "label": "Formal Methods"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/machine-intelligence/",
+        "occurrences": 3,
+        "label": "Machine Intelligence"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/natural-language-processing/",
+        "occurrences": 2,
+        "label": "Natural Language Processing"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/quantum-computing/",
+        "occurrences": 3,
+        "label": "Quantum Computing"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
+        "target": "/technology/robotics/",
+        "occurrences": 2,
+        "label": "Robotics"
+      },
+      {
+        "source": "/financial-conflict-of-interest-policy/",
         "target": "/terms/",
         "occurrences": 1,
         "label": "Terms of use"
@@ -24262,6 +24919,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/",
@@ -24778,6 +25441,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-by-the-numbers/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-by-the-numbers/",
@@ -25294,6 +25963,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/",
@@ -25810,6 +26485,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/curved-grating-spectrometer-nsf-phase-i/",
@@ -26326,6 +27007,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/dementia-risk-blood-test-nia-phase-i/",
@@ -26842,6 +27529,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/fetal-oxygen-monitor-nsf-phase-ii/",
@@ -27358,6 +28051,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/hearing-loss-antibodies-nidcd-phase-i/",
@@ -27874,6 +28573,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/heart-repair-imaging-nhlbi-phase-i/",
@@ -28390,6 +29095,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/funders/sttr-in-practice/mental-health-referral-nimh-phase-ii/",
@@ -28906,6 +29617,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/labs/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/labs/",
@@ -29416,6 +30133,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/labs/biometric-security/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/labs/biometric-security/",
@@ -29926,6 +30649,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/labs/cognitive-ai/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/labs/cognitive-ai/",
@@ -30436,6 +31165,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/labs/sovereign-ai/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/labs/sovereign-ai/",
@@ -30946,6 +31681,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/mission/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/mission/",
@@ -31456,6 +32197,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/",
@@ -31966,6 +32713,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/ai-benchmark-scores/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/ai-benchmark-scores/",
@@ -32482,6 +33235,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/brain-scan-studies/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/brain-scan-studies/",
@@ -32998,6 +33757,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/clinical-ai-safety/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/clinical-ai-safety/",
@@ -33514,6 +34279,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/coral-heat-stress/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/coral-heat-stress/",
@@ -34030,6 +34801,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/exoplanet-detections/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/exoplanet-detections/",
@@ -34546,6 +35323,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/formal-methods-safety-critical-trust/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/formal-methods-safety-critical-trust/",
@@ -35062,6 +35845,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/hpc-infrastructure-for-ai/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/hpc-infrastructure-for-ai/",
@@ -35578,6 +36367,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/legal-foundations-tech-governance/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/legal-foundations-tech-governance/",
@@ -36094,6 +36889,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/master-method/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/master-method/",
@@ -36610,6 +37411,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/materials-science-energy-transition/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/materials-science-energy-transition/",
@@ -37126,6 +37933,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/open-data-research-philosophy/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/open-data-research-philosophy/",
@@ -37642,6 +38455,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/polygenic-scores/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/polygenic-scores/",
@@ -38158,6 +38977,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/precision-agriculture-open-data/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/precision-agriculture-open-data/",
@@ -38674,6 +39499,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/psychology-replication/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/psychology-replication/",
@@ -39190,6 +40021,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/quantum-sensing-breakthroughs/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/quantum-sensing-breakthroughs/",
@@ -39706,6 +40543,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/radiocarbon-dates/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/radiocarbon-dates/",
@@ -40222,6 +41065,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/news/wearable-heart-rate/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/news/wearable-heart-rate/",
@@ -40738,6 +41587,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/press/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/press/",
@@ -41248,6 +42103,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/privacy/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/privacy/",
@@ -41758,6 +42619,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/",
@@ -42274,6 +43141,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/at-a-glance/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/at-a-glance/",
@@ -42790,6 +43663,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/connections/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/connections/",
@@ -43306,6 +44185,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/consortium/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/consortium/",
@@ -43816,6 +44701,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/current-programs/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/current-programs/",
@@ -44326,6 +45217,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/facilities/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/facilities/",
@@ -44836,6 +45733,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/funding/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/funding/",
@@ -45346,6 +46249,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/glossary/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/glossary/",
@@ -45862,6 +46771,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/how-we-check/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/how-we-check/",
@@ -46378,6 +47293,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/index/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/index/",
@@ -46894,6 +47815,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/innovation/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/innovation/",
@@ -47404,6 +48331,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/open-data/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/open-data/",
@@ -47914,6 +48847,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/open-data/licences/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/open-data/licences/",
@@ -48430,6 +49369,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/opportunities/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/opportunities/",
@@ -48940,6 +49885,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/our-process/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/our-process/",
@@ -49450,6 +50401,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/outputs/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/outputs/",
@@ -49966,6 +50923,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/publications/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/publications/",
@@ -50482,6 +51445,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/research/sources/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/research/sources/",
@@ -50998,6 +51967,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/",
@@ -51508,6 +52483,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/agriculture/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/agriculture/",
@@ -52018,6 +52999,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/anthropology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/anthropology/",
@@ -52528,6 +53515,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/archaeology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/archaeology/",
@@ -53038,6 +54031,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/biology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/biology/",
@@ -53548,6 +54547,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/chemistry/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/chemistry/",
@@ -54058,6 +55063,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/cognitive-sciences/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/cognitive-sciences/",
@@ -54568,6 +55579,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/economics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/economics/",
@@ -55078,6 +56095,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/energy/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/energy/",
@@ -55588,6 +56611,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/genetics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/genetics/",
@@ -56098,6 +57127,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/geology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/geology/",
@@ -56608,6 +57643,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/kinesiology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/kinesiology/",
@@ -57118,6 +58159,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/law/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/law/",
@@ -57628,6 +58675,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/linguistics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/linguistics/",
@@ -58138,6 +59191,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/materials-science/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/materials-science/",
@@ -58648,6 +59707,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/medicine/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/medicine/",
@@ -59158,6 +60223,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/neuroscience/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/neuroscience/",
@@ -59668,6 +60739,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/ocean-science/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/ocean-science/",
@@ -60178,6 +61255,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/outer-space/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/outer-space/",
@@ -60688,6 +61771,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/physics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/physics/",
@@ -61198,6 +62287,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/physiology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/physiology/",
@@ -61708,6 +62803,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/psychology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/psychology/",
@@ -62218,6 +63319,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/sciences/sociology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/sciences/sociology/",
@@ -62728,6 +63835,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/search/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/search/",
@@ -63238,6 +64351,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/",
@@ -63748,6 +64867,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/enterprise-rd/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/enterprise-rd/",
@@ -64258,6 +65383,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/portfolio/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/portfolio/",
@@ -64768,6 +65899,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/sttr-partner/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/sttr-partner/",
@@ -65284,6 +66421,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/sttr-programs/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/sttr-programs/",
@@ -65794,6 +66937,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/sttr-research-posture/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/sttr-research-posture/",
@@ -66310,6 +67459,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/tech-transfer/workshops-events/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/tech-transfer/workshops-events/",
@@ -66820,6 +67975,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/",
@@ -67330,6 +68491,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/augmented-reality/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/augmented-reality/",
@@ -67840,6 +69007,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/biotechnology/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/biotechnology/",
@@ -68350,6 +69523,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/computer-science/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/computer-science/",
@@ -68860,6 +70039,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/data-science/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/data-science/",
@@ -69370,6 +70555,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/formal-methods/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/formal-methods/",
@@ -69880,6 +71071,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/machine-intelligence/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/machine-intelligence/",
@@ -70390,6 +71587,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/natural-language-processing/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/natural-language-processing/",
@@ -70900,6 +72103,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/quantum-computing/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/quantum-computing/",
@@ -71410,6 +72619,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/technology/robotics/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/technology/robotics/",
@@ -71920,6 +73135,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/terms/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/terms/",
@@ -72430,6 +73651,12 @@
         "target": "/fellowship/",
         "occurrences": 3,
         "label": "Fellowship"
+      },
+      {
+        "source": "/timeline/",
+        "target": "/financial-conflict-of-interest-policy/",
+        "occurrences": 1,
+        "label": "Financial conflict of interest policy"
       },
       {
         "source": "/timeline/",
